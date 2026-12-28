@@ -9,17 +9,17 @@ import ServiceAreasClosingQuote from "../components/service-areas-closing-quote"
 export const metadata: Metadata = {
   title: "Landscaping Service Areas | Alder & Stone Landscaping",
   description:
-    "Discover landscaping service areas with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "Alder & Stone Landscaping serves homeowners and small commercial property managers across the Portland metro.",
 };
 
 export default function ServiceAreasPage() {
   return (
-    <div className="bg-[var(--background)] text-[var(--foreground)]">
+    <>
       <ServiceAreasHero />
       <ListingData postTypeSlug="service-areas"><ServiceAreasIndex /></ListingData>
       <ServiceAreasBeavertonBeforeAfter />
       <ServiceAreasPropertyChanges />
       <ServiceAreasClosingQuote />
-    </div>
+    </>
   );
 }

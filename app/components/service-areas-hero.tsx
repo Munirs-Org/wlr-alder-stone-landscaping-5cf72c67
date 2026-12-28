@@ -18,7 +18,7 @@ export default function ServiceAreasHero() {
         />
       </div>
 
-      <div className="relative z-10 mx-6 -mt-14 w-auto border border-[#d8d4c8] bg-white px-5 pb-5 pt-5 md:absolute md:bottom-8 md:left-8 md:mx-0 md:mt-0 md:w-[min(380px,calc(100%-64px))] md:px-7 md:pb-6 md:pt-7">
+      <div className="relative z-10 mx-6 -mt-14 w-auto border border-[#d8d4c8] bg-white px-6 py-6 md:absolute md:bottom-8 md:left-8 md:mx-0 md:mt-0 md:w-[min(460px,calc(100%_-_64px))] md:px-7 md:pb-6 md:pt-7">
         <p
           className="mb-3 text-[clamp(0.8125rem,0.9vw,0.875rem)] font-medium uppercase leading-[1.45] tracking-[0.08em] text-[#5f7a5c]"
           style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}
@@ -27,7 +27,7 @@ export default function ServiceAreasHero() {
         </p>
 
         <h1
-          className="m-0 mb-4 text-balance text-[clamp(2.25rem,9vw,2.75rem)] font-semibold leading-[1.05] tracking-[-0.025em] text-[#1e2a24] md:text-[clamp(2.25rem,4.5vw,3.75rem)]"
+          className="m-0 mb-4 text-balance text-[clamp(2.25rem,9vw,2.75rem)] font-semibold leading-[1.05] tracking-[-0.025em] text-[#1e2a24] [hyphens:none] [overflow-wrap:normal] md:text-[clamp(2rem,3.4vw,3rem)]"
           style={{ fontFamily: "'Space Grotesk', system-ui, sans-serif" }}
         >
           Landscaping Service Areas

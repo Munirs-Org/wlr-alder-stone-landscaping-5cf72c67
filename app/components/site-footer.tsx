@@ -129,7 +129,7 @@ export default function SiteFooter() {
 
             {serviceAreas.length > 0 ? (
               <div className="mt-8">
-                <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--color-foreground,#1e2a24)]/60">
+                <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0f172a]">
                   Areas We Serve
                 </h2>
                 <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-[var(--color-foreground,#1e2a24)]/80">
@@ -150,7 +150,7 @@ export default function SiteFooter() {
           >
             {linkColumns.map((column) => (
               <div key={column.title} className="min-w-0">
-                <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--color-foreground,#1e2a24)]/60">
+                <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0f172a]">
                   {column.title}
                 </h2>
                 <ul className="mt-4 space-y-3 text-sm">

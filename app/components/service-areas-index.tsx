@@ -37,7 +37,7 @@ export default function ServiceAreasIndex() {
           Where we work
         </p>
 
-        <h2 className="mb-4 font-display text-[clamp(1.75rem,3vw,2.5rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-foreground text-balance">
+        <h2 className="mb-4 font-display text-[clamp(1.75rem,3vw,2.5rem)] font-semibold leading-[1.1] tracking-[-0.02em] text-balance text-[#0f172a]">
           Explore Landscaping Service Areas
         </h2>
 

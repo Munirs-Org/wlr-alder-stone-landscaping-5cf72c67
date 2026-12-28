@@ -5,7 +5,6 @@ const wlrSpaceGroteskInit = Space_Grotesk({ subsets: ["latin"], variable: "--fon
 import { DM_Sans } from "next/font/google";
 const wlrDMSansInit = DM_Sans({ subsets: ["latin"], variable: "--font-dm_sans" });
 import "./globals.css";
-import { GeneratedImageryBand } from "../components/generated-imagery-band";
 import { SiteMetadataHead } from "./site-metadata";
 import SiteHeader from "./components/site-header";
 import SiteFooter from "./components/site-footer";
@@ -63,13 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteMetadataHead />
         <SiteHeader />
         <GlobalQuoteModal />
-        <main>{children}
-          {/* A53: imagery GENERATED during the build (R5 image capability, audited) —
-              /generated/<slot> bytes are committed beside the app. PLACEMENT RULE
-              (live run 4b0380be): the band renders INSIDE <main> after the page's own
-              content — it used to be the FIRST <body> child, where ~1900px of collage
-              pushed the header below the fold and the visual judge rejected every route. */}
-          <GeneratedImageryBand slots={["a53-home__features-1", "a53-home__features-2", "a53-home__features-2-1", "a53-home__features-3-1", "a53-home__features-3-2", "a53-home__features-3-3", "a53-home__features-5-1", "a53-home__features-7-1", "a53-home__faq-1", "a53-home__faq-2", "a53-home__cta-1"]}/></main>
+        <main>{children}</main>
         <SiteFooter />
         {/* ANALYTICS-FW-1: owner framework v2.1 (core + extended) — one delegated listener set */}
         <AnalyticsProvider currency="USD" />
