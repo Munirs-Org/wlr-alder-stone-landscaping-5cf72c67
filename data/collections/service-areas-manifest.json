@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-28T01:56:44.236Z",
+  "posts": [
+    {
+      "id": "615ba82e-d043-4fd4-9fb2-6aff047df5a8",
+      "title": "Portland, OR",
+      "slug": "portland-or",
+      "url": "/service-areas/portland-or",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "From custom patios and native planting to irrigation and seasonal cleanups, Alder & Stone Landscaping serves residential and commercial properties across.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T01:53:28.050Z"
+    },
+    {
+      "id": "c29f6739-51a6-4e6d-a9dd-d44a3a386f1d",
+      "title": "Beaverton, OR",
+      "slug": "beaverton-or",
+      "url": "/service-areas/beaverton-or",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "From custom patios to native planting, Alder & Stone Landscaping brings thoughtful outdoor design to Beaverton homes and businesses.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T01:53:23.136Z"
+    },
+    {
+      "id": "bb35008e-ee8a-4575-9a5c-03ca41aad868",
+      "title": "Lake Oswego, OR",
+      "slug": "lake-oswego-or",
+      "url": "/service-areas/lake-oswego-or",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Alder & Stone Landscaping brings custom patios, native planting, and year-round yard care to homeowners and businesses across Lake Oswego.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T01:53:30.741Z"
+    },
+    {
+      "id": "b5f7677c-b246-49ec-851c-cc4fa508f279",
+      "title": "Tigard, OR",
+      "slug": "tigard-or",
+      "url": "/service-areas/tigard-or",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Alder & Stone Landscaping brings custom patios, native planting, and dependable lawn care to homes and businesses across Tigard.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T01:53:53.100Z"
+    },
+    {
+      "id": "bc0acda7-9ed5-415e-9bb0-4109929e3221",
+      "title": "Vancouver, WA",
+      "slug": "vancouver-wa",
+      "url": "/service-areas/vancouver-wa",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "From custom patios and native planting to irrigation and ongoing lawn care, Alder & Stone Landscaping designs and maintains outdoor spaces across Vancouver.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T01:53:53.031Z"
+    }
+  ]
+}

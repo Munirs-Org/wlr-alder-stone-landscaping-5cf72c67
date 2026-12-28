@@ -1,0 +1,296 @@
+{
+  "id": "7065182a-0df7-4e47-aa12-8282ed3d1f59",
+  "title": "Irrigation Setup in Tigard",
+  "slug": "irrigation-setup-tigard",
+  "primaryKeyword": "irrigation setup in tigard",
+  "categoryId": "9cf8f2a9-f6d1-4523-8459-4110fa3042e4",
+  "categoryName": "Irrigation Setup",
+  "categorySlug": "irrigation-setup",
+  "tags": [
+    "tigard",
+    "irrigation-setup"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready for Efficient Irrigation in Tigard?",
+      "buttonLink": "/contact?service=Irrigation%20Setup%20in%20Tigard",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your property and watering goals. We'll provide a free landscape quote for irrigation setup in Tigard."
+    },
+    "faqs": [
+      {
+        "answer": "Costs depend on property size, system type, and existing plumbing. We provide a free landscape quote after reviewing your site and watering goals.",
+        "question": "How much does irrigation setup in Tigard cost?"
+      },
+      {
+        "answer": "Yes. We design drip and low-flow zones for native drought-tolerant plantings, garden beds, and turf areas to match each plant's water needs.",
+        "question": "Do you install drip irrigation for native plants?"
+      },
+      {
+        "answer": "We can assess your current system and recommend upgrades, repairs, or a full replacement to improve coverage and efficiency.",
+        "question": "Can you retrofit an existing irrigation system?"
+      },
+      {
+        "answer": "Alder & Stone Landscaping provides irrigation setup in Tigard and surrounding communities. Contact us to confirm service for your address.",
+        "question": "What areas do you serve near Tigard?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Irrigation%20Setup%20in%20Tigard",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Irrigation Setup in Tigard",
+      "subheadline": "Professional irrigation setup in Tigard for healthy, water-wise landscapes. Alder & Stone Landscaping designs and installs efficient systems for homes and businesses."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Professional irrigation setup in Tigard for healthy, water-wise landscapes. Alder & Stone Landscaping designs and installs efficient systems for homes and busin",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment",
+          "stepNumber": 1,
+          "description": "We review your landscape, soil, water pressure, and plant goals to plan the right system."
+        },
+        {
+          "title": "System Design",
+          "stepNumber": 2,
+          "description": "We map zones, heads, valves, and controller placement for even, efficient coverage."
+        },
+        {
+          "title": "Professional Installation",
+          "stepNumber": 3,
+          "description": "Our team installs piping, sprinklers, drip lines, and controls with minimal disruption."
+        },
+        {
+          "title": "Testing & Handoff",
+          "stepNumber": 4,
+          "description": "We test coverage, set schedules, and show you how to manage your new irrigation system."
+        }
+      ],
+      "headline": "Our Irrigation Setup Process"
+    },
+    "features": [
+      {
+        "title": "Water-Wise Design",
+        "description": "Systems tailored to Tigard soils and plant needs for efficient water use."
+      },
+      {
+        "title": "Full-System Installation",
+        "description": "From layout to valves and controllers, we install complete irrigation setups."
+      },
+      {
+        "title": "Native Plant Friendly",
+        "description": "Irrigation plans that support drought-tolerant planting and healthy turf."
+      },
+      {
+        "title": "Residential & Commercial",
+        "description": "Scalable irrigation solutions for homes, businesses, and managed properties."
+      },
+      {
+        "title": "Seasonal Adjustments",
+        "description": "We tune schedules and components as weather and plant needs change."
+      },
+      {
+        "title": "Ongoing Maintenance",
+        "description": "Keep your system running efficiently with routine checks and adjustments."
+      }
+    ],
+    "overview": [
+      "Irrigation setup in Tigard from Alder & Stone Landscaping delivers efficient watering for residential and commercial landscapes. We design and install systems that support native plantings, sod, garden beds, and turf.",
+      "Whether you need a new irrigation system or an upgrade, our team handles layout, installation, and adjustments so your landscape stays healthy while using water wisely."
+    ],
+    "sections": [
+      {
+        "id": "local-irrigation",
+        "bullets": [
+          "Custom irrigation design for Tigard properties",
+          "Efficient sprinkler and drip system installation",
+          "Zoned watering for lawns, beds, and native plants",
+          "Controller setup and schedule programming",
+          "Adjustments for local soil and climate conditions"
+        ],
+        "eyebrow": "Local Irrigation Service",
+        "heading": "Irrigation Setup in Tigard",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping provides irrigation setup in Tigard for homeowners and businesses. We plan and install systems that water efficiently and support healthy landscapes."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Sprinkler systems for lawns and turf",
+          "Drip irrigation for beds and native plantings",
+          "Valves, manifolds, and backflow components",
+          "Smart controller installation and programming",
+          "Coverage testing and head adjustments"
+        ],
+        "eyebrow": "What We Install",
+        "heading": "Complete Irrigation System Setup",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "From underground piping to drip lines and controllers, we install complete irrigation systems tailored to your property's layout and plant water needs."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Irrigation integrated with planting and hardscaping",
+          "Residential and commercial property experience",
+          "Water-wise solutions for native and drought-tolerant plants",
+          "Ongoing maintenance and seasonal adjustments",
+          "Clear communication from design to installation"
+        ],
+        "eyebrow": "Why Work With Us",
+        "heading": "Landscape Experts Serving Tigard",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Alder & Stone Landscaping combines irrigation expertise with full landscape design and maintenance. We help Tigard clients water efficiently while keeping outdoor spaces healthy and attractive."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Irrigation setup for Tigard residences",
+          "Commercial irrigation for local businesses",
+          "Coordination with sod, planting, and hardscape projects",
+          "Seasonal cleanups and system checkups",
+          "Free landscape quote for Tigard properties"
+        ],
+        "eyebrow": "Tigard Service Area",
+        "heading": "Serving Tigard Homes and Businesses",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "We provide irrigation setup in Tigard and work with local homeowners, property managers, and businesses. Contact us to confirm service for your address and schedule a free landscape quote."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Irrigation Setup"
+      },
+      {
+        "sectionId": "included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What an Irrigation Setup Includes"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Pacific Northwest Yards"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Irrigation Setup Details",
+        "href": "/services/irrigation-setup",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Tigard, OR",
+        "href": "/service-areas/tigard-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Irrigation Setup",
+      "href": "/services/irrigation-setup"
+    },
+    "parentArea": {
+      "title": "Tigard, OR",
+      "href": "/service-areas/tigard-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Irrigation Setup in Tigard",
+    "firstH2": "Explore Irrigation Setup In Tigard",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/irrigation-setup-tigard",
+        "name": "Irrigation Setup in Tigard",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover irrigation setup in tigard with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+        "serviceType": "irrigation setup in tigard"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does irrigation setup in Tigard cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Costs depend on property size, system type, and existing plumbing. We provide a free landscape quote after reviewing your site and watering goals.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you install drip irrigation for native plants?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We design drip and low-flow zones for native drought-tolerant plantings, garden beds, and turf areas to match each plant's water needs.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you retrofit an existing irrigation system?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We can assess your current system and recommend upgrades, repairs, or a full replacement to improve coverage and efficiency.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What areas do you serve near Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Alder & Stone Landscaping provides irrigation setup in Tigard and surrounding communities. Contact us to confirm service for your address.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover irrigation setup in tigard with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Irrigation Setup In Tigard | Alder & Stone Landscaping",
+    "keywordDensity": 5.97,
+    "primaryKeyword": "irrigation setup in tigard",
+    "metaDescription": "Discover irrigation setup in tigard with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:03.253Z"
+}

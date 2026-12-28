@@ -1,0 +1,339 @@
+{
+  "id": "615ba82e-d043-4fd4-9fb2-6aff047df5a8",
+  "title": "Portland, OR",
+  "slug": "portland-or",
+  "primaryKeyword": "landscaping in portland",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Improve Your Portland Landscape?",
+      "buttonLink": "/contact?service=Landscaping%20in%20Portland",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your patio, planting, irrigation, or maintenance needs. We will follow up with next steps and a free quote."
+    },
+    "faqs": [
+      {
+        "answer": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf installation, retaining walls, seasonal yard cleanups, irrigation setup, and ongoing lawn maintenance for residential and commercial properties.",
+        "question": "What landscaping services are available in Portland?"
+      },
+      {
+        "answer": "Yes. We design, install, and maintain outdoor spaces for homes and commercial sites, from patios and planting to irrigation and seasonal cleanups.",
+        "question": "Do you work with both residential and commercial properties in Portland?"
+      },
+      {
+        "answer": "Share your project details through our contact page or call us. We will review your property, confirm scope, and schedule a time to walk through the work.",
+        "question": "How do I request a free landscape quote in Portland?"
+      },
+      {
+        "answer": "Retaining walls and careful grading can turn sloped or uneven ground into usable outdoor space. We assess the site and recommend wall, patio, and planting options that fit.",
+        "question": "Can you help with sloped yards or drainage issues?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscaping%20in%20Portland",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Landscaping in Portland",
+      "subheadline": "From custom patios and native planting to irrigation and seasonal cleanups, Alder & Stone Landscaping serves residential and commercial properties across Portland. Share your goals and request a free landscape quote."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "From custom patios and native planting to irrigation and seasonal cleanups, Alder & Stone Landscaping serves residential and commercial properties across Portla",
+    "process": {
+      "steps": [
+        {
+          "title": "Share Your Project",
+          "stepNumber": 1,
+          "description": "Tell us about your property, goals, and timeline by phone or through the contact page."
+        },
+        {
+          "title": "Site Review and Quote",
+          "stepNumber": 2,
+          "description": "We review the space, discuss options, and provide a free landscape quote with clear scope."
+        },
+        {
+          "title": "Design and Installation",
+          "stepNumber": 3,
+          "description": "Our crew prepares the site and installs patios, planting, walls, sod, or irrigation to plan."
+        },
+        {
+          "title": "Ongoing Care",
+          "stepNumber": 4,
+          "description": "Keep the landscape healthy with seasonal cleanups, lawn maintenance, and irrigation adjustments."
+        }
+      ],
+      "headline": "How We Plan and Complete Your Portland Landscape"
+    },
+    "features": [
+      {
+        "title": "Custom Patio Design",
+        "description": "Paver patios and walkways shaped around how you gather, dine, and move through the yard."
+      },
+      {
+        "title": "Native Planting",
+        "description": "Drought-tolerant plants selected for Portland soils and seasons to reduce watering needs."
+      },
+      {
+        "title": "Retaining Walls",
+        "description": "Walls that turn sloped or uneven ground into usable terraces and defined outdoor rooms."
+      },
+      {
+        "title": "Irrigation Setup",
+        "description": "Efficient watering zones for lawns, beds, and new plantings, with controls you can manage."
+      },
+      {
+        "title": "Seasonal Cleanups",
+        "description": "Yard cleanups and ongoing lawn maintenance that keep residential and commercial properties presentable."
+      },
+      {
+        "title": "Sod and Turf",
+        "description": "Fresh sod and turf installation for worn lawns, new builds, and commercial grounds."
+      }
+    ],
+    "overview": [
+      "This page covers landscaping in Portland from Alder & Stone Landscaping, including patios, native planting, sod, retaining walls, irrigation, cleanups, and lawn maintenance. It is built for homeowners and property managers who want an outdoor space that works.",
+      "Use this page to see what we offer in Portland, how scheduling works, and answers to common local questions. When you are ready, request a free landscape quote and we will help you plan the next step."
+    ],
+    "sections": [
+      {
+        "id": "portland-landscaping",
+        "bullets": [
+          "Custom patios and paver installation for outdoor living",
+          "Native drought-tolerant planting that suits Portland soils",
+          "Sod and turf installation for lawns and commercial grounds",
+          "Retaining walls that manage grade and define spaces",
+          "Irrigation setup and seasonal lawn maintenance",
+          "Seasonal yard cleanups for homes and businesses"
+        ],
+        "eyebrow": "Portland Service Area",
+        "heading": "Landscaping in Portland Built Around Your Property",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping designs, installs, and maintains outdoor spaces for residential and commercial properties across Portland. From patios and retaining walls to native planting and irrigation, every project is planned around your site, soil, and how you want to use the yard."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "[Patio and paver installation](/local-services/patio-and-paver-installation-portland) for patios, walkways, and gathering areas",
+          "[Native planting design](/local-services/native-planting-design-portland) with drought-tolerant species for Portland conditions",
+          "[Retaining walls](/local-services/retaining-walls-portland) for sloped yards, terraces, and grade changes",
+          "[Irrigation setup](/local-services/irrigation-setup-portland) with efficient watering for lawns and beds",
+          "[Seasonal lawn maintenance](/local-services/seasonal-lawn-maintenance-portland) and yard cleanups",
+          "Sod and turf installation for new lawns and repairs"
+        ],
+        "eyebrow": "What We Offer",
+        "heading": "Landscaping Services Available in Portland",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Choose a single upgrade or a full outdoor plan. We handle design, installation, and ongoing care so your Portland property stays functional, tidy, and water-wise through every season."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Share your project goals, property type, and timeline",
+          "Receive a free landscape quote with a clear scope",
+          "Confirm scheduling for installation, cleanup, or maintenance",
+          "Review the [service areas](/service-areas) we cover around Portland",
+          "Contact our team through the [contact page](/contact) anytime"
+        ],
+        "eyebrow": "Scheduling & Service Area",
+        "heading": "How Scheduling Works in Portland",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Tell us what you need and we will confirm scope, timing, and next steps before work begins. We serve Portland properties and nearby communities, including [Beaverton](/service-areas/beaverton-or), with clear communication from quote to final walkthrough."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Native and drought-tolerant planting reduces water demand",
+          "Paver patios and walls are laid out for drainage and use",
+          "Irrigation zones are set to support lawns and beds",
+          "Seasonal cleanups keep properties tidy through the year",
+          "Residential and commercial crews work around your schedule"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Outdoor Design Built for Portland Conditions",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Portland yards face wet winters, dry summers, and varied soil. We match materials, plants, and irrigation to local conditions so your landscape looks intentional and performs well year after year."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "portland-landscaping",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping in Portland Built Around Your Property"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Services Available in Portland"
+      },
+      {
+        "sectionId": "scheduling",
+        "url": "/wlr-placeholder.svg",
+        "alt": "How Scheduling Works in Portland"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Patio And Paver Installation in Portland",
+        "href": "/local-services/patio-and-paver-installation-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Portland",
+        "href": "/local-services/native-planting-design-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Portland",
+        "href": "/local-services/retaining-walls-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Portland",
+        "href": "/local-services/irrigation-setup-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Portland",
+        "href": "/local-services/seasonal-lawn-maintenance-portland",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Patio And Paver Installation",
+        "slug": "patio-and-paver-installation",
+        "href": "/local-services/patio-and-paver-installation-portland",
+        "excerpt": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Native Planting Design",
+        "slug": "native-planting-design",
+        "href": "/local-services/native-planting-design-portland",
+        "excerpt": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Retaining Walls",
+        "slug": "retaining-walls",
+        "href": "/local-services/retaining-walls-portland",
+        "excerpt": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Irrigation Setup",
+        "slug": "irrigation-setup",
+        "href": "/local-services/irrigation-setup-portland",
+        "excerpt": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Seasonal Lawn Maintenance",
+        "slug": "seasonal-lawn-maintenance",
+        "href": "/local-services/seasonal-lawn-maintenance-portland",
+        "excerpt": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscaping in Portland",
+    "firstH2": "Explore Landscaping In Portland",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/service-areas/portland-or",
+        "name": "Landscaping in Portland",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover landscaping in portland with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+        "serviceType": "landscaping in portland"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What landscaping services are available in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf installation, retaining walls, seasonal yard cleanups, irrigation setup, and ongoing lawn maintenance for residential and commercial properties.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with both residential and commercial properties in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We design, install, and maintain outdoor spaces for homes and commercial sites, from patios and planting to irrigation and seasonal cleanups.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I request a free landscape quote in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Share your project details through our contact page or call us. We will review your property, confirm scope, and schedule a time to walk through the work.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you help with sloped yards or drainage issues?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Retaining walls and careful grading can turn sloped or uneven ground into usable outdoor space. We assess the site and recommend wall, patio, and planting options that fit.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover landscaping in portland with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Landscaping In Portland | Alder & Stone Landscaping",
+    "keywordDensity": 1.35,
+    "primaryKeyword": "landscaping in portland",
+    "metaDescription": "Discover landscaping in portland with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:28.050Z"
+}

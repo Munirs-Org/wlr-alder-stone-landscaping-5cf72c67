@@ -1,0 +1,337 @@
+{
+  "id": "cf86856c-65db-4397-8a42-cc073fa3d4fe",
+  "title": "Native Planting Design",
+  "slug": "native-planting-design",
+  "primaryKeyword": "native planting design",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request a Free Landscape Quote",
+      "buttonLink": "/contact?service=Native%20Planting%20Design",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your property and goals. We will follow up with next steps for your native planting design."
+    },
+    "faqs": [
+      {
+        "answer": "It is a planning approach that uses regionally adapted plants to create layered beds that fit local soil, rainfall and wildlife. The result is a landscape that needs less water and maintenance once established.",
+        "question": "What is native planting design?"
+      },
+      {
+        "answer": "Not when they are designed with structure. We use clear bed edges, grouped plantings and year-round species so the landscape reads as intentional in every season.",
+        "question": "Will native plants look messy?"
+      },
+      {
+        "answer": "Yes. Many clients keep turf where kids or pets need it and convert sunny or sloped areas to native beds. The design balances function, habitat and maintenance.",
+        "question": "Can native planting replace part of my lawn?"
+      },
+      {
+        "answer": "Yes. We provide native planting design for residential and commercial sites across Portland, Beaverton, Lake Oswego, Tigard and Vancouver, WA.",
+        "question": "Do you serve commercial properties?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Native%20Planting%20Design",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Native Planting Design",
+      "subheadline": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "internalLinks": "/services, /contact, /services/retaining-walls, /local-services/native-planting-design-portland, /local-services/native-planting-design-beaverton, /local-services/native-planting-design-lake-oswego, /local-services/native-planting-design-tigard, /local-services/native-planting-design-vancouver"
+    },
+    "excerpt": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties.",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Visit and Assessment",
+          "stepNumber": 1,
+          "description": "We review soil, drainage, sun exposure, slope and existing plants to understand what the site supports."
+        },
+        {
+          "title": "Concept and Plant Palette",
+          "stepNumber": 2,
+          "description": "You receive a native planting plan with bed layout, species list and spacing tailored to your goals."
+        },
+        {
+          "title": "Installation Coordination",
+          "stepNumber": 3,
+          "description": "We coordinate soil prep, planting, mulch and irrigation so new plants establish well."
+        },
+        {
+          "title": "Establishment Care",
+          "stepNumber": 4,
+          "description": "Seasonal cleanup and care notes help your native beds fill in and thrive over time."
+        }
+      ],
+      "headline": "How the Design Process Works"
+    },
+    "features": [
+      {
+        "title": "Lower Water Demand",
+        "description": "Native species adapt to local rainfall and need less irrigation once roots are established."
+      },
+      {
+        "title": "Year-Round Interest",
+        "description": "Layered trees, shrubs, grasses and perennials keep beds looking intentional in every season."
+      },
+      {
+        "title": "Pollinator Friendly",
+        "description": "Regionally adapted plants support bees, butterflies and birds while adding movement and color."
+      },
+      {
+        "title": "Soil and Slope Solutions",
+        "description": "Deep-rooted natives help stabilize soil and pair well with retaining walls on graded lots."
+      },
+      {
+        "title": "Phased Installation",
+        "description": "Design plans can be installed in stages, so you can spread the work across seasons."
+      },
+      {
+        "title": "Local Climate Fit",
+        "description": "Plant palettes are chosen for Portland area sun, soil and winter wet conditions."
+      }
+    ],
+    "overview": [
+      "Native planting design is a planning service for homeowners and commercial property managers who want resilient, low-water landscapes. We create layered beds using regionally adapted plants that fit local soil and rainfall.",
+      "The outcome is a landscape that looks intentional in every season, supports pollinators and needs less irrigation once established. Plans are tailored to your site and can be installed in phases."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Site assessment of soil, sun, drainage and slope",
+          "Plant palette matched to Portland area climate",
+          "Layered beds for year-round structure and color",
+          "Drought-tolerant species that establish over time",
+          "Clear planting plan and spacing for easy installation"
+        ],
+        "eyebrow": "Native Planting Design",
+        "heading": "Explore Native Planting Design",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Native planting design replaces thirsty turf with regionally adapted trees, shrubs, grasses and perennials that thrive in local soil and rainfall. We plan layered beds that look intentional in every season and need less water once established."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Plant list with mature sizes and spacing",
+          "Bed layout and edge definition",
+          "Soil preparation and mulch recommendations",
+          "Irrigation coordination for new plantings",
+          "Phased installation options for budget control",
+          "Pair with [retaining walls](/services/retaining-walls) on sloped sites"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "What the Design Delivers",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Every native planting design package is built around your property's conditions and how you want the space to feel. You get a practical plan you can install in phases or all at once."
+        ]
+      },
+      {
+        "id": "native-vs-turf",
+        "table": {
+          "rows": [
+            [
+              "Water needs",
+              "Lower once established",
+              "Regular irrigation"
+            ],
+            [
+              "Maintenance",
+              "Seasonal pruning and cleanup",
+              "Frequent mowing and feeding"
+            ],
+            [
+              "Wildlife value",
+              "Supports pollinators and birds",
+              "Limited habitat value"
+            ],
+            [
+              "Seasonal interest",
+              "Year-round structure and bloom",
+              "Green but uniform"
+            ],
+            [
+              "Soil health",
+              "Deep roots improve soil",
+              "Compaction and thatch"
+            ]
+          ],
+          "headers": [
+            "Factor",
+            "Native Planting",
+            "Traditional Turf"
+          ]
+        },
+        "bullets": [
+          "Native beds need less water after establishment",
+          "Turf still works for play and pet areas",
+          "Mixing both gives function and habitat",
+          "Design decides where each performs best"
+        ],
+        "eyebrow": "Native vs. Turf",
+        "heading": "Native Planting vs. Traditional Turf",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Native beds and traditional lawns perform differently over time. This comparison helps you decide where to keep turf and where native planting design adds more value."
+        ]
+      },
+      {
+        "id": "service-areas",
+        "bullets": [
+          "[Portland, OR](/local-services/native-planting-design-portland)",
+          "[Beaverton, OR](/local-services/native-planting-design-beaverton)",
+          "[Lake Oswego, OR](/local-services/native-planting-design-lake-oswego)",
+          "[Tigard, OR](/local-services/native-planting-design-tigard)",
+          "[Vancouver, WA](/local-services/native-planting-design-vancouver)",
+          "See all [services](/services) and [contact us](/contact)"
+        ],
+        "eyebrow": "Service Areas",
+        "heading": "Native Planting Design Across the Region",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "We provide native planting design for homes and commercial properties across the Portland metro and Vancouver, WA. Local climate and soil conditions guide every plan."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Native Planting Design"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What the Design Delivers"
+      },
+      {
+        "sectionId": "native-vs-turf",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Native Planting vs. Traditional Turf"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Native Planting Design in Portland",
+        "href": "/local-services/native-planting-design-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Beaverton",
+        "href": "/local-services/native-planting-design-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Lake Oswego",
+        "href": "/local-services/native-planting-design-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Tigard",
+        "href": "/local-services/native-planting-design-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Vancouver",
+        "href": "/local-services/native-planting-design-vancouver",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Native Planting Design",
+    "firstH2": "Explore Native Planting Design",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/services/native-planting-design",
+        "name": "Native Planting Design",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Native planting design from Alder & Stone Landscaping: drought-tolerant gardens for Portland, Beaverton, Lake Oswego, Tigard and Vancouver, OR & WA.",
+        "serviceType": "native planting design"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is native planting design?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It is a planning approach that uses regionally adapted plants to create layered beds that fit local soil, rainfall and wildlife. The result is a landscape that needs less water and maintenance once established.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will native plants look messy?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not when they are designed with structure. We use clear bed edges, grouped plantings and year-round species so the landscape reads as intentional in every season.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can native planting replace part of my lawn?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Many clients keep turf where kids or pets need it and convert sunny or sloped areas to native beds. The design balances function, habitat and maintenance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve commercial properties?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We provide native planting design for residential and commercial sites across Portland, Beaverton, Lake Oswego, Tigard and Vancouver, WA.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Native planting design from Alder & Stone Landscaping: drought-tolerant gardens for Portland, Beaverton, Lake Oswego, Tigard and Vancouver, OR & WA."
+      }
+    ],
+    "metaTitle": "Native Planting Design | Alder & Stone Landscaping",
+    "keywordDensity": 5.56,
+    "primaryKeyword": "native planting design",
+    "metaDescription": "Native planting design from Alder & Stone Landscaping: drought-tolerant gardens for Portland, Beaverton, Lake Oswego, Tigard and Vancouver, OR & WA.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:52:42.288Z"
+}

@@ -1,0 +1,339 @@
+{
+  "id": "5d81d65f-516e-414e-8d0e-ec60d7f8c54a",
+  "title": "Retaining Walls",
+  "slug": "retaining-walls",
+  "primaryKeyword": "retaining walls",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Build Your Retaining Wall?",
+      "buttonLink": "/contact?service=Retaining%20Walls",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your slope, drainage, or outdoor project. We will schedule a site visit and provide a clear plan for your retaining wall."
+    },
+    "faqs": [
+      {
+        "answer": "It depends on height, soil, drainage, and load. We assess your site and recommend block, stone, or segmental systems that fit the conditions and your budget.",
+        "question": "What type of retaining wall is best for my yard?"
+      },
+      {
+        "answer": "Yes. Water pressure is the most common cause of wall failure. We install drainage stone, weep holes, and proper backfill so water moves away from the wall.",
+        "question": "Do retaining walls need drainage?"
+      },
+      {
+        "answer": "Yes. Terraced and hillside walls are common. We design the layout to manage grade changes and create usable level space.",
+        "question": "Can you build a retaining wall on a slope?"
+      },
+      {
+        "answer": "Yes. We handle residential and commercial retaining wall projects, including walls integrated with patios, planting, and irrigation.",
+        "question": "Do you install retaining walls for commercial properties?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Retaining%20Walls",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Retaining Walls",
+      "subheadline": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "tigardLink": "/local-services/retaining-walls-tigard",
+      "contactLink": "/contact",
+      "portlandLink": "/local-services/retaining-walls-portland",
+      "servicesLink": "/services",
+      "beavertonLink": "/local-services/retaining-walls-beaverton",
+      "vancouverLink": "/local-services/retaining-walls-vancouver",
+      "irrigationLink": "/services/irrigation-setup",
+      "lakeOswegoLink": "/local-services/retaining-walls-lake-oswego"
+    },
+    "excerpt": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space.",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Visit & Layout",
+          "stepNumber": 1,
+          "description": "We assess the slope, drainage, and access, then recommend a wall type and layout."
+        },
+        {
+          "title": "Base Preparation",
+          "stepNumber": 2,
+          "description": "We excavate, compact the base, and set drainage stone for a stable foundation."
+        },
+        {
+          "title": "Wall Installation",
+          "stepNumber": 3,
+          "description": "Block or stone is set, leveled, and secured with proper backfill and drainage."
+        },
+        {
+          "title": "Finishing & Cleanup",
+          "stepNumber": 4,
+          "description": "Capstones, grading, and cleanup leave a finished wall ready for planting or use."
+        }
+      ],
+      "headline": "How We Build Your Retaining Wall"
+    },
+    "features": [
+      {
+        "title": "Erosion Control",
+        "description": "Walls hold back soil and redirect water to protect your yard and structures."
+      },
+      {
+        "title": "Usable Outdoor Space",
+        "description": "Terraced walls create level areas for patios, lawns, and garden beds."
+      },
+      {
+        "title": "Drainage Built In",
+        "description": "Proper backfill and drainage stone prevent water pressure and wall failure."
+      },
+      {
+        "title": "Clean Finishes",
+        "description": "Straight lines, secure capstones, and tidy edges that complement your landscape."
+      },
+      {
+        "title": "Residential & Commercial",
+        "description": "Walls for homes, businesses, and shared outdoor spaces across the Portland metro."
+      },
+      {
+        "title": "Integrated Landscaping",
+        "description": "Pair walls with patios, planting, irrigation, and turf for a complete outdoor upgrade."
+      }
+    ],
+    "overview": [
+      "Retaining walls from Alder & Stone Landscaping turn sloped, eroding, or cramped yards into stable, usable outdoor space. We design and install block and stone walls for residential and commercial properties across the Portland metro area.",
+      "Whether you need a low garden wall, a terraced hillside, or a structural wall that holds back a driveway, our team handles layout, base preparation, drainage, and finishing so the wall performs for years."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "bullets": [
+          "Block, stone, and segmental wall systems",
+          "Terraced and hillside retaining solutions",
+          "Drainage and backfill included",
+          "Residential and commercial installations",
+          "Designed to fit your yard and budget",
+          "Clean, level finishes that last"
+        ],
+        "eyebrow": "Retaining Walls",
+        "heading": "Explore Retaining Walls",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Retaining walls solve grade problems and add structure to your landscape. We build walls that manage water, prevent erosion, and create level space for patios, lawns, and planting beds."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Site assessment and wall layout",
+          "Excavation and compacted base preparation",
+          "Drainage stone and weep holes",
+          "Block, stone, or segmental wall installation",
+          "Capstones and finishing details",
+          "Cleanup and haul-away of debris"
+        ],
+        "eyebrow": "What We Build",
+        "heading": "Built for Drainage and Stability",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Every wall starts with a properly compacted base and correct drainage. We handle excavation, base material, drainage stone, and wall alignment so the finished structure stays straight and stable."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Walls integrated with patios and planting",
+          "Drainage planned from the start",
+          "Clear communication and tidy job sites",
+          "Residential and commercial project experience",
+          "Serving Portland, Beaverton, Lake Oswego, Tigard, and Vancouver"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Landscaping Walls That Last",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Alder & Stone Landscaping focuses on walls that look intentional and perform under pressure. We coordinate retaining walls with patios, planting, irrigation, and turf so your whole yard works together."
+        ]
+      },
+      {
+        "id": "service-areas",
+        "table": {
+          "rows": [
+            [
+              "Portland, OR",
+              "/local-services/retaining-walls-portland"
+            ],
+            [
+              "Beaverton, OR",
+              "/local-services/retaining-walls-beaverton"
+            ],
+            [
+              "Lake Oswego, OR",
+              "/local-services/retaining-walls-lake-oswego"
+            ],
+            [
+              "Tigard, OR",
+              "/local-services/retaining-walls-tigard"
+            ],
+            [
+              "Vancouver, WA",
+              "/local-services/retaining-walls-vancouver"
+            ]
+          ],
+          "headers": [
+            "City",
+            "Local Service Page"
+          ]
+        },
+        "bullets": [
+          "Portland, OR",
+          "Beaverton, OR",
+          "Lake Oswego, OR",
+          "Tigard, OR",
+          "Vancouver, WA"
+        ],
+        "eyebrow": "Service Areas",
+        "heading": "Retaining Walls Across Portland and Nearby Cities",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "We install retaining walls throughout Portland, Beaverton, Lake Oswego, Tigard, and Vancouver. Visit your city page for local details or contact us to schedule a site visit."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Retaining Walls"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Drainage and Stability"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Walls That Last"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Retaining Walls in Portland",
+        "href": "/local-services/retaining-walls-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Beaverton",
+        "href": "/local-services/retaining-walls-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Lake Oswego",
+        "href": "/local-services/retaining-walls-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Tigard",
+        "href": "/local-services/retaining-walls-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Vancouver",
+        "href": "/local-services/retaining-walls-vancouver",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Retaining Walls",
+    "firstH2": "Explore Retaining Walls",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/services/retaining-walls",
+        "name": "Retaining Walls",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover retaining walls with Alder & Stone Landscaping. Custom stone and block wall design, drainage, and installation across Portland, OR.",
+        "serviceType": "retaining walls"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What type of retaining wall is best for my yard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It depends on height, soil, drainage, and load. We assess your site and recommend block, stone, or segmental systems that fit the conditions and your budget.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do retaining walls need drainage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Water pressure is the most common cause of wall failure. We install drainage stone, weep holes, and proper backfill so water moves away from the wall.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you build a retaining wall on a slope?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Terraced and hillside walls are common. We design the layout to manage grade changes and create usable level space.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you install retaining walls for commercial properties?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We handle residential and commercial retaining wall projects, including walls integrated with patios, planting, and irrigation.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover retaining walls with Alder & Stone Landscaping. Custom stone and block wall design, drainage, and installation across Portland, OR."
+      }
+    ],
+    "metaTitle": "Retaining Walls from Alder & Stone Landscaping",
+    "keywordDensity": 2.96,
+    "primaryKeyword": "retaining walls",
+    "metaDescription": "Discover retaining walls with Alder & Stone Landscaping. Custom stone and block wall design, drainage, and installation across Portland, OR.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:52:47.216Z"
+}

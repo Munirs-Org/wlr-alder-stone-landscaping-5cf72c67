@@ -1,0 +1,299 @@
+{
+  "id": "6c7f4378-9d5e-4b40-8c6c-56a24b332553",
+  "title": "Retaining Walls in Tigard",
+  "slug": "retaining-walls-tigard",
+  "primaryKeyword": "retaining walls in tigard",
+  "categoryId": "5008d2fd-7767-4202-8bca-a95246d6ff93",
+  "categoryName": "Retaining Walls",
+  "categorySlug": "retaining-walls",
+  "tags": [
+    "tigard",
+    "retaining-walls"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready For Retaining Walls In Tigard?",
+      "buttonLink": "/contact?service=Retaining%20Walls%20in%20Tigard",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your slope, drainage, and outdoor goals. Request a free landscape quote from Alder & Stone Landscaping for your Tigard property."
+    },
+    "faqs": [
+      {
+        "answer": "Alder & Stone Landscaping builds retaining walls for residential and commercial properties, including garden walls, sloped yard walls, and walls integrated with patios, planting, and turf.",
+        "question": "What types of retaining walls do you build in Tigard?"
+      },
+      {
+        "answer": "We consider grade, water movement, and drainage coordination during planning so the wall and surrounding landscape handle seasonal moisture effectively.",
+        "question": "How do you plan drainage for a retaining wall?"
+      },
+      {
+        "answer": "Yes. We design walls alongside custom patio and paver installation, native drought tolerant planting, sod, and irrigation so the finished outdoor space feels cohesive.",
+        "question": "Can a retaining wall be combined with a patio or native planting?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping provides retaining wall and landscape services for both residential and commercial properties in Tigard.",
+        "question": "Do you serve commercial properties in Tigard?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Retaining%20Walls%20in%20Tigard",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Retaining Walls in Tigard",
+      "subheadline": "Build stable, beautiful outdoor spaces with custom retaining walls for Tigard homes and commercial properties. Alder & Stone Landscaping designs and installs walls that fit your site and landscape."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "internalLinks": "/, /contact, /local-services/retaining-walls-vancouver, /services/retaining-walls, /service-areas/tigard-or"
+    },
+    "excerpt": "Build stable, beautiful outdoor spaces with custom retaining walls for Tigard homes and commercial properties. Alder & Stone Landscaping designs and installs wa",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Consultation",
+          "stepNumber": 1,
+          "description": "We discuss your slope, drainage, access, and how you want to use the outdoor space."
+        },
+        {
+          "title": "Design & Material Plan",
+          "stepNumber": 2,
+          "description": "We outline wall layout, materials, drainage, and connections to patios, planting, and turf."
+        },
+        {
+          "title": "Installation",
+          "stepNumber": 3,
+          "description": "Our team prepares the base, builds the wall, and coordinates drainage and surrounding landscape elements."
+        },
+        {
+          "title": "Final Walkthrough",
+          "stepNumber": 4,
+          "description": "We review the completed wall, cleanup, and next steps for planting, irrigation, or maintenance."
+        }
+      ],
+      "headline": "How We Build Retaining Walls In Tigard"
+    },
+    "features": [
+      {
+        "title": "Custom Wall Design",
+        "description": "Retaining walls planned around your slope, drainage, and outdoor living goals."
+      },
+      {
+        "title": "Paver & Patio Integration",
+        "description": "Walls that connect cleanly with patios, walkways, and paver installation."
+      },
+      {
+        "title": "Native Planting Support",
+        "description": "Drought tolerant planting and turf transitions that soften and stabilize wall areas."
+      },
+      {
+        "title": "Residential & Commercial",
+        "description": "Retaining wall service for Tigard homes, businesses, and managed properties."
+      },
+      {
+        "title": "Drainage Coordination",
+        "description": "Grade and drainage considered so walls perform well through seasonal weather."
+      },
+      {
+        "title": "Ongoing Landscape Care",
+        "description": "Seasonal cleanups, irrigation setup, and lawn maintenance to support the finished space."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping provides retaining walls in Tigard for residential and commercial properties. We design and install walls that manage grade changes, define outdoor rooms, and support patios, planting, and turf.",
+      "Whether you need a low garden wall or a structural wall for a sloped yard, our team coordinates layout, drainage, and materials with your broader landscape plan. Request a free landscape quote to start."
+    ],
+    "sections": [
+      {
+        "id": "local-retaining-walls",
+        "bullets": [
+          "Designed for Tigard yards and commercial sites",
+          "Drainage and grade considered from the start",
+          "Materials matched to your landscape style",
+          "Walls integrated with patios, planting, and turf",
+          "Clear layout and installation planning"
+        ],
+        "eyebrow": "Local Retaining Walls",
+        "heading": "Retaining Walls In Tigard Built For Stability",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "From sloped yards to commercial grade changes, our retaining walls in Tigard are planned around your site conditions, drainage needs, and outdoor design goals. We help homeowners and property managers create usable, lasting spaces."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Site review and wall layout planning",
+          "Base prep and block or stone installation",
+          "Drainage coordination behind the wall",
+          "Integration with patios and paver areas",
+          "Planting and turf transitions around walls",
+          "Cleanup and final project walkthrough"
+        ],
+        "eyebrow": "Service Scope",
+        "heading": "What Our Retaining Wall Service Includes",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our retaining wall service covers planning, material selection, base preparation, wall construction, and drainage coordination. We also consider how the wall connects to patios, native planting, sod, and irrigation for a cohesive outdoor space."
+        ]
+      },
+      {
+        "id": "why-alder-stone",
+        "bullets": [
+          "Residential and commercial project experience",
+          "Outdoor design thinking beyond the wall",
+          "Native and drought tolerant planting options",
+          "Coordination with irrigation and turf work",
+          "Seasonal cleanup and maintenance support"
+        ],
+        "eyebrow": "Local Advantage",
+        "heading": "Why Tigard Properties Choose Alder & Stone",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Alder & Stone Landscaping brings landscape and outdoor design expertise to every retaining wall project in Tigard. We look at the whole property, not just the wall, so your finished space works for daily use and long term upkeep."
+        ]
+      },
+      {
+        "id": "project-planning",
+        "bullets": [
+          "Share your goals and site photos",
+          "Review wall location and drainage needs",
+          "Choose materials and landscape connections",
+          "Request a free landscape quote",
+          "Schedule installation around your timeline"
+        ],
+        "eyebrow": "Project Planning",
+        "heading": "Planning Your Retaining Wall Project",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Start with a conversation about your slope, drainage, and how you want to use the space. We help you choose a wall approach that fits your property and connects with patios, planting, irrigation, and lawn areas."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Retaining Walls"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Drainage and Stability"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Walls That Last"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Retaining Walls Details",
+        "href": "/services/retaining-walls",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Tigard, OR",
+        "href": "/service-areas/tigard-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Retaining Walls",
+      "href": "/services/retaining-walls"
+    },
+    "parentArea": {
+      "title": "Tigard, OR",
+      "href": "/service-areas/tigard-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Retaining Walls in Tigard",
+    "firstH2": "Explore Retaining Walls In Tigard",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/retaining-walls-tigard",
+        "name": "Retaining Walls in Tigard",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover retaining walls in Tigard with Alder & Stone Landscaping. Custom wall design, drainage, and planting for residential and commercial sites.",
+        "serviceType": "retaining walls in tigard"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What types of retaining walls do you build in Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Alder & Stone Landscaping builds retaining walls for residential and commercial properties, including garden walls, sloped yard walls, and walls integrated with patios, planting, and turf.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do you plan drainage for a retaining wall?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We consider grade, water movement, and drainage coordination during planning so the wall and surrounding landscape handle seasonal moisture effectively.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can a retaining wall be combined with a patio or native planting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We design walls alongside custom patio and paver installation, native drought tolerant planting, sod, and irrigation so the finished outdoor space feels cohesive.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve commercial properties in Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping provides retaining wall and landscape services for both residential and commercial properties in Tigard.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover retaining walls in Tigard with Alder & Stone Landscaping. Custom wall design, drainage, and planting for residential and commercial sites."
+      }
+    ],
+    "metaTitle": "Retaining Walls In Tigard | Alder & Stone Landscaping",
+    "keywordDensity": 3.1,
+    "primaryKeyword": "retaining walls in tigard",
+    "metaDescription": "Discover retaining walls in Tigard with Alder & Stone Landscaping. Custom wall design, drainage, and planting for residential and commercial sites.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:55:20.072Z"
+}

@@ -1,0 +1,340 @@
+{
+  "id": "b5f7677c-b246-49ec-851c-cc4fa508f279",
+  "title": "Tigard, OR",
+  "slug": "tigard-or",
+  "primaryKeyword": "landscaping in tigard",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Transform Your Tigard Yard?",
+      "buttonLink": "/contact?service=Landscaping%20in%20Tigard",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your property and goals. Alder & Stone Landscaping will follow up with a free landscape quote for your Tigard project."
+    },
+    "faqs": [
+      {
+        "answer": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf installation, retaining walls, seasonal yard cleanups, irrigation setup, and ongoing lawn maintenance in Tigard.",
+        "question": "What landscaping services are available in Tigard?"
+      },
+      {
+        "answer": "Contact us through our [contact page](/contact) to request a free landscape quote. We will review your property and outline the next steps for your project.",
+        "question": "How do I schedule landscaping in Tigard?"
+      },
+      {
+        "answer": "Yes. We provide landscaping and outdoor design for both residential and commercial properties in Tigard, including patios, planting, irrigation, and maintenance.",
+        "question": "Do you serve commercial properties in Tigard?"
+      },
+      {
+        "answer": "We discuss your goals, review the site, and recommend a scope of work. You receive a clear quote for the services you need.",
+        "question": "What should I expect during a landscape quote?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscaping%20in%20Tigard",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Landscaping in Tigard",
+      "subheadline": "Alder & Stone Landscaping brings custom patios, native planting, and dependable lawn care to homes and businesses across Tigard. Request a free landscape quote and let's shape your outdoor space."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Alder & Stone Landscaping brings custom patios, native planting, and dependable lawn care to homes and businesses across Tigard. Request a free landscape quote ",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Free Quote",
+          "stepNumber": 1,
+          "description": "Share your property details and goals through our contact page."
+        },
+        {
+          "title": "Site Walk and Design",
+          "stepNumber": 2,
+          "description": "We review your yard, discuss options, and outline a clear plan."
+        },
+        {
+          "title": "Installation",
+          "stepNumber": 3,
+          "description": "Our crew builds patios, walls, planting, irrigation, and turf."
+        },
+        {
+          "title": "Ongoing Care",
+          "stepNumber": 4,
+          "description": "Seasonal cleanups and lawn maintenance keep your landscape looking its best."
+        }
+      ],
+      "headline": "How We Bring Your Tigard Landscape to Life"
+    },
+    "features": [
+      {
+        "title": "Custom Patio Design",
+        "description": "Paver patios and outdoor living areas built to fit your yard and lifestyle."
+      },
+      {
+        "title": "Native Drought-Tolerant Planting",
+        "description": "Low-water plants selected for Tigard's climate and soil."
+      },
+      {
+        "title": "Retaining Walls",
+        "description": "Sturdy walls that manage slopes and add structure to your landscape."
+      },
+      {
+        "title": "Irrigation Setup",
+        "description": "Efficient watering systems that keep plants healthy without waste."
+      },
+      {
+        "title": "Seasonal Cleanups",
+        "description": "Yard cleanups that reset your property for the season ahead."
+      },
+      {
+        "title": "Ongoing Lawn Maintenance",
+        "description": "Regular mowing, trimming, and turf care for a healthy lawn."
+      }
+    ],
+    "overview": [
+      "This page covers landscaping in Tigard from Alder & Stone Landscaping. We design, build, and maintain outdoor spaces for residential and commercial properties, from custom patios and retaining walls to native planting and irrigation.",
+      "Whether you need a seasonal cleanup, fresh sod, or ongoing lawn maintenance, our team focuses on durable, low-water landscapes that fit Tigard's climate and your property's needs."
+    ],
+    "sections": [
+      {
+        "id": "services",
+        "bullets": [
+          "Custom [patio and paver installation](/local-services/patio-and-paver-installation-tigard) for outdoor living.",
+          "[Native planting design](/local-services/native-planting-design-tigard) with drought-tolerant species.",
+          "[Retaining walls](/local-services/retaining-walls-tigard) for slopes and structure.",
+          "[Irrigation setup](/local-services/irrigation-setup-tigard) for efficient watering.",
+          "[Seasonal lawn maintenance](/local-services/seasonal-lawn-maintenance-tigard) and yard cleanups.",
+          "Sod and turf installation for instant green."
+        ],
+        "eyebrow": "Tigard Services",
+        "heading": "Landscaping in Tigard for Homes and Businesses",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "From patios and pavers to native planting and irrigation, our Tigard services cover the full outdoor build. We work with homeowners and commercial property managers to create landscapes that look good and hold up."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Custom paver patios and walkways",
+          "Native drought-tolerant planting beds",
+          "Sod and turf installation",
+          "Retaining walls for grade changes",
+          "Irrigation setup and tuning",
+          "Seasonal cleanups and lawn care"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "Patios, Planting, Walls, and More",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Every Tigard project starts with your property's needs. We combine hardscape, softscape, and water management so your outdoor space works as one cohesive landscape."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Native and drought-tolerant plant palettes",
+          "Paver and wall materials suited to local weather",
+          "Irrigation designed for efficient water use",
+          "Maintenance plans that protect your investment",
+          "Residential and commercial property experience"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Built for Tigard's Climate and Soil",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Tigard's wet winters and dry summers shape how we design. We choose plants and materials that handle local conditions, so your landscape stays healthy with less water and fewer replacements."
+        ]
+      },
+      {
+        "id": "process",
+        "bullets": [
+          "Request a free landscape quote",
+          "Site walk and design recommendations",
+          "Clear scope and scheduling",
+          "Installation by our landscaping crew",
+          "Ongoing maintenance and seasonal care",
+          "See all [service areas](/service-areas), including [Vancouver, WA](/service-areas/vancouver-wa)."
+        ],
+        "eyebrow": "How It Works",
+        "heading": "From Quote to Finished Landscape",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "We keep the process simple and clear. You share your goals, we review the site, and then we build and maintain your landscape with a plan that fits your property."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "services",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping in Tigard for Homes and Businesses"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Patios, Planting, Walls, and More"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Tigard's Climate and Soil"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Patio And Paver Installation in Tigard",
+        "href": "/local-services/patio-and-paver-installation-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Tigard",
+        "href": "/local-services/native-planting-design-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Tigard",
+        "href": "/local-services/retaining-walls-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Tigard",
+        "href": "/local-services/irrigation-setup-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Tigard",
+        "href": "/local-services/seasonal-lawn-maintenance-tigard",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Patio And Paver Installation",
+        "slug": "patio-and-paver-installation",
+        "href": "/local-services/patio-and-paver-installation-tigard",
+        "excerpt": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Native Planting Design",
+        "slug": "native-planting-design",
+        "href": "/local-services/native-planting-design-tigard",
+        "excerpt": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Retaining Walls",
+        "slug": "retaining-walls",
+        "href": "/local-services/retaining-walls-tigard",
+        "excerpt": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Irrigation Setup",
+        "slug": "irrigation-setup",
+        "href": "/local-services/irrigation-setup-tigard",
+        "excerpt": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Seasonal Lawn Maintenance",
+        "slug": "seasonal-lawn-maintenance",
+        "href": "/local-services/seasonal-lawn-maintenance-tigard",
+        "excerpt": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscaping in Tigard",
+    "firstH2": "Explore Landscaping In Tigard",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/service-areas/tigard-or",
+        "name": "Landscaping in Tigard",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover landscaping in tigard with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+        "serviceType": "landscaping in tigard"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What landscaping services are available in Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf installation, retaining walls, seasonal yard cleanups, irrigation setup, and ongoing lawn maintenance in Tigard.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I schedule landscaping in Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Contact us through our [contact page](/contact) to request a free landscape quote. We will review your property and outline the next steps for your project.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve commercial properties in Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We provide landscaping and outdoor design for both residential and commercial properties in Tigard, including patios, planting, irrigation, and maintenance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What should I expect during a landscape quote?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We discuss your goals, review the site, and recommend a scope of work. You receive a clear quote for the services you need.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover landscaping in tigard with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Landscaping In Tigard | Alder & Stone Landscaping",
+    "keywordDensity": 2.01,
+    "primaryKeyword": "landscaping in tigard",
+    "metaDescription": "Discover landscaping in tigard with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:53.100Z"
+}

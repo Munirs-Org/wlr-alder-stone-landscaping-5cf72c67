@@ -1,0 +1,299 @@
+{
+  "id": "801ec599-42cd-43b2-903d-7ab5d321d615",
+  "title": "Retaining Walls in Vancouver",
+  "slug": "retaining-walls-vancouver",
+  "primaryKeyword": "retaining walls in vancouver",
+  "categoryId": "5008d2fd-7767-4202-8bca-a95246d6ff93",
+  "categoryName": "Retaining Walls",
+  "categorySlug": "retaining-walls",
+  "tags": [
+    "vancouver",
+    "retaining-walls"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready to Build Your Retaining Wall?",
+      "buttonLink": "/contact?service=Retaining%20Walls%20in%20Vancouver",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Contact us through our [contact page](/contact) to request a free landscape quote on retaining walls in Vancouver. Let's create a functional and beautiful outdoor space."
+    },
+    "faqs": [
+      {
+        "answer": "Permit requirements depend on wall height and location. We can help you determine whether your project needs a permit and guide you through the process.",
+        "question": "Do I need a permit for a retaining wall in Vancouver?"
+      },
+      {
+        "answer": "Concrete block, natural stone, and pressure-treated timber are common choices. We select materials based on your site conditions, design preferences, and budget.",
+        "question": "What materials are best for retaining walls in Vancouver's climate?"
+      },
+      {
+        "answer": "We install gravel backfill, perforated drain pipe, and weep holes to direct water away from the wall and prevent pressure buildup.",
+        "question": "How do you prevent drainage issues behind a retaining wall?"
+      },
+      {
+        "answer": "Yes. We often combine retaining walls with patios, native plantings, irrigation, and lighting to create a cohesive outdoor space.",
+        "question": "Can you integrate a retaining wall with other landscaping features?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Retaining%20Walls%20in%20Vancouver",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Retaining Walls in Vancouver",
+      "subheadline": "Build lasting structure and curb appeal with custom retaining walls in Vancouver. Alder & Stone Landscaping designs and installs walls that manage slope and elevate your outdoor space."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Build lasting structure and curb appeal with custom retaining walls in Vancouver. Alder & Stone Landscaping designs and installs walls that manage slope and ele",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your Vancouver property, evaluate the slope, soil, and drainage, and discuss your goals."
+        },
+        {
+          "title": "Design & Material Selection",
+          "stepNumber": 2,
+          "description": "We create a wall design and recommend materials that fit your budget and landscape."
+        },
+        {
+          "title": "Construction & Installation",
+          "stepNumber": 3,
+          "description": "Our team excavates, builds the wall with proper drainage, and backfills and grades the area."
+        },
+        {
+          "title": "Final Walkthrough & Care",
+          "stepNumber": 4,
+          "description": "We review the finished wall with you and provide maintenance guidance for long-term performance."
+        }
+      ],
+      "headline": "Our Retaining Wall Process"
+    },
+    "features": [
+      {
+        "title": "Durable Construction",
+        "description": "Built with quality materials and proper base preparation for long-lasting performance."
+      },
+      {
+        "title": "Integrated Design",
+        "description": "Walls blend with patios, native plantings, and irrigation for a cohesive landscape."
+      },
+      {
+        "title": "Erosion Control",
+        "description": "Stabilizes slopes and prevents soil loss while adding usable outdoor space."
+      },
+      {
+        "title": "Custom Solutions",
+        "description": "Tailored to your property's grade, soil, and aesthetic preferences."
+      },
+      {
+        "title": "Full-Service Team",
+        "description": "From excavation to final planting, we handle every phase of your wall project."
+      },
+      {
+        "title": "Local Expertise",
+        "description": "Serving Vancouver properties with knowledge of local soil and climate conditions."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping designs and builds retaining walls in Vancouver for residential and commercial properties. Whether you need to terrace a sloped yard, prevent erosion, or create usable outdoor space, our team delivers functional and attractive wall solutions.",
+      "From custom paver patios to native plantings, we integrate retaining walls into complete landscape designs. We help Vancouver property owners add structure, improve drainage, and increase property value with walls built to last."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Custom design for residential and commercial properties",
+          "Materials include concrete, block, stone, and timber",
+          "Integrated drainage to prevent water buildup",
+          "Terracing for sloped yards and outdoor living areas",
+          "Erosion control and soil stabilization",
+          "See our [retaining wall services](/services/retaining-walls) and [Vancouver service area](/service-areas/vancouver-wa)."
+        ],
+        "eyebrow": "Retaining Wall Solutions",
+        "heading": "Explore Retaining Walls In Vancouver",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Retaining walls in Vancouver from Alder & Stone Landscaping combine structural integrity with thoughtful design. We build walls for slopes, terraces, and erosion control using quality materials and proven techniques."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Site evaluation and slope analysis",
+          "Excavation and compacted base installation",
+          "Drainage gravel and weep holes",
+          "Material selection: block, stone, concrete, timber",
+          "Backfill, grading, and final cleanup",
+          "Optional planting and irrigation integration"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "Retaining Wall Installation Process",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Our retaining wall service covers everything from initial site assessment to final grading. We handle excavation, base preparation, material selection, drainage, and cleanup so your wall is ready to perform. Visit our [home page](/) for an overview of all services."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Integrated landscape design and build",
+          "Quality materials and proven construction methods",
+          "Clear timelines and project updates",
+          "Local Vancouver knowledge and service",
+          "Pair your wall with [irrigation setup in Portland](/local-services/irrigation-setup-portland).",
+          "Full-service outdoor improvements"
+        ],
+        "eyebrow": "Why Choose Us",
+        "heading": "Why Vancouver Homeowners Choose Us",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Alder & Stone Landscaping brings landscape design and construction expertise to every retaining wall project. We focus on durable construction, clear communication, and results that enhance your property."
+        ]
+      },
+      {
+        "id": "faq-local",
+        "bullets": [
+          "Do I need a permit for a retaining wall?",
+          "What materials work best for Vancouver soil?",
+          "How do you handle drainage behind walls?",
+          "Can you integrate walls with patios and planting?",
+          "What maintenance do retaining walls need?"
+        ],
+        "eyebrow": "Local Questions",
+        "heading": "Retaining Wall FAQs for Vancouver",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Get answers to common questions about retaining walls in Vancouver. We address permits, materials, drainage, and maintenance to help you plan your project with confidence."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Retaining Walls"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Drainage and Stability"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Walls That Last"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Retaining Walls Details",
+        "href": "/services/retaining-walls",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Vancouver, WA",
+        "href": "/service-areas/vancouver-wa",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Retaining Walls",
+      "href": "/services/retaining-walls"
+    },
+    "parentArea": {
+      "title": "Vancouver, WA",
+      "href": "/service-areas/vancouver-wa"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Retaining Walls in Vancouver",
+    "firstH2": "Explore Retaining Walls In Vancouver",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/retaining-walls-vancouver",
+        "name": "Retaining Walls in Vancouver",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover retaining walls in vancouver with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+        "serviceType": "retaining walls in vancouver"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do I need a permit for a retaining wall in Vancouver?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Permit requirements depend on wall height and location. We can help you determine whether your project needs a permit and guide you through the process.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What materials are best for retaining walls in Vancouver's climate?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Concrete block, natural stone, and pressure-treated timber are common choices. We select materials based on your site conditions, design preferences, and budget.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do you prevent drainage issues behind a retaining wall?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We install gravel backfill, perforated drain pipe, and weep holes to direct water away from the wall and prevent pressure buildup.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you integrate a retaining wall with other landscaping features?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We often combine retaining walls with patios, native plantings, irrigation, and lighting to create a cohesive outdoor space.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover retaining walls in vancouver with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Retaining Walls In Vancouver by Alder & Stone",
+    "keywordDensity": 4.66,
+    "primaryKeyword": "retaining walls in vancouver",
+    "metaDescription": "Discover retaining walls in vancouver with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:55:35.081Z"
+}

@@ -1,0 +1,334 @@
+{
+  "id": "5a905944-d7e6-49aa-86aa-df4877906843",
+  "title": "Seasonal Lawn Maintenance in Tigard",
+  "slug": "seasonal-lawn-maintenance-tigard",
+  "primaryKeyword": "seasonal lawn maintenance in tigard",
+  "categoryId": "08d7c98f-7b99-4e50-9ab8-354020045c97",
+  "categoryName": "Seasonal Lawn Maintenance",
+  "categorySlug": "seasonal-lawn-maintenance",
+  "tags": [
+    "tigard",
+    "seasonal-lawn-maintenance"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Healthier Lawn in Tigard?",
+      "buttonLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Tigard",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us what your yard needs this season and we will put together a free landscape quote for seasonal lawn maintenance."
+    },
+    "faqs": [
+      {
+        "answer": "Most lawns do well with weekly mowing in spring and early summer, then every other week or as growth slows. Fall and winter visits shift toward cleanups, pruning, and irrigation rather than mowing.",
+        "question": "How often should a Tigard lawn be maintained each season?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping provides seasonal lawn maintenance for homes and commercial sites in Tigard, with visit schedules built around how each property is used.",
+        "question": "Do you handle both residential and commercial properties in Tigard?"
+      },
+      {
+        "answer": "Irrigation setup and seasonal tune-ups are part of our service list, so head checks, adjustments, and controller timing can be handled alongside your regular lawn visits.",
+        "question": "Can irrigation problems be handled during a maintenance visit?"
+      },
+      {
+        "answer": "Once growth slows and rain takes over, visits shift to leaf cleanup, bed cleanouts, pruning, and drainage checks so the lawn goes into spring in good shape.",
+        "question": "What happens to lawn care during the rainy season?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Tigard",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Seasonal Lawn Maintenance in Tigard",
+      "subheadline": "Keep your Tigard yard sharp through every season with cleanups, irrigation tune-ups, and turf care that fits your property. One crew handles the work from first cut to fall cleanup."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "heroCtaUrl": "/contact",
+      "heroCtaText": "Request a Free Landscape Quote",
+      "homeLinkUrl": "/",
+      "homeLinkText": "Alder & Stone Landscaping home",
+      "nearbyAreaUrl": "/local-services/seasonal-lawn-maintenance-vancouver",
+      "nearbyAreaText": "Seasonal lawn maintenance in Vancouver",
+      "serviceAreaUrl": "/service-areas/tigard-or",
+      "serviceAreaText": "Seasonal lawn maintenance in Tigard, OR",
+      "relatedServiceUrl": "/services/seasonal-lawn-maintenance",
+      "relatedServiceText": "Seasonal lawn maintenance services"
+    },
+    "excerpt": "Keep your Tigard yard sharp through every season with cleanups, irrigation tune-ups, and turf care that fits your property. One crew handles the work from first",
+    "process": {
+      "steps": [
+        {
+          "title": "Walkthrough and Quote",
+          "stepNumber": 1,
+          "description": "We visit your Tigard property, review turf, irrigation, and beds, then send a free landscape quote."
+        },
+        {
+          "title": "Seasonal Plan",
+          "stepNumber": 2,
+          "description": "You choose visit frequency and services, from cleanups and mowing to irrigation and turf work."
+        },
+        {
+          "title": "Scheduled Visits",
+          "stepNumber": 3,
+          "description": "Crews arrive on schedule, work the seasonal checklist, and leave the site clean."
+        },
+        {
+          "title": "Season-to-Season Adjustments",
+          "stepNumber": 4,
+          "description": "We adjust the plan as grass growth, weather, and irrigation needs change through the year."
+        }
+      ],
+      "headline": "How Seasonal Lawn Maintenance Works"
+    },
+    "features": [
+      {
+        "title": "Seasonal Visit Plans",
+        "description": "Recurring maintenance scheduled around spring, summer, fall, and winter needs for your Tigard property."
+      },
+      {
+        "title": "Irrigation Setup and Tune-Ups",
+        "description": "Sprinkler checks, adjustments, and seasonal startups keep water where the lawn needs it."
+      },
+      {
+        "title": "Sod and Turf Installation",
+        "description": "Thin or patchy areas replaced with fresh sod so the lawn recovers evenly."
+      },
+      {
+        "title": "Seasonal Yard Cleanups",
+        "description": "Leaf removal, debris hauling, and bed cleanouts before and after the wet season."
+      },
+      {
+        "title": "Patios and Retaining Walls",
+        "description": "Paver patios and retaining walls built alongside your planting and lawn plan."
+      },
+      {
+        "title": "Native Drought-Tolerant Planting",
+        "description": "Low-water beds that look good through dry summers and need less upkeep."
+      }
+    ],
+    "overview": [
+      "Seasonal lawn maintenance in Tigard keeps your property looking cared for through every part of the year, not just the dry months. Alder & Stone Landscaping handles cleanups, mowing, irrigation, and turf work on a schedule built around your yard.",
+      "It is built for homeowners and commercial property managers who want a lawn that holds up season after season without chasing a crew. You get a clear plan, scheduled visits, and one team for turf, irrigation, and planting."
+    ],
+    "sections": [
+      {
+        "id": "seasonal-care",
+        "bullets": [
+          "Spring cleanups that clear winter debris and wake up turf",
+          "Summer mowing, edging, and irrigation checks to hold color",
+          "Fall leaf removal, aeration, and bed cleanouts before rain",
+          "Winter pruning and drainage checks for the wet months",
+          "Ongoing lawn maintenance visits scheduled around your property"
+        ],
+        "eyebrow": "Seasonal Care",
+        "heading": "Explore Seasonal Lawn Maintenance in Tigard",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Lawn care in Tigard shifts with the seasons, from spring growth to wet fall leaf drop. Alder & Stone Landscaping builds a maintenance plan around your grass, soil, and irrigation so your yard stays tidy year round."
+        ]
+      },
+      {
+        "id": "seasonal-calendar",
+        "table": {
+          "rows": [
+            [
+              "Spring",
+              "Wake up turf",
+              "Debris removal, first mow, bed edging, irrigation startup"
+            ],
+            [
+              "Summer",
+              "Hold color and shape",
+              "Mowing, edging, irrigation checks, weed control"
+            ],
+            [
+              "Fall",
+              "Prep for rain",
+              "Leaf cleanup, aeration, overseeding, bed cleanouts"
+            ],
+            [
+              "Winter",
+              "Protect and plan",
+              "Pruning, drainage checks, scheduling for next season"
+            ]
+          ],
+          "headers": [
+            "Season",
+            "Focus",
+            "Typical Tasks"
+          ]
+        },
+        "bullets": [
+          "Spring: debris removal, first mow, bed edging",
+          "Summer: mowing height, irrigation tune-ups, weed control",
+          "Fall: leaf cleanup, aeration, overseeding where needed",
+          "Winter: pruning, drainage checks, and next-season planning"
+        ],
+        "eyebrow": "Seasonal Calendar",
+        "heading": "What Each Season Covers",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every visit is scoped to what the lawn actually needs that month. Below is how we typically split the work across the year, then we adjust for your grass type, shade, and irrigation."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Residential and commercial crews on the same seasonal schedule",
+          "Irrigation setup and tune-ups handled alongside lawn care",
+          "Paver, retaining wall, and planting work available when needed",
+          "Clear scope before each visit, with no surprise add-ons",
+          "One point of contact for cleanups, turf, and irrigation"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Landscaping Crews Who Know Tigard Yards",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "We work on residential and commercial properties across Tigard, so we know how local clay soil, shade, and wet winters affect a lawn. That shapes what we recommend and when we schedule visits."
+        ]
+      },
+      {
+        "id": "getting-started",
+        "bullets": [
+          "Share your address, lawn size, and current pain points",
+          "Walkthrough to review turf, irrigation, and bed conditions",
+          "Free landscape quote with a seasonal visit plan",
+          "Schedule recurring visits or a one-time cleanup"
+        ],
+        "eyebrow": "Getting Started",
+        "heading": "Request a Free Landscape Quote",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Tell us about your property and what the lawn needs this season. We will walk the yard, talk through options, and send a free landscape quote for the seasonal maintenance plan that fits."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Seasonal Lawn Maintenance Services"
+      },
+      {
+        "sectionId": "seasonal-calendar",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Lawn Care Through Every Season"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Healthy, Low-Stress Lawns"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Seasonal Lawn Maintenance Details",
+        "href": "/services/seasonal-lawn-maintenance",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Tigard, OR",
+        "href": "/service-areas/tigard-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Seasonal Lawn Maintenance",
+      "href": "/services/seasonal-lawn-maintenance"
+    },
+    "parentArea": {
+      "title": "Tigard, OR",
+      "href": "/service-areas/tigard-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Seasonal Lawn Maintenance in Tigard",
+    "firstH2": "Explore Seasonal Lawn Maintenance in Tigard",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/seasonal-lawn-maintenance-tigard",
+        "name": "Seasonal Lawn Maintenance in Tigard",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Seasonal lawn maintenance in Tigard from Alder & Stone Landscaping: yard cleanups, irrigation setup, sod and turf care, and ongoing lawn upkeep.",
+        "serviceType": "seasonal lawn maintenance in tigard"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should a Tigard lawn be maintained each season?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most lawns do well with weekly mowing in spring and early summer, then every other week or as growth slows. Fall and winter visits shift toward cleanups, pruning, and irrigation rather than mowing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle both residential and commercial properties in Tigard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping provides seasonal lawn maintenance for homes and commercial sites in Tigard, with visit schedules built around how each property is used.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can irrigation problems be handled during a maintenance visit?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Irrigation setup and seasonal tune-ups are part of our service list, so head checks, adjustments, and controller timing can be handled alongside your regular lawn visits.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What happens to lawn care during the rainy season?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Once growth slows and rain takes over, visits shift to leaf cleanup, bed cleanouts, pruning, and drainage checks so the lawn goes into spring in good shape.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Seasonal lawn maintenance in Tigard from Alder & Stone Landscaping: yard cleanups, irrigation setup, sod and turf care, and ongoing lawn upkeep."
+      }
+    ],
+    "metaTitle": "Seasonal Lawn Maintenance in Tigard | Alder & Stone",
+    "keywordDensity": 2.18,
+    "primaryKeyword": "seasonal lawn maintenance in tigard",
+    "metaDescription": "Seasonal lawn maintenance in Tigard from Alder & Stone Landscaping: yard cleanups, irrigation setup, sod and turf care, and ongoing lawn upkeep.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:39.850Z"
+}

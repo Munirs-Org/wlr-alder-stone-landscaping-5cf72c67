@@ -1,0 +1,340 @@
+{
+  "id": "bb35008e-ee8a-4575-9a5c-03ca41aad868",
+  "title": "Lake Oswego, OR",
+  "slug": "lake-oswego-or",
+  "primaryKeyword": "landscaping in lake oswego",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready For Landscaping In Lake Oswego?",
+      "buttonLink": "/contact?service=Landscaping%20in%20Lake%20Oswego",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Request a free landscape quote from Alder & Stone Landscaping. We'll review your property and outline the right patio, planting, irrigation, or maintenance plan for your Lake Oswego space."
+    },
+    "faqs": [
+      {
+        "answer": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf, retaining walls, seasonal cleanups, irrigation setup, and ongoing lawn maintenance.",
+        "question": "What landscaping services are available in Lake Oswego?"
+      },
+      {
+        "answer": "Yes. We design, install, and maintain outdoor spaces for Lake Oswego homeowners and commercial properties, from patios and planting to irrigation and seasonal care.",
+        "question": "Do you work with both residential and commercial properties in Lake Oswego?"
+      },
+      {
+        "answer": "Start by requesting a free landscape quote. We'll review your property, discuss your goals, and provide a proposal with next steps and scheduling options.",
+        "question": "How do I schedule a landscaping project in Lake Oswego?"
+      },
+      {
+        "answer": "Yes. We specialize in native and drought-tolerant planting that suits the local climate, reduces water use, and keeps your landscape attractive year round.",
+        "question": "Can you help with drought-tolerant planting in Lake Oswego?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscaping%20in%20Lake%20Oswego",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Landscaping in Lake Oswego",
+      "subheadline": "Alder & Stone Landscaping brings custom patios, native planting, and year-round yard care to homeowners and businesses across Lake Oswego. Request a free landscape quote and let's shape your outdoor space."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "internalLinks": "/service-areas, /contact, /service-areas/tigard-or, /local-services/patio-and-paver-installation-lake-oswego, /local-services/native-planting-design-lake-oswego, /local-services/retaining-walls-lake-oswego, /local-services/irrigation-setup-lake-oswego, /local-services/seasonal-lawn-maintenance-lake-oswego"
+    },
+    "excerpt": "Alder & Stone Landscaping brings custom patios, native planting, and year-round yard care to homeowners and businesses across Lake Oswego. Request a free landsc",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Free Quote",
+          "stepNumber": 1,
+          "description": "Share your Lake Oswego property details and goals through our contact form or phone."
+        },
+        {
+          "title": "On-Site Walkthrough",
+          "stepNumber": 2,
+          "description": "We review your yard, discuss options, and outline a scope that fits your needs."
+        },
+        {
+          "title": "Proposal & Scheduling",
+          "stepNumber": 3,
+          "description": "You receive a clear proposal, then we schedule work around your calendar and season."
+        },
+        {
+          "title": "Installation & Follow-Up",
+          "stepNumber": 4,
+          "description": "Our crew completes the work and reviews care steps for your new outdoor space."
+        }
+      ],
+      "headline": "How We Work In Lake Oswego"
+    },
+    "features": [
+      {
+        "title": "Custom Patios & Pavers",
+        "description": "Durable patio and paver installations designed for Lake Oswego yards and daily outdoor living."
+      },
+      {
+        "title": "Native Drought-Tolerant Planting",
+        "description": "Climate-friendly plants that look good, use less water, and support local landscapes."
+      },
+      {
+        "title": "Retaining Walls & Grading",
+        "description": "Walls that manage slopes, define outdoor rooms, and add structure to your property."
+      },
+      {
+        "title": "Irrigation & Lawn Care",
+        "description": "Efficient irrigation setup and ongoing maintenance for healthy, even lawns."
+      },
+      {
+        "title": "Seasonal Yard Cleanups",
+        "description": "Spring and fall cleanups that keep your property tidy and ready for the season."
+      },
+      {
+        "title": "Sod & Turf Installation",
+        "description": "Fresh sod and turf installed for instant lawn coverage and long-term performance."
+      }
+    ],
+    "overview": [
+      "This page covers landscaping in Lake Oswego from Alder & Stone Landscaping. We design, install, and maintain outdoor spaces for residential and commercial properties, from custom patios and retaining walls to native planting and irrigation.",
+      "Whether you need a full yard transformation or seasonal cleanup, our team handles the details so your property looks sharp and stays healthy through every season. Request a free landscape quote to get started."
+    ],
+    "sections": [
+      {
+        "id": "services",
+        "bullets": [
+          "Custom patio and paver installation",
+          "Native drought-tolerant planting",
+          "Sod and turf installation",
+          "Retaining walls and grading",
+          "Seasonal yard cleanups",
+          "Irrigation setup and lawn maintenance"
+        ],
+        "eyebrow": "Local Offerings",
+        "heading": "Landscaping In Lake Oswego Services",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "From custom patios and paver walkways to native planting and retaining walls, Alder & Stone Landscaping delivers full outdoor design and care for Lake Oswego homes and businesses."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Request a free landscape quote online or by phone",
+          "Walkthrough and scope review for your Lake Oswego property",
+          "Written proposal with clear next steps",
+          "Seasonal cleanups and maintenance scheduled around your calendar",
+          "Irrigation and lawn care timed to local weather"
+        ],
+        "eyebrow": "Scheduling & Service",
+        "heading": "How Scheduling Works In Lake Oswego",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "We plan each Lake Oswego project around your property, season, and priorities. Share your goals, get a free quote, and lock in a schedule that fits the work."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Custom patios and pavers built for daily use",
+          "Native, drought-tolerant planting that fits the local climate",
+          "Retaining walls that manage grade and define spaces",
+          "Irrigation and turf care for healthy, even lawns",
+          "Seasonal cleanups that keep properties tidy year round"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Outdoor Design Built For Lake Oswego",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Alder & Stone Landscaping focuses on durable materials, native plants, and practical layouts that hold up in Lake Oswego yards. We handle both residential and commercial outdoor spaces."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Residential yard design and installation",
+          "Commercial grounds and seasonal cleanups",
+          "Patio, paver, and retaining wall projects",
+          "Native planting and drought-tolerant upgrades",
+          "Irrigation setup and lawn maintenance plans"
+        ],
+        "eyebrow": "Lake Oswego Coverage",
+        "heading": "Landscaping Across Lake Oswego",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping serves residential and commercial properties throughout Lake Oswego. From patios and planting to irrigation and ongoing lawn maintenance, we keep local outdoor spaces functional and attractive."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "services",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping In Lake Oswego Services"
+      },
+      {
+        "sectionId": "scheduling",
+        "url": "/wlr-placeholder.svg",
+        "alt": "How Scheduling Works In Lake Oswego"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Outdoor Design Built For Lake Oswego"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Patio And Paver Installation in Lake Oswego",
+        "href": "/local-services/patio-and-paver-installation-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Lake Oswego",
+        "href": "/local-services/native-planting-design-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Lake Oswego",
+        "href": "/local-services/retaining-walls-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Lake Oswego",
+        "href": "/local-services/irrigation-setup-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Lake Oswego",
+        "href": "/local-services/seasonal-lawn-maintenance-lake-oswego",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Patio And Paver Installation",
+        "slug": "patio-and-paver-installation",
+        "href": "/local-services/patio-and-paver-installation-lake-oswego",
+        "excerpt": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Native Planting Design",
+        "slug": "native-planting-design",
+        "href": "/local-services/native-planting-design-lake-oswego",
+        "excerpt": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Retaining Walls",
+        "slug": "retaining-walls",
+        "href": "/local-services/retaining-walls-lake-oswego",
+        "excerpt": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Irrigation Setup",
+        "slug": "irrigation-setup",
+        "href": "/local-services/irrigation-setup-lake-oswego",
+        "excerpt": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Seasonal Lawn Maintenance",
+        "slug": "seasonal-lawn-maintenance",
+        "href": "/local-services/seasonal-lawn-maintenance-lake-oswego",
+        "excerpt": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscaping in Lake Oswego",
+    "firstH2": "Explore Landscaping In Lake Oswego",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/service-areas/lake-oswego-or",
+        "name": "Landscaping in Lake Oswego",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover landscaping in lake oswego with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+        "serviceType": "landscaping in lake oswego"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What landscaping services are available in Lake Oswego?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf, retaining walls, seasonal cleanups, irrigation setup, and ongoing lawn maintenance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with both residential and commercial properties in Lake Oswego?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We design, install, and maintain outdoor spaces for Lake Oswego homeowners and commercial properties, from patios and planting to irrigation and seasonal care.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I schedule a landscaping project in Lake Oswego?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Start by requesting a free landscape quote. We'll review your property, discuss your goals, and provide a proposal with next steps and scheduling options.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you help with drought-tolerant planting in Lake Oswego?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We specialize in native and drought-tolerant planting that suits the local climate, reduces water use, and keeps your landscape attractive year round.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover landscaping in lake oswego with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Landscaping In Lake Oswego | Alder & Stone Landscaping",
+    "keywordDensity": 2.46,
+    "primaryKeyword": "landscaping in lake oswego",
+    "metaDescription": "Discover landscaping in lake oswego with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:30.741Z"
+}

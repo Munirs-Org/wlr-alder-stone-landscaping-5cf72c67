@@ -1,0 +1,301 @@
+{
+  "id": "252b9946-8c96-4bd8-9b7c-6c6ef29fe195",
+  "title": "Seasonal Lawn Maintenance in Portland",
+  "slug": "seasonal-lawn-maintenance-portland",
+  "primaryKeyword": "seasonal lawn maintenance in portland",
+  "categoryId": "08d7c98f-7b99-4e50-9ab8-354020045c97",
+  "categoryName": "Seasonal Lawn Maintenance",
+  "categorySlug": "seasonal-lawn-maintenance",
+  "tags": [
+    "portland",
+    "seasonal-lawn-maintenance"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Request a Free Landscape Quote",
+      "buttonLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Portland",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your Portland property and we will recommend a seasonal lawn maintenance plan that fits your yard, schedule and budget."
+    },
+    "faqs": [
+      {
+        "answer": "Spring and early summer growth usually needs more frequent visits, while fall and winter focus on cleanup, aeration and drainage checks. We set frequency from your turf's actual growth rather than a fixed calendar.",
+        "question": "How often should a Portland lawn be maintained each season?"
+      },
+      {
+        "answer": "Yes. We maintain home lawns, side yards and courtyards as well as commercial grounds, parking islands and entry beds on the same seasonal schedule.",
+        "question": "Do you handle both residential and commercial properties in Portland?"
+      },
+      {
+        "answer": "Yes. Thin areas can be aerated and overseeded, and badly worn sections can be replaced with fresh sod so the lawn recovers evenly.",
+        "question": "Can you fix bare or worn patches during maintenance?"
+      },
+      {
+        "answer": "We check for leaks and broken heads, adjust the controller for cooler, wetter weather and flag any repairs before the next growing season.",
+        "question": "What happens to my irrigation system in winter?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Portland",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Seasonal Lawn Maintenance in Portland",
+      "subheadline": "Keep your Portland lawn healthy through every season with mowing, edging, cleanup and irrigation care from Alder & Stone Landscaping. One crew handles the turf, beds and hardscape so your property always looks cared for."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "heroEyebrow": "Seasonal Lawn Maintenance",
+      "heroSupport": "Residential and commercial lawn care across Portland.",
+      "relatedLinks": "See full [seasonal lawn maintenance services](/services/seasonal-lawn-maintenance), our [Portland service area](/service-areas/portland-or), the [Beaverton seasonal lawn maintenance page](/local-services/seasonal-lawn-maintenance-beaverton), or [contact us](/contact) to get started. Back to [home](/).",
+      "serviceAreaNote": "Serving Portland and nearby communities. Confirm your address before booking."
+    },
+    "excerpt": "Keep your Portland lawn healthy through every season with mowing, edging, cleanup and irrigation care from Alder & Stone Landscaping. One crew handles the turf,",
+    "process": {
+      "steps": [
+        {
+          "title": "Walkthrough and Quote",
+          "stepNumber": 1,
+          "description": "We review your lawn, beds, irrigation and drainage, then send a free landscape quote."
+        },
+        {
+          "title": "Seasonal Plan",
+          "stepNumber": 2,
+          "description": "You get a visit schedule matched to your turf type, growth rate and watering setup."
+        },
+        {
+          "title": "Scheduled Visits",
+          "stepNumber": 3,
+          "description": "Crews mow, edge, prune, clean up and check irrigation, leaving notes on what was done."
+        },
+        {
+          "title": "Seasonal Adjustments",
+          "stepNumber": 4,
+          "description": "We shift frequency, mowing height and add-ons as the weather changes through the year."
+        }
+      ],
+      "headline": "How Seasonal Lawn Maintenance Works"
+    },
+    "features": [
+      {
+        "title": "Seasonal Visit Scheduling",
+        "description": "Mowing, cleanup and irrigation timing shift with Portland's wet winters and dry summers."
+      },
+      {
+        "title": "Turf and Sod Repair",
+        "description": "Thin or worn patches replaced with fresh sod so your lawn recovers evenly."
+      },
+      {
+        "title": "Irrigation Tune-Ups",
+        "description": "Sprinkler checks and controller adjustments keep watering efficient through hot, dry months."
+      },
+      {
+        "title": "Cleanup and Haul-Away",
+        "description": "Leaves, clippings and storm debris removed so your yard stays tidy."
+      },
+      {
+        "title": "Hardscape and Bed Care",
+        "description": "Patios, pavers, retaining walls and planting beds maintained alongside routine lawn work."
+      },
+      {
+        "title": "Commercial Grounds Support",
+        "description": "Reliable upkeep for parking islands, entry beds and shared green space."
+      }
+    ],
+    "overview": [
+      "Seasonal lawn maintenance in Portland is ongoing care that changes with the weather: spring cleanup and first cuts, summer watering and mowing height, fall leaf removal and aeration, and winter bed and drainage checks. Alder & Stone Landscaping runs that schedule for you.",
+      "It is built for Portland homeowners, property managers and business owners who want a tidy, healthy lawn without managing multiple contractors. You get scheduled visits, clear notes on what was done, and a yard that holds up through wet winters and dry summers."
+    ],
+    "sections": [
+      {
+        "id": "seasonal-care",
+        "bullets": [
+          "Spring: dethatching, edging and the first mow of the season",
+          "Summer: higher mowing cuts and irrigation checks to reduce stress",
+          "Fall: leaf removal, aeration and overseeding where turf is thin",
+          "Winter: bed cleanups, drainage checks and equipment prep",
+          "Visit frequency adjusted to growth rate, not a fixed calendar"
+        ],
+        "eyebrow": "Seasonal Care",
+        "heading": "Seasonal Lawn Maintenance in Portland, Year Round",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Portland lawns move through wet winters, fast spring growth and dry summer stretches. Our seasonal lawn maintenance in Portland adjusts mowing height, watering and cleanup timing to match each stretch of the year, so your turf stays even and healthy."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Mowing, trimming and edging along walks and beds",
+          "Hedge and shrub shaping to keep sightlines clear",
+          "Leaf and debris removal after storms or heavy fall",
+          "Bed weeding and fresh mulch where needed",
+          "Irrigation checks and seasonal controller adjustments",
+          "Optional sod, turf or native planting upgrades"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "Services Built Into Every Seasonal Visit",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Each visit covers the core work that keeps a lawn tidy and functional, with add-on landscaping services available when your yard needs more than routine care."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Residential and commercial crews on the same schedule",
+          "Patios, pavers and retaining walls handled in-house",
+          "Native, drought-tolerant planting that suits local soil",
+          "Clear visit notes so you know what was done",
+          "Simple scheduling by phone, email or online request"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Landscaping Crews Who Know Portland Yards",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "We handle both residential and commercial properties, from small front lawns to full outdoor design builds. One crew manages your turf, beds, irrigation and hardscape so nothing falls between contractors."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Portland residential lawns, courtyards and side yards",
+          "Commercial grounds, parking islands and entry beds",
+          "Nearby Beaverton page for westside properties",
+          "Address confirmation before your first visit"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Serving Portland Homes and Businesses",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Our seasonal lawn maintenance in Portland covers neighborhoods across the city, plus nearby communities. If you are outside the core area, send your address and we will confirm coverage before scheduling."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Seasonal Lawn Maintenance Services"
+      },
+      {
+        "sectionId": "seasonal-calendar",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Lawn Care Through Every Season"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Healthy, Low-Stress Lawns"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Seasonal Lawn Maintenance Details",
+        "href": "/services/seasonal-lawn-maintenance",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Portland, OR",
+        "href": "/service-areas/portland-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Seasonal Lawn Maintenance",
+      "href": "/services/seasonal-lawn-maintenance"
+    },
+    "parentArea": {
+      "title": "Portland, OR",
+      "href": "/service-areas/portland-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Seasonal Lawn Maintenance in Portland",
+    "firstH2": "Explore Seasonal Lawn Maintenance In Portland",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/seasonal-lawn-maintenance-portland",
+        "name": "Seasonal Lawn Maintenance in Portland",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover seasonal lawn maintenance in portland with Alder & Stone Landscaping. Serving Portland with dependable solutions and client care. Call today.",
+        "serviceType": "seasonal lawn maintenance in portland"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should a Portland lawn be maintained each season?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Spring and early summer growth usually needs more frequent visits, while fall and winter focus on cleanup, aeration and drainage checks. We set frequency from your turf's actual growth rather than a fixed calendar.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle both residential and commercial properties in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We maintain home lawns, side yards and courtyards as well as commercial grounds, parking islands and entry beds on the same seasonal schedule.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you fix bare or worn patches during maintenance?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Thin areas can be aerated and overseeded, and badly worn sections can be replaced with fresh sod so the lawn recovers evenly.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What happens to my irrigation system in winter?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We check for leaks and broken heads, adjust the controller for cooler, wetter weather and flag any repairs before the next growing season.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover seasonal lawn maintenance in portland with Alder & Stone Landscaping. Serving Portland with dependable solutions and client care. Call today."
+      }
+    ],
+    "metaTitle": "Seasonal Lawn Maintenance In Portland | Alder & Stone",
+    "keywordDensity": 2.84,
+    "primaryKeyword": "seasonal lawn maintenance in portland",
+    "metaDescription": "Discover seasonal lawn maintenance in portland with Alder & Stone Landscaping. Serving Portland with dependable solutions and client care. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:19.859Z"
+}

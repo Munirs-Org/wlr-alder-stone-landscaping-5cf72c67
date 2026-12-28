@@ -1,0 +1,293 @@
+{
+  "id": "dbf6d21b-6d85-4b19-ae01-a86b1e7f0361",
+  "title": "Native Planting Design in Beaverton",
+  "slug": "native-planting-design-beaverton",
+  "primaryKeyword": "native planting design in beaverton",
+  "categoryId": "b5fc4fdc-fb5f-4617-8312-e03b3ace714e",
+  "categoryName": "Native Planting Design",
+  "categorySlug": "native-planting-design",
+  "tags": [
+    "beaverton",
+    "native-planting-design"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready to Transform Your Beaverton Landscape?",
+      "buttonLink": "/contact?service=Native%20Planting%20Design%20in%20Beaverton",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Contact Alder & Stone Landscaping for native planting design that thrives in Beaverton's climate. Request your free landscape quote today."
+    },
+    "faqs": [
+      {
+        "answer": "Native planting design uses plants that naturally occur in Beaverton's region. These species require less water and maintenance while supporting local wildlife and soil health.",
+        "question": "What is native planting design?"
+      },
+      {
+        "answer": "Native plants are adapted to local climate and soil, so they thrive with less irrigation and fewer chemicals. They also enhance biodiversity and reduce long-term maintenance costs.",
+        "question": "Why choose native plants for my Beaverton landscape?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping offers full-service landscaping, including custom patio and paver installation, retaining walls, and irrigation setup alongside native planting design.",
+        "question": "Can you combine native planting with patios and retaining walls?"
+      },
+      {
+        "answer": "We provide seasonal yard cleanups and ongoing lawn maintenance to keep your native landscape healthy. Our team can also adjust irrigation and replace plants as needed.",
+        "question": "Do you offer ongoing maintenance for native landscapes?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Native%20Planting%20Design%20in%20Beaverton",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Native Planting Design in Beaverton",
+      "subheadline": "Transform your Beaverton yard with native plants that thrive naturally. Alder & Stone Landscaping designs drought-tolerant landscapes built for the local climate."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Transform your Beaverton yard with native plants that thrive naturally. Alder & Stone Landscaping designs drought-tolerant landscapes built for the local climat",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your Beaverton property to evaluate soil, sunlight, drainage, and your landscape goals."
+        },
+        {
+          "title": "Custom Native Design",
+          "stepNumber": 2,
+          "description": "We create a planting plan featuring drought-tolerant native species tailored to your site."
+        },
+        {
+          "title": "Installation & Irrigation",
+          "stepNumber": 3,
+          "description": "Our team installs plants, patios, retaining walls, and irrigation for efficient water use."
+        },
+        {
+          "title": "Ongoing Care",
+          "stepNumber": 4,
+          "description": "We provide seasonal cleanups and lawn maintenance to keep your landscape thriving."
+        }
+      ],
+      "headline": "Our Native Planting Design Process"
+    },
+    "features": [
+      {
+        "title": "Drought-Tolerant Landscapes",
+        "description": "Native plants require less water and thrive in Beaverton's climate, reducing your irrigation needs."
+      },
+      {
+        "title": "Custom Native Plant Selection",
+        "description": "We choose species suited to your soil, sun, and style for a landscape that flourishes."
+      },
+      {
+        "title": "Full-Service Installation",
+        "description": "From patios and retaining walls to irrigation, we handle every aspect of your outdoor project."
+      },
+      {
+        "title": "Local Climate Expertise",
+        "description": "Our team understands Beaverton's growing conditions and designs landscapes that perform long-term."
+      },
+      {
+        "title": "Ongoing Maintenance",
+        "description": "Seasonal cleanups and lawn maintenance keep your native landscape healthy and attractive year-round."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping provides native planting design in Beaverton for homeowners and businesses looking to create sustainable, low-maintenance outdoor spaces. We focus on plants that thrive in the local climate, reducing water use while enhancing curb appeal.",
+      "Our native planting design service is tailored to Beaverton's soil and weather conditions. From custom patio and paver installation to irrigation setup and ongoing lawn maintenance, we deliver complete outdoor solutions that last."
+    ],
+    "sections": [
+      {
+        "id": "beaverton-native-design",
+        "bullets": [
+          "Site assessment for Beaverton soil and sun exposure",
+          "Native plant selection for drought tolerance",
+          "Design plans that blend with patios and retaining walls",
+          "Irrigation setup for efficient water use",
+          "Seasonal yard cleanups and ongoing maintenance"
+        ],
+        "eyebrow": "Local Native Design",
+        "heading": "Explore Native Planting Design In Beaverton",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping brings native planting design to Beaverton homes and businesses. We select drought-tolerant species that flourish in local soil, creating beautiful landscapes that require less water and maintenance."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Custom patio and paver installation",
+          "Native drought-tolerant planting plans",
+          "Sod and turf installation where needed",
+          "Retaining walls for slope and structure",
+          "Irrigation setup for water efficiency",
+          "Ongoing lawn maintenance and cleanups"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "Native Planting Design Services",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our native planting design service covers everything from initial consultation to final installation. We integrate native plants with hardscaping, irrigation, and maintenance to create a cohesive outdoor environment."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Deep understanding of Beaverton's climate and soil",
+          "Sustainable designs that support local ecology",
+          "Complete outdoor services from patios to irrigation",
+          "Seasonal cleanups and ongoing lawn maintenance",
+          "Clear communication and dependable project management"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Why Choose Our Native Planting Design",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Alder & Stone Landscaping combines local knowledge with full-service landscaping capabilities. We design native landscapes that enhance Beaverton properties while reducing long-term maintenance and water costs."
+        ]
+      },
+      {
+        "id": "process",
+        "bullets": [
+          "Consultation and site assessment",
+          "Custom native planting design plan",
+          "Installation of plants, patios, and walls",
+          "Irrigation setup and seasonal cleanups",
+          "Ongoing lawn maintenance and care"
+        ],
+        "eyebrow": "Our Process",
+        "heading": "How We Design Your Native Landscape",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Our process starts with a consultation and site assessment, followed by a custom native planting plan. We then handle installation, irrigation setup, and provide ongoing maintenance to keep your landscape thriving."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Native Planting Design"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What the Design Delivers"
+      },
+      {
+        "sectionId": "native-vs-turf",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Native Planting vs. Traditional Turf"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Native Planting Design Details",
+        "href": "/services/native-planting-design",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Beaverton, OR",
+        "href": "/service-areas/beaverton-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Native Planting Design",
+      "href": "/services/native-planting-design"
+    },
+    "parentArea": {
+      "title": "Beaverton, OR",
+      "href": "/service-areas/beaverton-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Native Planting Design in Beaverton",
+    "firstH2": "Explore Native Planting Design In Beaverton",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/native-planting-design-beaverton",
+        "name": "Native Planting Design in Beaverton",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover native planting design in beaverton with Alder & Stone Landscaping. Delivering dependable quality and verified care in Portland. Call us now.",
+        "serviceType": "native planting design in beaverton"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is native planting design?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Native planting design uses plants that naturally occur in Beaverton's region. These species require less water and maintenance while supporting local wildlife and soil health.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Why choose native plants for my Beaverton landscape?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Native plants are adapted to local climate and soil, so they thrive with less irrigation and fewer chemicals. They also enhance biodiversity and reduce long-term maintenance costs.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you combine native planting with patios and retaining walls?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping offers full-service landscaping, including custom patio and paver installation, retaining walls, and irrigation setup alongside native planting design.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer ongoing maintenance for native landscapes?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We provide seasonal yard cleanups and ongoing lawn maintenance to keep your native landscape healthy. Our team can also adjust irrigation and replace plants as needed.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover native planting design in beaverton with Alder & Stone Landscaping. Delivering dependable quality and verified care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Native Planting Design In Beaverton | Alder & Stone",
+    "keywordDensity": 2.04,
+    "primaryKeyword": "native planting design in beaverton",
+    "metaDescription": "Discover native planting design in beaverton with Alder & Stone Landscaping. Delivering dependable quality and verified care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:54:08.346Z"
+}

@@ -1,0 +1,347 @@
+{
+  "id": "bc0acda7-9ed5-415e-9bb0-4109929e3221",
+  "title": "Vancouver, WA",
+  "slug": "vancouver-wa",
+  "primaryKeyword": "landscaping in vancouver",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for Landscaping in Vancouver?",
+      "buttonLink": "/contact?service=Landscaping%20in%20Vancouver",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your property and goals. We will follow up with a site walkthrough and a written scope for your Vancouver project."
+    },
+    "faqs": [
+      {
+        "answer": "We offer custom patio and paver installation, native drought-tolerant planting, sod and turf, retaining walls, irrigation setup, seasonal yard cleanups and ongoing lawn maintenance for residential and commercial properties.",
+        "question": "What landscaping services are available in Vancouver, WA?"
+      },
+      {
+        "answer": "Yes. We design, install and maintain outdoor spaces for homeowners and commercial property managers, scoping each project to the site and how the space will be used.",
+        "question": "Do you work with both residential and commercial properties in Vancouver?"
+      },
+      {
+        "answer": "Start by requesting a free landscape quote. We will arrange an on-site walkthrough, then provide a written scope and a start window based on your priorities and the season.",
+        "question": "How do I schedule a landscaping project in Vancouver?"
+      },
+      {
+        "answer": "Yes. Alongside seasonal yard cleanups, we offer ongoing lawn maintenance and irrigation checks so your landscape continues to perform after the initial install.",
+        "question": "Can you handle ongoing maintenance after installation?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscaping%20in%20Vancouver",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Landscaping in Vancouver",
+      "subheadline": "From custom patios and native planting to irrigation and ongoing lawn care, Alder & Stone Landscaping designs and maintains outdoor spaces across Vancouver, WA. Request a free landscape quote for your property."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "contactUrl": "/contact",
+      "serviceAreasUrl": "/service-areas",
+      "patioAndPaverUrl": "/local-services/patio-and-paver-installation-vancouver",
+      "nativePlantingUrl": "/local-services/native-planting-design-vancouver",
+      "retainingWallsUrl": "/local-services/retaining-walls-vancouver",
+      "irrigationSetupUrl": "/local-services/irrigation-setup-vancouver",
+      "portlandServiceAreaUrl": "/service-areas/portland-or",
+      "seasonalLawnMaintenanceUrl": "/local-services/seasonal-lawn-maintenance-vancouver"
+    },
+    "excerpt": "From custom patios and native planting to irrigation and ongoing lawn care, Alder & Stone Landscaping designs and maintains outdoor spaces across Vancouver, WA.",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Free Quote",
+          "stepNumber": 1,
+          "description": "Share your property address, project goals and timeline through our contact page or by phone."
+        },
+        {
+          "title": "On-Site Walkthrough",
+          "stepNumber": 2,
+          "description": "We review layout, drainage, access and materials, then answer questions about options and scheduling."
+        },
+        {
+          "title": "Written Scope and Schedule",
+          "stepNumber": 3,
+          "description": "You receive a clear scope with materials, steps and a start window that fits the season."
+        },
+        {
+          "title": "Install and Maintain",
+          "stepNumber": 4,
+          "description": "Our crew completes the work, cleans up, and can continue with seasonal or ongoing maintenance."
+        }
+      ],
+      "headline": "From Quote to Finished Landscape"
+    },
+    "features": [
+      {
+        "title": "Custom Patios and Pavers",
+        "description": "Design and install patios, walkways and driveways with durable pavers suited to Vancouver weather."
+      },
+      {
+        "title": "Native Drought-Tolerant Planting",
+        "description": "Plant palettes that thrive in local soils and need less water once established."
+      },
+      {
+        "title": "Sod and Turf Installation",
+        "description": "Fresh lawns installed and graded for even growth and easy maintenance."
+      },
+      {
+        "title": "Retaining Walls",
+        "description": "Walls that manage slopes, prevent erosion and add structure to outdoor spaces."
+      },
+      {
+        "title": "Irrigation Setup",
+        "description": "Zoned irrigation systems that keep plantings healthy without overwatering."
+      },
+      {
+        "title": "Seasonal Cleanups and Maintenance",
+        "description": "Spring and fall cleanups plus ongoing lawn care to keep your property sharp."
+      }
+    ],
+    "overview": [
+      "This page covers landscaping in Vancouver, WA for homeowners and commercial property managers. Alder & Stone Landscaping designs, installs and maintains patios, native plantings, turf, retaining walls and irrigation systems built for Pacific Northwest conditions.",
+      "Whether you need a full outdoor redesign or seasonal cleanup and ongoing lawn maintenance, we scope the work to your property and schedule it around your timeline. Request a free landscape quote to get started."
+    ],
+    "sections": [
+      {
+        "id": "services",
+        "bullets": [
+          "Custom patio and paver installation for patios, walkways and driveways",
+          "Native drought-tolerant planting designed for Pacific Northwest soils",
+          "Sod and turf installation for lawns and high-traffic areas",
+          "Retaining walls that manage grade changes and define outdoor rooms",
+          "Irrigation setup and seasonal yard cleanups",
+          "Ongoing lawn maintenance plans"
+        ],
+        "eyebrow": "What We Offer",
+        "heading": "Explore Landscaping In Vancouver",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Alder & Stone Landscaping serves residential and commercial properties across Vancouver, WA with design, installation and maintenance. Every project is scoped to your site, soil and how you want to use the space."
+        ]
+      },
+      {
+        "id": "local-conditions",
+        "bullets": [
+          "Plant palettes chosen for wet winters and dry summers",
+          "Drainage and grading planned before hardscape goes in",
+          "Irrigation zoned to reduce water use in summer",
+          "Materials selected for freeze-thaw and moisture resistance",
+          "Maintenance schedules matched to local growing seasons"
+        ],
+        "eyebrow": "Built for Vancouver",
+        "heading": "Landscaping That Fits Vancouver Conditions",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Vancouver's wet winters and dry summers shape how outdoor spaces perform. We specify plants, drainage and irrigation that handle both, so patios, walls and lawns stay stable and low-maintenance through the year."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Request a free landscape quote online or by phone",
+          "On-site walkthrough to review layout, drainage and access",
+          "Written scope with materials, timeline and next steps",
+          "Start dates coordinated around weather and season",
+          "Single point of contact from install through maintenance"
+        ],
+        "eyebrow": "Scheduling",
+        "heading": "How Scheduling Works in Vancouver",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "We keep scheduling straightforward. Share your property details and goals, we walk the site, then you get a written scope and a start window that fits your project and the season."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Residential landscaping across Vancouver, WA",
+          "Commercial grounds care and outdoor design",
+          "Patio, paver and retaining wall installation",
+          "Native planting and irrigation setup",
+          "Seasonal cleanups and ongoing lawn maintenance"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Serving Vancouver and Nearby Communities",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Our Vancouver service area covers residential neighborhoods and commercial properties throughout the city, with nearby work in the wider Portland metro. Check our service areas page for coverage details."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "services",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Landscaping In Vancouver"
+      },
+      {
+        "sectionId": "local-conditions",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping That Fits Vancouver Conditions"
+      },
+      {
+        "sectionId": "scheduling",
+        "url": "/wlr-placeholder.svg",
+        "alt": "How Scheduling Works in Vancouver"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Patio And Paver Installation in Vancouver",
+        "href": "/local-services/patio-and-paver-installation-vancouver",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Vancouver",
+        "href": "/local-services/native-planting-design-vancouver",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Vancouver",
+        "href": "/local-services/retaining-walls-vancouver",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Vancouver",
+        "href": "/local-services/irrigation-setup-vancouver",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Vancouver",
+        "href": "/local-services/seasonal-lawn-maintenance-vancouver",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Patio And Paver Installation",
+        "slug": "patio-and-paver-installation",
+        "href": "/local-services/patio-and-paver-installation-vancouver",
+        "excerpt": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Native Planting Design",
+        "slug": "native-planting-design",
+        "href": "/local-services/native-planting-design-vancouver",
+        "excerpt": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Retaining Walls",
+        "slug": "retaining-walls",
+        "href": "/local-services/retaining-walls-vancouver",
+        "excerpt": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Irrigation Setup",
+        "slug": "irrigation-setup",
+        "href": "/local-services/irrigation-setup-vancouver",
+        "excerpt": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Seasonal Lawn Maintenance",
+        "slug": "seasonal-lawn-maintenance",
+        "href": "/local-services/seasonal-lawn-maintenance-vancouver",
+        "excerpt": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscaping in Vancouver",
+    "firstH2": "Explore Landscaping In Vancouver",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/service-areas/vancouver-wa",
+        "name": "Landscaping in Vancouver",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover landscaping in Vancouver with Alder & Stone Landscaping. Patios, native planting, irrigation, retaining walls and lawn care. Request a quote.",
+        "serviceType": "landscaping in vancouver"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What landscaping services are available in Vancouver, WA?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We offer custom patio and paver installation, native drought-tolerant planting, sod and turf, retaining walls, irrigation setup, seasonal yard cleanups and ongoing lawn maintenance for residential and commercial properties.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with both residential and commercial properties in Vancouver?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We design, install and maintain outdoor spaces for homeowners and commercial property managers, scoping each project to the site and how the space will be used.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I schedule a landscaping project in Vancouver?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Start by requesting a free landscape quote. We will arrange an on-site walkthrough, then provide a written scope and a start window based on your priorities and the season.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you handle ongoing maintenance after installation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alongside seasonal yard cleanups, we offer ongoing lawn maintenance and irrigation checks so your landscape continues to perform after the initial install.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover landscaping in Vancouver with Alder & Stone Landscaping. Patios, native planting, irrigation, retaining walls and lawn care. Request a quote."
+      }
+    ],
+    "metaTitle": "Landscaping In Vancouver | Alder & Stone Landscaping",
+    "keywordDensity": 1.79,
+    "primaryKeyword": "landscaping in vancouver",
+    "metaDescription": "Discover landscaping in Vancouver with Alder & Stone Landscaping. Patios, native planting, irrigation, retaining walls and lawn care. Request a quote.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:53.031Z"
+}

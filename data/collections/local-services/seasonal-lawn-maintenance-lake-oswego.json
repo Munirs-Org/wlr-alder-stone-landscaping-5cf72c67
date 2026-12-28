@@ -1,0 +1,329 @@
+{
+  "id": "402db53e-1651-43c8-8b1e-92d751499e4c",
+  "title": "Seasonal Lawn Maintenance in Lake Oswego",
+  "slug": "seasonal-lawn-maintenance-lake-oswego",
+  "primaryKeyword": "seasonal lawn maintenance in lake oswego",
+  "categoryId": "08d7c98f-7b99-4e50-9ab8-354020045c97",
+  "categoryName": "Seasonal Lawn Maintenance",
+  "categorySlug": "seasonal-lawn-maintenance",
+  "tags": [
+    "lake-oswego",
+    "seasonal-lawn-maintenance"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready For A Healthier Lawn This Season?",
+      "buttonLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Lake%20Oswego",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your property in Lake Oswego and we will put together a seasonal maintenance plan with a free landscape quote."
+    },
+    "faqs": [
+      {
+        "answer": "Most lawns need weekly mowing during peak growth and less frequent visits in cooler months. We set the schedule around your grass type, shade and irrigation rather than a fixed calendar.",
+        "question": "How often should a Lake Oswego lawn be maintained?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping maintains residential yards and commercial grounds, and can coordinate cleanups, irrigation and planting work on the same schedule.",
+        "question": "Do you handle both residential and commercial properties?"
+      },
+      {
+        "answer": "Irrigation setup and seasonal start-up are part of our service list. We check heads, coverage and timing so the lawn is watered efficiently before dry weather arrives.",
+        "question": "Can you set up or adjust irrigation before summer?"
+      },
+      {
+        "answer": "Sod and turf installation, native drought-tolerant planting, retaining walls and paver patios can be quoted alongside your maintenance plan and scheduled between visits.",
+        "question": "What if my lawn needs sod or new planting?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Lake%20Oswego",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Seasonal Lawn Maintenance in Lake Oswego",
+      "subheadline": "Alder & Stone Landscaping keeps Lake Oswego lawns healthy through every season with mowing, cleanups, irrigation and turf care. Request a free landscape quote for a plan built around your property."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "ctaButton": "Request a Free Landscape Quote",
+      "heroEyebrow": "Lake Oswego, Oregon",
+      "internalLinks": "/, /contact, /local-services/seasonal-lawn-maintenance-tigard, /services/seasonal-lawn-maintenance, /service-areas/lake-oswego-or",
+      "serviceAreaNote": "Serving residential and commercial properties in Lake Oswego, Oregon"
+    },
+    "excerpt": "Alder & Stone Landscaping keeps Lake Oswego lawns healthy through every season with mowing, cleanups, irrigation and turf care. Request a free landscape quote f",
+    "process": {
+      "steps": [
+        {
+          "title": "Walkthrough and Quote",
+          "stepNumber": 1,
+          "description": "We review your lawn, irrigation and beds in Lake Oswego, then send a free landscape quote."
+        },
+        {
+          "title": "Seasonal Plan",
+          "stepNumber": 2,
+          "description": "You get a visit schedule matched to your grass type, shade, slope and water use."
+        },
+        {
+          "title": "Recurring Visits",
+          "stepNumber": 3,
+          "description": "Crews mow, edge, trim, clean up and adjust irrigation as the season changes."
+        },
+        {
+          "title": "Seasonal Upgrades",
+          "stepNumber": 4,
+          "description": "When beds, sod or hardscape need attention, we scope the project and schedule it."
+        }
+      ],
+      "headline": "How Seasonal Maintenance Works"
+    },
+    "features": [
+      {
+        "title": "Seasonal Cleanups",
+        "description": "Spring and fall cleanups clear leaves, debris and overgrowth before the season turns."
+      },
+      {
+        "title": "Scheduled Mowing",
+        "description": "Consistent mowing, edging and trimming keep turf even through the growing season."
+      },
+      {
+        "title": "Irrigation Tuning",
+        "description": "Start-up, adjustments and checks keep water where roots need it most."
+      },
+      {
+        "title": "Turf and Sod",
+        "description": "Sod installation and overseeding repair thin, worn or patchy areas of lawn."
+      },
+      {
+        "title": "Native Planting",
+        "description": "Drought-tolerant native beds cut water use and look right in local soil."
+      },
+      {
+        "title": "Hardscape Add-Ons",
+        "description": "Paver patios and retaining walls can be quoted alongside your maintenance plan."
+      }
+    ],
+    "overview": [
+      "Seasonal lawn maintenance in Lake Oswego keeps your property looking cared for through every month of the year, not just the peak growing season. Alder & Stone Landscaping handles the mowing, cleanups, irrigation and turf work so you do not have to.",
+      "This service is built for homeowners and commercial property managers who want a dependable schedule and a yard that holds up to dry summers and wet winters. Request a free landscape quote to get started."
+    ],
+    "sections": [
+      {
+        "id": "seasonal-programs",
+        "bullets": [
+          "Spring wake-ups: cleanup, edging, first mow and bed refresh",
+          "Summer mowing, trimming and irrigation checks through dry months",
+          "Fall leaf removal, aeration and overseeding before winter rains",
+          "Winter pruning, drainage checks and storm debris cleanup",
+          "One plan covering residential and commercial properties"
+        ],
+        "eyebrow": "Seasonal Programs",
+        "heading": "Explore Seasonal Lawn Maintenance In Lake Oswego",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Lawn care in Lake Oswego changes with every season, from spring wake-ups to fall leaf cleanup. Alder & Stone Landscaping builds a seasonal maintenance plan around your property, soil and irrigation so the yard stays healthy year round."
+        ]
+      },
+      {
+        "id": "seasonal-calendar",
+        "table": {
+          "rows": [
+            [
+              "Spring",
+              "Wake-up and repair",
+              "Cleanup, edging, first mow, bed refresh"
+            ],
+            [
+              "Summer",
+              "Heat and water management",
+              "Mowing, trimming, irrigation checks, weed control"
+            ],
+            [
+              "Fall",
+              "Root and soil prep",
+              "Leaf removal, aeration, overseeding, fertilization"
+            ],
+            [
+              "Winter",
+              "Protection and planning",
+              "Pruning, drainage checks, storm debris, next-year plan"
+            ]
+          ],
+          "headers": [
+            "Season",
+            "Lawn Focus",
+            "Typical Tasks"
+          ]
+        },
+        "bullets": [
+          "Scheduling adjusted to your grass type and shade",
+          "Irrigation tuned before summer heat arrives",
+          "Leaf drop handled before winter rains set in"
+        ],
+        "eyebrow": "Seasonal Calendar",
+        "heading": "What Each Season Covers",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every visit is scheduled around what your lawn actually needs that month, not a one-size-fits-all rotation. Here is how the work shifts across the year in Lake Oswego."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Mowing, edging and string trimming on a set schedule",
+          "Seasonal yard cleanups for leaves, debris and overgrowth",
+          "Irrigation setup, seasonal start-up and adjustment",
+          "Sod and turf installation when bare spots need replacing",
+          "Native drought-tolerant planting for low-water beds",
+          "Retaining walls and paver patios quoted separately"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "Included In Every Maintenance Plan",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Plans combine recurring visits with the seasonal cleanups that keep a landscape tidy. Add patio, retaining wall or planting work whenever you are ready to expand."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "One point of contact for lawn, irrigation and planting",
+          "Plans built around Lake Oswego soil, shade and slope",
+          "Residential and commercial schedules available",
+          "Cleanups and installs coordinated with your maintenance visits",
+          "Free landscape quote before any work begins"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Local Crews, Year-Round Care",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping handles both residential and commercial properties, so one crew can maintain the lawn, tune the irrigation and refresh the beds without juggling vendors."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Seasonal Lawn Maintenance Services"
+      },
+      {
+        "sectionId": "seasonal-calendar",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Lawn Care Through Every Season"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Healthy, Low-Stress Lawns"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Seasonal Lawn Maintenance Details",
+        "href": "/services/seasonal-lawn-maintenance",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Lake Oswego, OR",
+        "href": "/service-areas/lake-oswego-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Seasonal Lawn Maintenance",
+      "href": "/services/seasonal-lawn-maintenance"
+    },
+    "parentArea": {
+      "title": "Lake Oswego, OR",
+      "href": "/service-areas/lake-oswego-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Seasonal Lawn Maintenance in Lake Oswego",
+    "firstH2": "Explore Seasonal Lawn Maintenance In Lake Oswego",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/seasonal-lawn-maintenance-lake-oswego",
+        "name": "Seasonal Lawn Maintenance in Lake Oswego",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Seasonal lawn maintenance in Lake Oswego from Alder & Stone Landscaping: cleanups, mowing, irrigation checks and turf care. Request a free quote.",
+        "serviceType": "seasonal lawn maintenance in lake oswego"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should a Lake Oswego lawn be maintained?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most lawns need weekly mowing during peak growth and less frequent visits in cooler months. We set the schedule around your grass type, shade and irrigation rather than a fixed calendar.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle both residential and commercial properties?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping maintains residential yards and commercial grounds, and can coordinate cleanups, irrigation and planting work on the same schedule.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you set up or adjust irrigation before summer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Irrigation setup and seasonal start-up are part of our service list. We check heads, coverage and timing so the lawn is watered efficiently before dry weather arrives.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What if my lawn needs sod or new planting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Sod and turf installation, native drought-tolerant planting, retaining walls and paver patios can be quoted alongside your maintenance plan and scheduled between visits.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Seasonal lawn maintenance in Lake Oswego from Alder & Stone Landscaping: cleanups, mowing, irrigation checks and turf care. Request a free quote."
+      }
+    ],
+    "metaTitle": "Seasonal Lawn Maintenance In Lake Oswego | Alder",
+    "keywordDensity": 2.09,
+    "primaryKeyword": "seasonal lawn maintenance in lake oswego",
+    "metaDescription": "Seasonal lawn maintenance in Lake Oswego from Alder & Stone Landscaping: cleanups, mowing, irrigation checks and turf care. Request a free quote.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:39.230Z"
+}

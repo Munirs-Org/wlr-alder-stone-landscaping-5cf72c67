@@ -1,0 +1,277 @@
+{
+  "id": "ab837adc-803c-4c87-bc31-640f2d5940f0",
+  "title": "Irrigation Setup in Vancouver",
+  "slug": "irrigation-setup-vancouver",
+  "primaryKeyword": "irrigation setup in vancouver",
+  "categoryId": "9cf8f2a9-f6d1-4523-8459-4110fa3042e4",
+  "categoryName": "Irrigation Setup",
+  "categorySlug": "irrigation-setup",
+  "tags": [
+    "vancouver",
+    "irrigation-setup"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Healthier Landscape?",
+      "buttonLink": "/contact?service=Irrigation%20Setup%20in%20Vancouver",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Contact Alder & Stone Landscaping for irrigation setup in Vancouver. Visit our [contact page](/contact) or call today to request your free landscape quote."
+    },
+    "faqs": [
+      {
+        "answer": "Costs depend on property size, system type, and existing infrastructure. Request a free landscape quote for a personalized estimate.",
+        "question": "How much does irrigation setup cost in Vancouver?"
+      },
+      {
+        "answer": "Vancouver's wet winters and dry summers call for efficient systems like drip irrigation for beds and smart controllers for lawns. We recommend a mix based on your landscape.",
+        "question": "What type of irrigation system works best in Vancouver's climate?"
+      },
+      {
+        "answer": "Yes. We can assess your current system and recommend improvements, from replacing old heads to adding smart controllers and new zones.",
+        "question": "Can you upgrade an existing irrigation system?"
+      },
+      {
+        "answer": "Yes. We design and install irrigation systems for commercial landscapes, including offices, retail, and multi-family properties.",
+        "question": "Do you handle irrigation setup for commercial properties in Vancouver?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Irrigation%20Setup%20in%20Vancouver",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Irrigation Setup in Vancouver",
+      "subheadline": "Professional irrigation setup for Vancouver homes and businesses. Alder & Stone Landscaping designs and installs efficient watering systems that keep your landscape healthy."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Professional irrigation setup for Vancouver homes and businesses. Alder & Stone Landscaping designs and installs efficient watering systems that keep your lands",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation",
+          "stepNumber": 1,
+          "description": "We visit your property, discuss your goals, and assess water pressure and layout."
+        },
+        {
+          "title": "Design",
+          "stepNumber": 2,
+          "description": "We create a custom irrigation plan with zones tailored to your landscape."
+        },
+        {
+          "title": "Installation",
+          "stepNumber": 3,
+          "description": "Our team installs controllers, valves, piping, and heads with minimal disruption."
+        },
+        {
+          "title": "Testing & Walkthrough",
+          "stepNumber": 4,
+          "description": "We test every zone, tune settings, and show you how to operate the system."
+        }
+      ],
+      "headline": "Our Irrigation Setup Process"
+    },
+    "features": [
+      {
+        "title": "Water-Efficient Design",
+        "description": "Systems designed to minimize water waste while keeping your landscape healthy."
+      },
+      {
+        "title": "Custom Zone Control",
+        "description": "Set different watering schedules for lawns, gardens, and shrubs."
+      },
+      {
+        "title": "Native Plant Friendly",
+        "description": "Compatible with drought-tolerant planting for a sustainable landscape."
+      },
+      {
+        "title": "Commercial & Residential",
+        "description": "Scalable solutions for small yards, large properties, and commercial sites."
+      },
+      {
+        "title": "Seasonal Adjustments",
+        "description": "We help you adjust settings as Vancouver's seasons change."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping provides professional [irrigation setup](/services/irrigation-setup) in Vancouver for residential and commercial properties. We design and install watering systems tailored to your landscape, ensuring efficient coverage and healthy plants.",
+      "Whether you need a new system or an upgrade, our team handles everything from layout to installation. Enjoy a lush, thriving yard with less water waste and minimal maintenance."
+    ],
+    "sections": [
+      {
+        "id": "why-us",
+        "bullets": [
+          "Designed for Vancouver's wet winters and dry summers",
+          "Efficient drip and sprinkler systems for any landscape",
+          "Integration with native drought-tolerant planting",
+          "Service area includes [Vancouver, WA](/service-areas/vancouver-wa)",
+          "Residential and commercial installations",
+          "Explore our full [landscaping services](/) for complete outdoor care"
+        ],
+        "eyebrow": "Local Expertise",
+        "heading": "Irrigation Setup in Vancouver Done Right",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Our team understands Vancouver's climate and soil conditions. We tailor each irrigation system to your property's unique needs, from small yards to large commercial spaces."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Site assessment and water pressure testing",
+          "Custom zone design for efficient coverage",
+          "Installation of controllers, valves, and heads",
+          "Drip irrigation for garden beds and shrubs",
+          "Sprinkler systems for lawns and turf",
+          "Pair with [seasonal lawn maintenance](/local-services/seasonal-lawn-maintenance-portland) for year-round care"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "What Our Irrigation Setup Covers",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Every irrigation setup includes a thorough assessment, custom layout, and professional installation. We also provide system tuning and guidance on seasonal adjustments."
+        ]
+      },
+      {
+        "id": "process",
+        "bullets": [
+          "Step 1: On-site consultation and goal setting",
+          "Step 2: Custom irrigation design and quote",
+          "Step 3: Professional installation with minimal disruption",
+          "Step 4: System testing, tuning, and walkthrough"
+        ],
+        "eyebrow": "Our Process",
+        "heading": "How We Install Your System",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "From initial consultation to final walkthrough, our process is straightforward and transparent. We keep you informed at every step and ensure your system works as intended."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Irrigation Setup"
+      },
+      {
+        "sectionId": "included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What an Irrigation Setup Includes"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Pacific Northwest Yards"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Irrigation Setup Details",
+        "href": "/services/irrigation-setup",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Vancouver, WA",
+        "href": "/service-areas/vancouver-wa",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Irrigation Setup",
+      "href": "/services/irrigation-setup"
+    },
+    "parentArea": {
+      "title": "Vancouver, WA",
+      "href": "/service-areas/vancouver-wa"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Irrigation Setup in Vancouver",
+    "firstH2": "Explore Irrigation Setup In Vancouver",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/irrigation-setup-vancouver",
+        "name": "Irrigation Setup in Vancouver",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover irrigation setup in vancouver with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call today.",
+        "serviceType": "irrigation setup in vancouver"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does irrigation setup cost in Vancouver?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Costs depend on property size, system type, and existing infrastructure. Request a free landscape quote for a personalized estimate.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What type of irrigation system works best in Vancouver's climate?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Vancouver's wet winters and dry summers call for efficient systems like drip irrigation for beds and smart controllers for lawns. We recommend a mix based on your landscape.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you upgrade an existing irrigation system?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We can assess your current system and recommend improvements, from replacing old heads to adding smart controllers and new zones.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle irrigation setup for commercial properties in Vancouver?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We design and install irrigation systems for commercial landscapes, including offices, retail, and multi-family properties.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover irrigation setup in vancouver with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call today."
+      }
+    ],
+    "metaTitle": "Irrigation Setup In Vancouver | Alder & Stone",
+    "keywordDensity": 1.97,
+    "primaryKeyword": "irrigation setup in vancouver",
+    "metaDescription": "Discover irrigation setup in vancouver with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:17.846Z"
+}

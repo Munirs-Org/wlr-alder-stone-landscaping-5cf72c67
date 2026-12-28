@@ -1,0 +1,299 @@
+{
+  "id": "ad68248b-4611-40ec-907c-9309c235be2b",
+  "title": "Retaining Walls in Lake Oswego",
+  "slug": "retaining-walls-lake-oswego",
+  "primaryKeyword": "retaining walls in lake oswego",
+  "categoryId": "5008d2fd-7767-4202-8bca-a95246d6ff93",
+  "categoryName": "Retaining Walls",
+  "categorySlug": "retaining-walls",
+  "tags": [
+    "lake-oswego",
+    "retaining-walls"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready for Retaining Walls in Lake Oswego?",
+      "buttonLink": "/contact?service=Retaining%20Walls%20in%20Lake%20Oswego",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your slope, goals, and timeline. Alder & Stone Landscaping will follow up with a free landscape quote and practical next steps."
+    },
+    "faqs": [
+      {
+        "answer": "Cost depends on wall height, length, material, site access, and drainage needs. Alder & Stone Landscaping provides a free landscape quote after reviewing your property so you can plan with clear numbers.",
+        "question": "How much does a retaining wall cost in Lake Oswego?"
+      },
+      {
+        "answer": "Permit rules vary by wall height and location. We help you understand what your project may require and can coordinate the details during the quote process.",
+        "question": "Do I need a permit for a retaining wall in Lake Oswego?"
+      },
+      {
+        "answer": "Segmental block, natural stone, boulders, and timber each have strengths. We recommend a material based on your slope, soil, drainage, budget, and desired look.",
+        "question": "What is the best material for a retaining wall on a sloped yard?"
+      },
+      {
+        "answer": "Yes. We often pair retaining walls with paver patios, native drought-tolerant planting, sod, and irrigation so the finished outdoor space works as one cohesive design.",
+        "question": "Can you add a patio or planting around my retaining wall?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Retaining%20Walls%20in%20Lake%20Oswego",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Retaining Walls in Lake Oswego",
+      "subheadline": "Alder & Stone Landscaping designs and builds retaining walls in Lake Oswego that turn sloped yards into usable outdoor space. From paver patios to native planting, we handle the full outdoor design."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Alder & Stone Landscaping designs and builds retaining walls in Lake Oswego that turn sloped yards into usable outdoor space. From paver patios to native planti",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment",
+          "stepNumber": 1,
+          "description": "We review your slope, soil, drainage, and access to plan a wall that fits your property."
+        },
+        {
+          "title": "Design & Materials",
+          "stepNumber": 2,
+          "description": "Choose wall style, height, and materials with a layout that supports your landscape goals."
+        },
+        {
+          "title": "Base & Drainage Prep",
+          "stepNumber": 3,
+          "description": "We excavate, compact the base, and install drainage so the wall performs long term."
+        },
+        {
+          "title": "Installation & Finishing",
+          "stepNumber": 4,
+          "description": "Walls are built, backfilled, and finished with planting, patios, or turf as needed."
+        }
+      ],
+      "headline": "How We Build Retaining Walls in Lake Oswego"
+    },
+    "features": [
+      {
+        "title": "Custom Paver Patios",
+        "description": "Design and install paver patios that extend your living space outdoors."
+      },
+      {
+        "title": "Native Drought-Tolerant Planting",
+        "description": "Low-water plants that thrive in Lake Oswego soil and look great year-round."
+      },
+      {
+        "title": "Sod & Turf Installation",
+        "description": "Fresh sod and turf for lawns that need a healthy reset."
+      },
+      {
+        "title": "Retaining Walls & Grading",
+        "description": "Walls and grading that stabilize slopes and create usable yard space."
+      },
+      {
+        "title": "Irrigation Setup",
+        "description": "Efficient irrigation systems that keep planting and lawns watered properly."
+      },
+      {
+        "title": "Seasonal Yard Cleanups",
+        "description": "Cleanups and ongoing maintenance to keep your landscape looking its best."
+      }
+    ],
+    "overview": [
+      "Retaining walls in Lake Oswego from Alder & Stone Landscaping help homeowners and commercial property owners reclaim sloped ground, prevent erosion, and create level outdoor areas. We design and install walls that fit your site and landscape.",
+      "Whether you need a low garden wall or a terraced hillside solution, our team pairs retaining walls with patios, native planting, sod, and irrigation for a complete outdoor upgrade. Request a free landscape quote to get started."
+    ],
+    "sections": [
+      {
+        "id": "local-retaining-walls",
+        "bullets": [
+          "Slope stabilization for yards and commercial grounds",
+          "Terraced walls that create level planting beds",
+          "Paver patios and walkways integrated with wall design",
+          "Drainage planning to manage runoff behind the wall",
+          "Native drought-tolerant planting around finished walls",
+          "Seasonal cleanups and ongoing lawn maintenance available"
+        ],
+        "eyebrow": "Lake Oswego Retaining Walls",
+        "heading": "Explore Retaining Walls In Lake Oswego",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping builds retaining walls in Lake Oswego for residential and commercial properties. We assess your slope, soil, and drainage, then recommend a wall design that adds usable space and long-term stability. See our [retaining wall services](/services/retaining-walls) and [Lake Oswego service area](/service-areas/lake-oswego-or)."
+        ]
+      },
+      {
+        "id": "wall-styles",
+        "bullets": [
+          "Segmental block walls for clean, engineered lines",
+          "Natural stone and boulder walls for rustic character",
+          "Timber walls for budget-friendly garden terracing",
+          "Terraced designs that turn one slope into usable levels",
+          "Integrated steps, lighting, and planting pockets",
+          "Commercial-grade walls for parking and entry areas"
+        ],
+        "eyebrow": "Wall Styles & Materials",
+        "heading": "Retaining Wall Options for Your Property",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "We match wall materials and construction methods to your property's grade, soil, and design goals. From block and stone to boulders and timber, each wall is built with proper base prep and drainage. Need service outside Lake Oswego? See our [Tigard retaining walls](/local-services/retaining-walls-tigard)."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Site assessment before any wall design begins",
+          "Proper base compaction and gravel backfill",
+          "Drainage systems to reduce hydrostatic pressure",
+          "Native plants that stabilize soil and soften walls",
+          "Clear communication from quote to final walkthrough",
+          "Ongoing maintenance plans to protect your investment"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Built for Slopes, Soil, and Drainage",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "A retaining wall is only as good as what holds it up. We focus on base preparation, backfill, and drainage so your wall performs through wet winters and dry summers. Our team also handles patios, planting, sod, and irrigation for a cohesive landscape. Explore our [home page](/) for the full range of services."
+        ]
+      },
+      {
+        "id": "next-steps",
+        "bullets": [
+          "Request a free landscape quote for your project",
+          "Share your goals, timeline, and site photos",
+          "Review wall options, materials, and drainage needs",
+          "Schedule installation around your property's needs",
+          "Add patios, planting, sod, or irrigation in one plan"
+        ],
+        "eyebrow": "Next Steps",
+        "heading": "Plan Your Lake Oswego Retaining Wall",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Ready to turn a sloped yard into functional outdoor space? Contact Alder & Stone Landscaping for a free landscape quote. We will review your site, discuss wall options, and outline the next steps for your Lake Oswego project. Reach us through our [contact page](/contact)."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "overview",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Retaining Walls"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Drainage and Stability"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Walls That Last"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Retaining Walls Details",
+        "href": "/services/retaining-walls",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Lake Oswego, OR",
+        "href": "/service-areas/lake-oswego-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Retaining Walls",
+      "href": "/services/retaining-walls"
+    },
+    "parentArea": {
+      "title": "Lake Oswego, OR",
+      "href": "/service-areas/lake-oswego-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Retaining Walls in Lake Oswego",
+    "firstH2": "Explore Retaining Walls In Lake Oswego",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/retaining-walls-lake-oswego",
+        "name": "Retaining Walls in Lake Oswego",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover retaining walls in lake oswego with Alder & Stone Landscaping. Providing trusted solutions and prompt turnaround across Portland. Call today.",
+        "serviceType": "retaining walls in lake oswego"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does a retaining wall cost in Lake Oswego?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Cost depends on wall height, length, material, site access, and drainage needs. Alder & Stone Landscaping provides a free landscape quote after reviewing your property so you can plan with clear numbers.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need a permit for a retaining wall in Lake Oswego?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Permit rules vary by wall height and location. We help you understand what your project may require and can coordinate the details during the quote process.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is the best material for a retaining wall on a sloped yard?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Segmental block, natural stone, boulders, and timber each have strengths. We recommend a material based on your slope, soil, drainage, budget, and desired look.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you add a patio or planting around my retaining wall?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We often pair retaining walls with paver patios, native drought-tolerant planting, sod, and irrigation so the finished outdoor space works as one cohesive design.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover retaining walls in lake oswego with Alder & Stone Landscaping. Providing trusted solutions and prompt turnaround across Portland. Call today."
+      }
+    ],
+    "metaTitle": "Retaining Walls In Lake Oswego | Alder & Stone",
+    "keywordDensity": 4.43,
+    "primaryKeyword": "retaining walls in lake oswego",
+    "metaDescription": "Discover retaining walls in lake oswego with Alder & Stone Landscaping. Providing trusted solutions and prompt turnaround across Portland. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:55:11.729Z"
+}

@@ -1,0 +1,330 @@
+{
+  "id": "7d781ef1-bab3-4a3d-88f7-036bfe4f1af9",
+  "title": "Seasonal Lawn Maintenance in Vancouver",
+  "slug": "seasonal-lawn-maintenance-vancouver",
+  "primaryKeyword": "seasonal lawn maintenance in vancouver",
+  "categoryId": "08d7c98f-7b99-4e50-9ab8-354020045c97",
+  "categoryName": "Seasonal Lawn Maintenance",
+  "categorySlug": "seasonal-lawn-maintenance",
+  "tags": [
+    "vancouver",
+    "seasonal-lawn-maintenance"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Request a Free Landscape Quote",
+      "buttonLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Vancouver",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your Vancouver property and we will walk the yard, talk through a seasonal lawn maintenance plan and send a quote. Visit our [contact page](/contact) to get started."
+    },
+    "faqs": [
+      {
+        "answer": "In spring and fall, weekly mowing usually keeps growth in check. Summer growth slows, so we may stretch intervals and raise the cutting height to protect roots from heat.",
+        "question": "How often should a Vancouver lawn be mowed each season?"
+      },
+      {
+        "answer": "Yes. Fall visits cover leaf removal, bed cutback, aeration and overseeding preparation so the lawn goes into winter clean and ready to thicken in spring.",
+        "question": "Do you handle fall cleanups and leaf removal?"
+      },
+      {
+        "answer": "We repair thin and worn areas with sod and turf installation, then adjust mowing and watering so the new grass knits into the surrounding lawn.",
+        "question": "Can you fix bare or worn patches in the lawn?"
+      },
+      {
+        "answer": "Yes. Alongside lawn care we build paver patios, retaining walls, irrigation and native drought-tolerant planting, so one crew can handle the whole yard.",
+        "question": "Do you also install patios, walls and planting?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Vancouver",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Seasonal Lawn Maintenance in Vancouver",
+      "subheadline": "Lawn care that moves with the season, not against it. Alder & Stone Landscaping keeps Vancouver yards tidy, healthy and ready for every stretch of weather."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "heroEyebrow": "Vancouver, WA",
+      "heroCtaLabel": "Request a Free Landscape Quote",
+      "ctaSupportText": "Send your address and a few photos through our contact page and we will follow up with next steps.",
+      "serviceAreaNote": "Serving residential and commercial properties in Vancouver, WA."
+    },
+    "excerpt": "Lawn care that moves with the season, not against it. Alder & Stone Landscaping keeps Vancouver yards tidy, healthy and ready for every stretch of weather.",
+    "process": {
+      "steps": [
+        {
+          "title": "Walkthrough and Assessment",
+          "stepNumber": 1,
+          "description": "We look at grass type, soil, shade, drainage and irrigation before recommending a plan."
+        },
+        {
+          "title": "Seasonal Plan and Schedule",
+          "stepNumber": 2,
+          "description": "You get a visit schedule built around spring, summer, fall and winter tasks."
+        },
+        {
+          "title": "Service Visits",
+          "stepNumber": 3,
+          "description": "Crews mow, trim, clean up, aerate, repair turf and adjust irrigation as needed."
+        },
+        {
+          "title": "Season Reviews",
+          "stepNumber": 4,
+          "description": "We check results between seasons and adjust mowing, watering or planting accordingly."
+        }
+      ],
+      "headline": "How Our Seasonal Lawn Care Works"
+    },
+    "features": [
+      {
+        "title": "Season-Timed Visits",
+        "description": "Mowing, cleanup and soil work scheduled to match what the lawn actually needs right now."
+      },
+      {
+        "title": "Turf Repair and Sod",
+        "description": "Sod and turf installation to fix bare patches, worn paths and thin, tired areas."
+      },
+      {
+        "title": "Irrigation Tune-Ups",
+        "description": "Startup, adjustments and shutdown so watering matches the season and the weather."
+      },
+      {
+        "title": "Cleanups and Haul-Away",
+        "description": "Spring and fall cleanups that clear leaves, debris and spent growth from beds and lawn."
+      },
+      {
+        "title": "Native Planting Options",
+        "description": "Drought-tolerant native beds that reduce watering and trim the edges you mow."
+      },
+      {
+        "title": "Patios and Retaining Walls",
+        "description": "Paver patios and retaining walls that finish the yard around your lawn."
+      }
+    ],
+    "overview": [
+      "Seasonal lawn maintenance in Vancouver means doing the right task at the right time of year, from the first spring cleanup to the last fall leaf drop. Alder & Stone Landscaping builds a visit schedule around your grass, soil, shade and irrigation.",
+      "It is built for homeowners and commercial property managers who want a yard that looks cared for all year without chasing a crew. You get consistent mowing, cleanups, turf repairs and watering adjustments handled on a set rhythm."
+    ],
+    "sections": [
+      {
+        "id": "seasonal-lawn-care",
+        "bullets": [
+          "Spring cleanups, edging and the first mow of the season",
+          "Summer mowing heights tuned to heat and shade",
+          "Fall aeration, leaf removal and overseeding preparation",
+          "Winter bed cleanups and irrigation shutdown",
+          "Sod and turf repairs where wear shows"
+        ],
+        "eyebrow": "Local Lawn Care",
+        "heading": "Seasonal Lawn Maintenance in Vancouver, Explained",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Lawn care in Vancouver follows the weather, not the calendar alone. We build a maintenance plan around your grass type, soil, shade and irrigation so each visit does the right work at the right moment."
+        ]
+      },
+      {
+        "id": "season-by-season",
+        "table": {
+          "rows": [
+            [
+              "Spring",
+              "Cleanup, edging, first mow, irrigation startup",
+              "Wake the lawn up"
+            ],
+            [
+              "Summer",
+              "Mowing, trimming, watering checks, weed control",
+              "Hold color through heat"
+            ],
+            [
+              "Fall",
+              "Leaf removal, aeration, overseeding, bed cutback",
+              "Repair and thicken turf"
+            ],
+            [
+              "Winter",
+              "Cleanups, pruning, irrigation shutdown, planning",
+              "Protect soil and equipment"
+            ]
+          ],
+          "headers": [
+            "Season",
+            "Core Tasks",
+            "Focus"
+          ]
+        },
+        "bullets": [
+          "Spring: cleanup, edging, first mow, irrigation startup",
+          "Summer: mowing, trimming, watering checks, weed control",
+          "Fall: leaf removal, aeration, overseeding, bed cutback",
+          "Winter: cleanups, pruning, irrigation shutdown, planning"
+        ],
+        "eyebrow": "Season by Season",
+        "heading": "What Each Season Includes",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every season asks something different of a lawn. Here is how we split the work so your yard stays presentable and healthy from the first cut through the last cleanup."
+        ]
+      },
+      {
+        "id": "why-local",
+        "bullets": [
+          "Mowing heights raised in summer to shade roots",
+          "Fall aeration to relieve compaction after wet winters",
+          "Native and drought-tolerant planting to cut water use",
+          "Irrigation checks before the dry stretch arrives",
+          "Retaining walls and grading that manage runoff"
+        ],
+        "eyebrow": "Built for Vancouver Yards",
+        "heading": "Why Vancouver Lawns Need Local Care",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Vancouver's wet winters and dry summers stress turf in opposite ways. We adjust mowing height, watering and soil work to the local pattern instead of running one schedule everywhere."
+        ]
+      },
+      {
+        "id": "ongoing-care",
+        "bullets": [
+          "Recurring mowing and trimming on a set schedule",
+          "Spring and fall yard cleanups with debris haul-away",
+          "Sod and turf installation for bare or worn patches",
+          "Irrigation setup and seasonal adjustments",
+          "Coverage details on our [Vancouver service area page](/service-areas/vancouver-wa)",
+          "Program specifics at [seasonal lawn maintenance](/services/seasonal-lawn-maintenance)"
+        ],
+        "eyebrow": "Ongoing Care",
+        "heading": "Ongoing Maintenance and Yard Cleanups",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Beyond mowing, we handle the jobs that keep a property looking finished: bed cleanups, shrub trimming, turf repairs and irrigation adjustments. Pair lawn care with [patio and paver installation](/local-services/patio-and-paver-installation-portland) when you are ready to redo the whole yard."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Seasonal Lawn Maintenance Services"
+      },
+      {
+        "sectionId": "seasonal-calendar",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Lawn Care Through Every Season"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Healthy, Low-Stress Lawns"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Seasonal Lawn Maintenance Details",
+        "href": "/services/seasonal-lawn-maintenance",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Vancouver, WA",
+        "href": "/service-areas/vancouver-wa",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Seasonal Lawn Maintenance",
+      "href": "/services/seasonal-lawn-maintenance"
+    },
+    "parentArea": {
+      "title": "Vancouver, WA",
+      "href": "/service-areas/vancouver-wa"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Seasonal Lawn Maintenance in Vancouver",
+    "firstH2": "Explore Seasonal Lawn Maintenance In Vancouver",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/seasonal-lawn-maintenance-vancouver",
+        "name": "Seasonal Lawn Maintenance in Vancouver",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Seasonal lawn maintenance in Vancouver from Alder & Stone Landscaping: cleanups, irrigation tune-ups, sod and turf care, and ongoing lawn programs.",
+        "serviceType": "seasonal lawn maintenance in vancouver"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should a Vancouver lawn be mowed each season?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In spring and fall, weekly mowing usually keeps growth in check. Summer growth slows, so we may stretch intervals and raise the cutting height to protect roots from heat.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle fall cleanups and leaf removal?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Fall visits cover leaf removal, bed cutback, aeration and overseeding preparation so the lawn goes into winter clean and ready to thicken in spring.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you fix bare or worn patches in the lawn?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We repair thin and worn areas with sod and turf installation, then adjust mowing and watering so the new grass knits into the surrounding lawn.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you also install patios, walls and planting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alongside lawn care we build paver patios, retaining walls, irrigation and native drought-tolerant planting, so one crew can handle the whole yard.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Seasonal lawn maintenance in Vancouver from Alder & Stone Landscaping: cleanups, irrigation tune-ups, sod and turf care, and ongoing lawn programs."
+      }
+    ],
+    "metaTitle": "Seasonal Lawn Maintenance In Vancouver | Alder & Stone",
+    "keywordDensity": 1.66,
+    "primaryKeyword": "seasonal lawn maintenance in vancouver",
+    "metaDescription": "Seasonal lawn maintenance in Vancouver from Alder & Stone Landscaping: cleanups, irrigation tune-ups, sod and turf care, and ongoing lawn programs.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:43.832Z"
+}

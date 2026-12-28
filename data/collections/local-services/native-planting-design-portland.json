@@ -1,0 +1,296 @@
+{
+  "id": "193ebfbe-3aa2-4df6-a5b8-c0aa962312d9",
+  "title": "Native Planting Design in Portland",
+  "slug": "native-planting-design-portland",
+  "primaryKeyword": "native planting design in portland",
+  "categoryId": "b5fc4fdc-fb5f-4617-8312-e03b3ace714e",
+  "categoryName": "Native Planting Design",
+  "categorySlug": "native-planting-design",
+  "tags": [
+    "portland",
+    "native-planting-design"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Request a Free Landscape Quote",
+      "buttonLink": "/contact?service=Native%20Planting%20Design%20in%20Portland",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your Portland property and goals for native planting, patios, turf, walls, or irrigation. Visit our [contact page](/contact) or return to the [home page](/) to get started."
+    },
+    "faqs": [
+      {
+        "answer": "It is a landscape plan that uses plants adapted to Portland's climate and soil, reducing water and maintenance needs while supporting local wildlife.",
+        "question": "What is native planting design in Portland?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping provides native planting design and landscaping for residential and commercial properties in Portland.",
+        "question": "Do you serve both homes and commercial properties in Portland?"
+      },
+      {
+        "answer": "Yes. We pair native beds with custom patio and paver installation, retaining walls, sod and turf, and irrigation setup.",
+        "question": "Can native planting be combined with patios, walls, and irrigation?"
+      },
+      {
+        "answer": "Contact Alder & Stone Landscaping through the contact page or request a free landscape quote to discuss your property and goals.",
+        "question": "How do I request a quote for native planting design in Portland?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Native%20Planting%20Design%20in%20Portland",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Native Planting Design in Portland",
+      "subheadline": "Native planting design in Portland for homes and commercial properties. Alder & Stone Landscaping pairs drought-tolerant plants with patios, walls, turf, and irrigation."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Native planting design in Portland for homes and commercial properties. Alder & Stone Landscaping pairs drought-tolerant plants with patios, walls, turf, and ir",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation and Site Review",
+          "stepNumber": 1,
+          "description": "We discuss your goals, walk the property, and note soil, sun, and drainage."
+        },
+        {
+          "title": "Native Planting and Hardscape Plan",
+          "stepNumber": 2,
+          "description": "We outline plant choices, patio or wall needs, turf, and irrigation."
+        },
+        {
+          "title": "Installation",
+          "stepNumber": 3,
+          "description": "Our crew installs native plants, pavers, retaining walls, sod, and irrigation."
+        },
+        {
+          "title": "Cleanup and Maintenance",
+          "stepNumber": 4,
+          "description": "Seasonal cleanups and ongoing lawn care keep the landscape looking its best."
+        }
+      ],
+      "headline": "A Clear Path to Your Native Landscape"
+    },
+    "features": [
+      {
+        "title": "Native Plant Expertise",
+        "description": "Plant selections suited to Portland soil, sun, and water conditions."
+      },
+      {
+        "title": "Custom Patios and Pavers",
+        "description": "Outdoor living areas built with durable paver and patio installation."
+      },
+      {
+        "title": "Drought-Tolerant Landscapes",
+        "description": "Lower water needs with native planting design and efficient irrigation setup."
+      },
+      {
+        "title": "Retaining Walls and Turf",
+        "description": "Structured walls, sod, and turf that finish the yard."
+      },
+      {
+        "title": "Seasonal Cleanups",
+        "description": "Yard cleanups and ongoing lawn maintenance keep outdoor spaces ready."
+      },
+      {
+        "title": "Residential and Commercial",
+        "description": "Design and maintenance support for homes and commercial properties."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping provides [native planting design in Portland](/services/native-planting-design) for residential and commercial properties. We plan and install drought-tolerant native beds alongside patios, pavers, retaining walls, sod, turf, and irrigation.",
+      "From seasonal yard cleanups to ongoing lawn maintenance, our team helps property owners across [Portland](/service-areas/portland-or) create outdoor spaces that fit the local climate and stay usable through the seasons."
+    ],
+    "sections": [
+      {
+        "id": "local-native-design",
+        "bullets": [
+          "Native drought-tolerant planting for Portland yards",
+          "Custom patio and paver installation",
+          "Sod and turf installation",
+          "Retaining walls and irrigation setup",
+          "Seasonal yard cleanups and lawn maintenance"
+        ],
+        "eyebrow": "Portland Native Planting",
+        "heading": "Explore Native Planting Design In Portland",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping delivers native planting design in Portland for residential and commercial properties. We combine drought-tolerant native beds with custom patios, pavers, retaining walls, sod, turf, and irrigation setup."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Site assessment and plant selection",
+          "Drought-tolerant native beds",
+          "Paver patios and walkways",
+          "Retaining walls and grading",
+          "Irrigation setup and tuning",
+          "Ongoing lawn and yard care"
+        ],
+        "eyebrow": "What We Deliver",
+        "heading": "Native Planting Design Services",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our native planting design service covers the full outdoor space, from plant selection and soil preparation to hardscape, turf, irrigation, and ongoing care. Each plan is tailored to your property and how you want to use it."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Plant choices suited to local soil and climate",
+          "Outdoor spaces designed for daily use",
+          "Residential and commercial property support",
+          "Cleanup and maintenance plans available",
+          "Clear communication from quote to finish"
+        ],
+        "eyebrow": "Local Service",
+        "heading": "Landscaping Built for Portland Conditions",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Alder & Stone Landscaping supports Portland homes and commercial properties with practical outdoor design. See our [Beaverton native planting design](/local-services/native-planting-design-beaverton) page for nearby service details."
+        ]
+      },
+      {
+        "id": "process",
+        "bullets": [
+          "Share your property goals and site details",
+          "Review a native planting and hardscape plan",
+          "Install patios, plants, turf, and irrigation",
+          "Schedule seasonal cleanups and maintenance"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "From Consultation to Planted Yard",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "From the first walkthrough to the final cleanup, we keep the process clear and practical. You get a plan for native plants, hardscape, turf, and irrigation, then ongoing care options to keep it looking good."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Native Planting Design"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What the Design Delivers"
+      },
+      {
+        "sectionId": "native-vs-turf",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Native Planting vs. Traditional Turf"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Native Planting Design Details",
+        "href": "/services/native-planting-design",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Portland, OR",
+        "href": "/service-areas/portland-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Native Planting Design",
+      "href": "/services/native-planting-design"
+    },
+    "parentArea": {
+      "title": "Portland, OR",
+      "href": "/service-areas/portland-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Native Planting Design in Portland",
+    "firstH2": "Explore Native Planting Design In Portland",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/native-planting-design-portland",
+        "name": "Native Planting Design in Portland",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover native planting design in portland with Alder & Stone Landscaping. Delivering dependable quality and verified care in Portland. Call us now.",
+        "serviceType": "native planting design in portland"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is native planting design in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It is a landscape plan that uses plants adapted to Portland's climate and soil, reducing water and maintenance needs while supporting local wildlife.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve both homes and commercial properties in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping provides native planting design and landscaping for residential and commercial properties in Portland.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can native planting be combined with patios, walls, and irrigation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We pair native beds with custom patio and paver installation, retaining walls, sod and turf, and irrigation setup.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I request a quote for native planting design in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Contact Alder & Stone Landscaping through the contact page or request a free landscape quote to discuss your property and goals.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover native planting design in portland with Alder & Stone Landscaping. Delivering dependable quality and verified care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Native Planting Design In Portland | Alder & Stone",
+    "keywordDensity": 5.65,
+    "primaryKeyword": "native planting design in portland",
+    "metaDescription": "Discover native planting design in portland with Alder & Stone Landscaping. Delivering dependable quality and verified care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:42.862Z"
+}

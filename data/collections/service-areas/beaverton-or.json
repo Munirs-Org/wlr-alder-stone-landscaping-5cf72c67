@@ -1,0 +1,338 @@
+{
+  "id": "c29f6739-51a6-4e6d-a9dd-d44a3a386f1d",
+  "title": "Beaverton, OR",
+  "slug": "beaverton-or",
+  "primaryKeyword": "landscaping in beaverton",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Request A Free Landscape Quote",
+      "buttonLink": "/contact?service=Landscaping%20in%20Beaverton",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your Beaverton property and the outdoor spaces you want to improve. We will follow up with next steps for your landscaping project."
+    },
+    "faqs": [
+      {
+        "answer": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf installation, retaining walls, seasonal yard cleanups, irrigation setup, and ongoing lawn maintenance.",
+        "question": "What landscaping services are available in Beaverton?"
+      },
+      {
+        "answer": "Yes. We provide residential and commercial landscaping and outdoor design services for Beaverton properties, from home yards to commercial grounds.",
+        "question": "Do you work with both residential and commercial properties in Beaverton?"
+      },
+      {
+        "answer": "Start by sharing your property details and goals through our contact page. We will review your needs and outline the right services and next steps.",
+        "question": "How do I schedule a landscaping project in Beaverton?"
+      },
+      {
+        "answer": "Yes. We can coordinate patio and paver installation with native planting, retaining walls, irrigation setup, and ongoing maintenance for a cohesive outdoor space.",
+        "question": "Can you combine patio installation with planting and irrigation?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Landscaping%20in%20Beaverton",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Landscaping in Beaverton",
+      "subheadline": "From custom patios to native planting, Alder & Stone Landscaping brings thoughtful outdoor design to Beaverton homes and businesses."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "From custom patios to native planting, Alder & Stone Landscaping brings thoughtful outdoor design to Beaverton homes and businesses.",
+    "process": {
+      "steps": [
+        {
+          "title": "Share Your Goals",
+          "stepNumber": 1,
+          "description": "Tell us about your property, outdoor needs, and preferred timing in Beaverton."
+        },
+        {
+          "title": "Plan The Scope",
+          "stepNumber": 2,
+          "description": "We outline services, materials, and a practical schedule for your landscape."
+        },
+        {
+          "title": "Install And Refine",
+          "stepNumber": 3,
+          "description": "Our team completes patio, planting, wall, irrigation, or turf work with care."
+        },
+        {
+          "title": "Maintain And Support",
+          "stepNumber": 4,
+          "description": "Keep your landscape healthy with seasonal cleanups and ongoing lawn maintenance."
+        }
+      ],
+      "headline": "How We Work In Beaverton"
+    },
+    "features": [
+      {
+        "title": "Custom Patio Design",
+        "description": "Plan and install paver patios that fit your outdoor living space and property layout."
+      },
+      {
+        "title": "Native Plant Selection",
+        "description": "Choose drought-tolerant plants suited to Beaverton soil and water conditions."
+      },
+      {
+        "title": "Turf And Sod",
+        "description": "Install sod or turf and maintain healthy lawns through seasonal care."
+      },
+      {
+        "title": "Retaining Walls",
+        "description": "Build functional retaining walls that manage grade and define outdoor areas."
+      },
+      {
+        "title": "Irrigation And Maintenance",
+        "description": "Set up efficient irrigation and keep your landscape cared for through the seasons."
+      },
+      {
+        "title": "Seasonal Cleanups",
+        "description": "Refresh beds, lawns, and outdoor spaces with seasonal yard cleanup service."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping provides residential and commercial landscaping in Beaverton, from custom patio and paver installation to native drought-tolerant planting and ongoing lawn maintenance.",
+      "Whether you need a new patio, retaining wall, irrigation setup, or seasonal yard cleanup, our team plans and maintains outdoor spaces built for Beaverton conditions."
+    ],
+    "sections": [
+      {
+        "id": "beaverton-landscaping",
+        "bullets": [
+          "Custom patio and paver installation for outdoor living",
+          "Native drought-tolerant planting design",
+          "Sod and turf installation for lawns",
+          "Retaining walls and irrigation setup",
+          "Seasonal yard cleanups and ongoing lawn maintenance"
+        ],
+        "eyebrow": "Beaverton Service Area",
+        "heading": "Explore Landscaping In Beaverton",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping serves Beaverton homeowners and businesses with complete outdoor design and care, from patios and retaining walls to native planting and irrigation."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "[Patio and paver installation](/local-services/patio-and-paver-installation-beaverton)",
+          "[Native planting design](/local-services/native-planting-design-beaverton)",
+          "[Retaining walls](/local-services/retaining-walls-beaverton)",
+          "[Irrigation setup](/local-services/irrigation-setup-beaverton)",
+          "[Seasonal lawn maintenance](/local-services/seasonal-lawn-maintenance-beaverton)",
+          "Sod, turf, and ongoing lawn care"
+        ],
+        "eyebrow": "What We Offer",
+        "heading": "Landscaping Services For Beaverton Properties",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Choose a single service or combine patio installation, native planting, turf, walls, irrigation, and maintenance into one coordinated plan for your Beaverton property."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Plant selections suited to local soil and water",
+          "Paver and wall layouts planned for drainage",
+          "Irrigation zones set for efficient coverage",
+          "Cleanup schedules aligned with seasonal growth",
+          "See our [service areas](/service-areas) and [Lake Oswego](/service-areas/lake-oswego-or) coverage"
+        ],
+        "eyebrow": "Local Focus",
+        "heading": "Landscaping Built For Beaverton Conditions",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Beaverton yards and commercial grounds need thoughtful planning for soil, water, and seasonal growth. We match materials and plant choices to local conditions and your property goals."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Tell us about your yard or commercial grounds",
+          "Choose patios, planting, walls, irrigation, or maintenance",
+          "Review a clear scope and schedule",
+          "Confirm your project start date",
+          "Contact us through our [contact page](/contact) to get started"
+        ],
+        "eyebrow": "Scheduling",
+        "heading": "Plan Your Beaverton Landscaping Project",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Share your property details and goals, and we will outline the right services, timing, and next steps for your Beaverton landscaping project."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "beaverton-landscaping",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Landscaping In Beaverton"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Services For Beaverton Properties"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Landscaping Built For Beaverton Conditions"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Patio And Paver Installation in Beaverton",
+        "href": "/local-services/patio-and-paver-installation-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Native Planting Design in Beaverton",
+        "href": "/local-services/native-planting-design-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Retaining Walls in Beaverton",
+        "href": "/local-services/retaining-walls-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Beaverton",
+        "href": "/local-services/irrigation-setup-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Beaverton",
+        "href": "/local-services/seasonal-lawn-maintenance-beaverton",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Patio And Paver Installation",
+        "slug": "patio-and-paver-installation",
+        "href": "/local-services/patio-and-paver-installation-beaverton",
+        "excerpt": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Native Planting Design",
+        "slug": "native-planting-design",
+        "href": "/local-services/native-planting-design-beaverton",
+        "excerpt": "Thoughtful native planting design that turns ordinary yards into resilient, low-water landscapes. Built for Portland area homes and commercial properties.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Retaining Walls",
+        "slug": "retaining-walls",
+        "href": "/local-services/retaining-walls-beaverton",
+        "excerpt": "Stone and block walls that hold back soil, control drainage, and turn sloped yards into usable outdoor space.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Irrigation Setup",
+        "slug": "irrigation-setup",
+        "href": "/local-services/irrigation-setup-beaverton",
+        "excerpt": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste.",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Seasonal Lawn Maintenance",
+        "slug": "seasonal-lawn-maintenance",
+        "href": "/local-services/seasonal-lawn-maintenance-beaverton",
+        "excerpt": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Landscaping in Beaverton",
+    "firstH2": "Explore Landscaping In Beaverton",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/service-areas/beaverton-or",
+        "name": "Landscaping in Beaverton",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover landscaping in Beaverton with Alder & Stone Landscaping. Patios, native planting, irrigation, walls, and lawn care. Request a free quote.",
+        "serviceType": "landscaping in beaverton"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What landscaping services are available in Beaverton?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Alder & Stone Landscaping offers custom patio and paver installation, native drought-tolerant planting, sod and turf installation, retaining walls, seasonal yard cleanups, irrigation setup, and ongoing lawn maintenance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work with both residential and commercial properties in Beaverton?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We provide residential and commercial landscaping and outdoor design services for Beaverton properties, from home yards to commercial grounds.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I schedule a landscaping project in Beaverton?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Start by sharing your property details and goals through our contact page. We will review your needs and outline the right services and next steps.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you combine patio installation with planting and irrigation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We can coordinate patio and paver installation with native planting, retaining walls, irrigation setup, and ongoing maintenance for a cohesive outdoor space.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover landscaping in Beaverton with Alder & Stone Landscaping. Patios, native planting, irrigation, walls, and lawn care. Request a free quote."
+      }
+    ],
+    "metaTitle": "Landscaping In Beaverton | Alder & Stone Landscaping",
+    "keywordDensity": 1.71,
+    "primaryKeyword": "landscaping in beaverton",
+    "metaDescription": "Discover landscaping in Beaverton with Alder & Stone Landscaping. Patios, native planting, irrigation, walls, and lawn care. Request a free quote.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:23.136Z"
+}

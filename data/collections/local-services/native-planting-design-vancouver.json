@@ -1,0 +1,304 @@
+{
+  "id": "47463908-97e3-4592-a4d3-91890beafe65",
+  "title": "Native Planting Design in Vancouver",
+  "slug": "native-planting-design-vancouver",
+  "primaryKeyword": "native planting design in vancouver",
+  "categoryId": "b5fc4fdc-fb5f-4617-8312-e03b3ace714e",
+  "categoryName": "Native Planting Design",
+  "categorySlug": "native-planting-design",
+  "tags": [
+    "vancouver",
+    "native-planting-design"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready to Transform Your Vancouver Landscape?",
+      "buttonLink": "/contact?service=Native%20Planting%20Design%20in%20Vancouver",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Request a free landscape quote for native planting design in Vancouver. Alder & Stone Landscaping will help you create a beautiful, drought-tolerant outdoor space."
+    },
+    "faqs": [
+      {
+        "answer": "Native planting design in Vancouver uses plants that naturally thrive in the Pacific Northwest climate. This approach creates drought-tolerant, low-maintenance landscapes that support local wildlife and reduce water use.",
+        "question": "What is native planting design in Vancouver?"
+      },
+      {
+        "answer": "Local native species such as sword fern, Oregon grape, salal, and red flowering currant perform well in Vancouver's climate. We select plants based on your soil, sun exposure, and design goals.",
+        "question": "Which native plants work best in Vancouver, WA?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping provides native planting design for both residential and commercial properties in Vancouver, including offices, HOAs, and retail landscapes.",
+        "question": "Do you offer native planting design for commercial properties?"
+      },
+      {
+        "answer": "Absolutely. We integrate native plantings with custom paver patios, retaining walls, irrigation setup, and ongoing maintenance to create a complete outdoor space.",
+        "question": "Can native planting design include patios, retaining walls, and irrigation?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Native%20Planting%20Design%20in%20Vancouver",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Native Planting Design in Vancouver",
+      "subheadline": "Transform your Vancouver yard with drought-tolerant native plants that thrive in local soil. Alder & Stone Landscaping designs landscapes that look beautiful and use less water."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "internalLinkHome": "/",
+      "internalLinkContact": "/contact",
+      "internalLinkServiceArea": "/service-areas/vancouver-wa",
+      "internalLinkNativePlanting": "/services/native-planting-design",
+      "internalLinkRetainingWalls": "/local-services/retaining-walls-portland"
+    },
+    "excerpt": "Transform your Vancouver yard with drought-tolerant native plants that thrive in local soil. Alder & Stone Landscaping designs landscapes that look beautiful an",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation and Site Assessment",
+          "stepNumber": 1,
+          "description": "We walk your property, evaluate soil and sun, and discuss your goals for native planting design."
+        },
+        {
+          "title": "Custom Planting Plan",
+          "stepNumber": 2,
+          "description": "We create a tailored native plant palette and layout that fits your style and site conditions."
+        },
+        {
+          "title": "Installation and Irrigation",
+          "stepNumber": 3,
+          "description": "Our team prepares soil, installs plants, and sets up efficient irrigation for long-term health."
+        },
+        {
+          "title": "Maintenance and Seasonal Care",
+          "stepNumber": 4,
+          "description": "We provide ongoing lawn maintenance, seasonal cleanups, and plant care to keep your landscape thriving."
+        }
+      ],
+      "headline": "Our Native Planting Design Process"
+    },
+    "features": [
+      {
+        "title": "Drought-Tolerant Plantings",
+        "description": "Native species selected to thrive in Vancouver's climate with less water and maintenance."
+      },
+      {
+        "title": "Custom Landscape Design",
+        "description": "Tailored planting plans that match your soil, sun, and style for residential or commercial properties."
+      },
+      {
+        "title": "Paver Patios and Walls",
+        "description": "Custom patio and paver installation plus retaining walls to frame your native plantings."
+      },
+      {
+        "title": "Irrigation Setup",
+        "description": "Efficient irrigation systems designed to support new native plantings and reduce water waste."
+      },
+      {
+        "title": "Seasonal Cleanups",
+        "description": "Seasonal yard cleanups and ongoing lawn maintenance keep your landscape looking its best."
+      },
+      {
+        "title": "Sod and Turf Installation",
+        "description": "Sod and turf installation for lush lawns that complement your native planting design."
+      }
+    ],
+    "overview": [
+      "Native planting design in Vancouver is a smart way to create a landscape that thrives in the Pacific Northwest climate. Alder & Stone Landscaping designs and installs drought-tolerant native plantings for residential and commercial properties.",
+      "Whether you want a low-water garden, a pollinator-friendly yard, or a cohesive outdoor space, our team matches plants to your soil, sun, and style. The result is a resilient landscape that looks great year after year."
+    ],
+    "sections": [
+      {
+        "id": "native-planting-vancouver",
+        "bullets": [
+          "Drought-tolerant plants suited to Vancouver soil and climate",
+          "Designs for residential and commercial properties",
+          "Low-water landscapes that reduce irrigation needs",
+          "Pollinator-friendly and native species selections",
+          "Custom layouts matched to sun, soil, and style",
+          "Ongoing maintenance to keep plantings healthy"
+        ],
+        "eyebrow": "Local Native Design",
+        "heading": "Explore Native Planting Design in Vancouver",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Alder & Stone Landscaping brings native planting design in Vancouver to residential and commercial properties. We select drought-tolerant species that thrive in local soil and climate, creating beautiful landscapes that need less water and maintenance."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Site assessment and soil evaluation",
+          "Custom native plant palette and layout",
+          "Drought-tolerant planting installation",
+          "Irrigation setup for efficient watering",
+          "Seasonal yard cleanups and maintenance",
+          "Retaining walls and paver patios as needed"
+        ],
+        "eyebrow": "What We Deliver",
+        "heading": "Native Planting Design Services",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our native planting design service covers everything from site assessment to installation and ongoing care. We tailor each plan to your property, integrating native plants with patios, retaining walls, irrigation, and lawn maintenance."
+        ]
+      },
+      {
+        "id": "why-native",
+        "bullets": [
+          "Thrives in local climate with less water",
+          "Supports pollinators and local wildlife",
+          "Reduces need for fertilizers and pesticides",
+          "Builds resilient landscapes year after year",
+          "Lower long-term maintenance costs"
+        ],
+        "eyebrow": "Why Native Plants",
+        "heading": "Benefits of Native Planting Design",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Native plants are adapted to Vancouver's climate and soil, so they need less water and fewer inputs to thrive. That means a landscape that looks beautiful, supports local wildlife, and costs less to maintain over time."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Residential yards, gardens, and new builds",
+          "Commercial properties and HOA common areas",
+          "Vancouver, WA and surrounding neighborhoods",
+          "Coordination with retaining walls and patios",
+          "Seasonal cleanups and ongoing lawn maintenance"
+        ],
+        "eyebrow": "Local Service Area",
+        "heading": "Serving Vancouver Homes and Businesses",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Alder & Stone Landscaping provides native planting design in Vancouver, WA for homeowners, property managers, and commercial clients. We coordinate plantings with patios, retaining walls, irrigation, and seasonal cleanups to create complete outdoor spaces."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Native Planting Design"
+      },
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What the Design Delivers"
+      },
+      {
+        "sectionId": "native-vs-turf",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Native Planting vs. Traditional Turf"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Native Planting Design Details",
+        "href": "/services/native-planting-design",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Vancouver, WA",
+        "href": "/service-areas/vancouver-wa",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Native Planting Design",
+      "href": "/services/native-planting-design"
+    },
+    "parentArea": {
+      "title": "Vancouver, WA",
+      "href": "/service-areas/vancouver-wa"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Native Planting Design in Vancouver",
+    "firstH2": "Explore Native Planting Design in Vancouver",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/native-planting-design-vancouver",
+        "name": "Native Planting Design in Vancouver",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover native planting design in Vancouver with Alder & Stone Landscaping. Dependable quality and verified care in Vancouver. Call us now.",
+        "serviceType": "native planting design in vancouver"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is native planting design in Vancouver?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Native planting design in Vancouver uses plants that naturally thrive in the Pacific Northwest climate. This approach creates drought-tolerant, low-maintenance landscapes that support local wildlife and reduce water use.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which native plants work best in Vancouver, WA?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Local native species such as sword fern, Oregon grape, salal, and red flowering currant perform well in Vancouver's climate. We select plants based on your soil, sun exposure, and design goals.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer native planting design for commercial properties?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping provides native planting design for both residential and commercial properties in Vancouver, including offices, HOAs, and retail landscapes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can native planting design include patios, retaining walls, and irrigation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We integrate native plantings with custom paver patios, retaining walls, irrigation setup, and ongoing maintenance to create a complete outdoor space.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover native planting design in Vancouver with Alder & Stone Landscaping. Dependable quality and verified care in Vancouver. Call us now."
+      }
+    ],
+    "metaTitle": "Native Planting Design In Vancouver | Alder & Stone",
+    "keywordDensity": 4.96,
+    "primaryKeyword": "native planting design in vancouver",
+    "metaDescription": "Discover native planting design in Vancouver with Alder & Stone Landscaping. Dependable quality and verified care in Vancouver. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:54:46.027Z"
+}

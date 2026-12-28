@@ -1,0 +1,325 @@
+{
+  "id": "cb44123f-981a-4c4b-94c3-98ce0e6eec60",
+  "title": "Seasonal Lawn Maintenance",
+  "slug": "seasonal-lawn-maintenance",
+  "primaryKeyword": "seasonal lawn maintenance",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Healthier Lawn This Season?",
+      "buttonLink": "/contact?service=Seasonal%20Lawn%20Maintenance",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Request a free landscape quote for seasonal lawn maintenance in Portland, Beaverton, Lake Oswego, Tigard or Vancouver."
+    },
+    "faqs": [
+      {
+        "answer": "It covers mowing, edging, trimming, spring and fall cleanups, leaf removal, irrigation checks and turf health observations, adjusted to the season and your property.",
+        "question": "What does seasonal lawn maintenance include?"
+      },
+      {
+        "answer": "Frequency depends on grass type, growth and weather. Most lawns need regular mowing in spring and summer, with cleanups and irrigation checks in fall and winter.",
+        "question": "How often should my lawn be maintained?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping provides seasonal lawn maintenance for residential and commercial properties across Portland, Beaverton, Lake Oswego, Tigard and Vancouver.",
+        "question": "Do you maintain both residential and commercial lawns?"
+      },
+      {
+        "answer": "Yes. We also install patios and pavers, native planting, sod and turf, retaining walls and irrigation, so lawn care can connect to larger outdoor projects.",
+        "question": "Can you combine lawn maintenance with other landscaping work?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Seasonal%20Lawn%20Maintenance",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Seasonal Lawn Maintenance",
+      "subheadline": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the Portland metro."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Keep your lawn healthy through every season with mowing, edging, cleanups and irrigation care. Alder & Stone Landscaping serves homes and businesses across the ",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Quote",
+          "stepNumber": 1,
+          "description": "Tell us about your property, lawn goals and preferred schedule."
+        },
+        {
+          "title": "Walkthrough and Scope",
+          "stepNumber": 2,
+          "description": "We review your lawn, irrigation and seasonal needs, then outline the work."
+        },
+        {
+          "title": "Seasonal Service Visits",
+          "stepNumber": 3,
+          "description": "Mowing, edging, cleanups and checks are completed on an agreed schedule."
+        },
+        {
+          "title": "Seasonal Adjustments",
+          "stepNumber": 4,
+          "description": "We adjust tasks as conditions change and flag turf or irrigation concerns."
+        }
+      ],
+      "headline": "How Seasonal Lawn Maintenance Works"
+    },
+    "features": [
+      {
+        "title": "Seasonal Mowing Schedules",
+        "description": "Mowing timed to grass growth and season for a cleaner, healthier lawn."
+      },
+      {
+        "title": "Edging and Trimming",
+        "description": "Crisp edges along walks, drives and planting beds on every visit."
+      },
+      {
+        "title": "Spring and Fall Cleanups",
+        "description": "Leaf removal, debris hauling and bed cleanup to reset your yard."
+      },
+      {
+        "title": "Irrigation Checks",
+        "description": "Seasonal adjustments and checks so watering supports turf health."
+      },
+      {
+        "title": "Turf Health Guidance",
+        "description": "Practical recommendations based on what your lawn needs each season."
+      },
+      {
+        "title": "One Team for Outdoor Work",
+        "description": "Lawn care plus patios, planting, retaining walls and irrigation from Alder & Stone."
+      }
+    ],
+    "overview": [
+      "Seasonal lawn maintenance keeps residential and commercial lawns healthy, tidy and ready for every season. Alder & Stone Landscaping handles mowing, edging, cleanups, irrigation checks and turf care across Portland, Beaverton, Lake Oswego, Tigard and Vancouver.",
+      "Whether you need a spring cleanup, summer mowing schedule or fall leaf removal, our team builds a plan around your property. The result is a lawn that looks cared for year round and stays easier to manage."
+    ],
+    "sections": [
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Mowing at the right height for the season",
+          "Edging and trimming along walks and beds",
+          "Spring and fall yard cleanups",
+          "Leaf removal and debris hauling",
+          "Irrigation checks and seasonal adjustments",
+          "Turf health observations and recommendations"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "Seasonal Lawn Maintenance Services",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Our seasonal lawn maintenance covers the routine work that keeps turf healthy and presentable. From mowing and edging to cleanup and irrigation checks, each visit is scoped to your lawn's needs and the current season."
+        ]
+      },
+      {
+        "id": "seasonal-calendar",
+        "table": {
+          "rows": [
+            [
+              "Spring",
+              "Cleanup, edging, first mowing, irrigation startup"
+            ],
+            [
+              "Summer",
+              "Mowing schedule, irrigation checks, turf health"
+            ],
+            [
+              "Fall",
+              "Leaf removal, cleanup, soil and turf prep"
+            ],
+            [
+              "Winter",
+              "Bed cleanup, pruning, planning for spring"
+            ]
+          ],
+          "headers": [
+            "Season",
+            "Focus"
+          ]
+        },
+        "bullets": [
+          "Spring: cleanup, edging and first mow",
+          "Summer: regular mowing and irrigation checks",
+          "Fall: leaf removal and turf prep",
+          "Winter: bed cleanup and equipment planning"
+        ],
+        "eyebrow": "Seasonal Calendar",
+        "heading": "Lawn Care Through Every Season",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Lawn needs change with the weather. Our seasonal lawn maintenance adjusts timing and tasks so your grass gets the right care in spring, summer, fall and winter without guesswork."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "One team for lawn care and landscape projects",
+          "Plans adjusted to your property and season",
+          "Clear scopes before work begins",
+          "Residential and commercial properties supported",
+          "Native planting and irrigation knowledge on hand"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Built for Healthy, Low-Stress Lawns",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Alder & Stone Landscaping combines lawn care with broader landscape knowledge, so maintenance supports your planting, patios and irrigation. You get one team for seasonal lawn maintenance and related outdoor work."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "[Seasonal lawn maintenance Portland](/local-services/seasonal-lawn-maintenance-portland)",
+          "[Seasonal lawn maintenance Beaverton](/local-services/seasonal-lawn-maintenance-beaverton)",
+          "[Seasonal lawn maintenance Lake Oswego](/local-services/seasonal-lawn-maintenance-lake-oswego)",
+          "[Seasonal lawn maintenance Tigard](/local-services/seasonal-lawn-maintenance-tigard)",
+          "[Seasonal lawn maintenance Vancouver](/local-services/seasonal-lawn-maintenance-vancouver)",
+          "Explore [services](/services), [patio installation](/services/patio-and-paver-installation) and [contact](/contact)"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Serving the Portland Metro Area",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "We provide seasonal lawn maintenance across Portland, Beaverton, Lake Oswego, Tigard and Vancouver. Local pages make it easy to find service details for your city and request a quote."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Seasonal Lawn Maintenance Services"
+      },
+      {
+        "sectionId": "seasonal-calendar",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Lawn Care Through Every Season"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Healthy, Low-Stress Lawns"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Seasonal Lawn Maintenance in Portland",
+        "href": "/local-services/seasonal-lawn-maintenance-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Beaverton",
+        "href": "/local-services/seasonal-lawn-maintenance-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Lake Oswego",
+        "href": "/local-services/seasonal-lawn-maintenance-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Tigard",
+        "href": "/local-services/seasonal-lawn-maintenance-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Seasonal Lawn Maintenance in Vancouver",
+        "href": "/local-services/seasonal-lawn-maintenance-vancouver",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Seasonal Lawn Maintenance",
+    "firstH2": "Explore Seasonal Lawn Maintenance",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/services/seasonal-lawn-maintenance",
+        "name": "Seasonal Lawn Maintenance",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Seasonal lawn maintenance by Alder & Stone Landscaping: mowing, edging, cleanups and irrigation care across Portland, Beaverton and Lake Oswego.",
+        "serviceType": "seasonal lawn maintenance"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does seasonal lawn maintenance include?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "It covers mowing, edging, trimming, spring and fall cleanups, leaf removal, irrigation checks and turf health observations, adjusted to the season and your property.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should my lawn be maintained?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Frequency depends on grass type, growth and weather. Most lawns need regular mowing in spring and summer, with cleanups and irrigation checks in fall and winter.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you maintain both residential and commercial lawns?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping provides seasonal lawn maintenance for residential and commercial properties across Portland, Beaverton, Lake Oswego, Tigard and Vancouver.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you combine lawn maintenance with other landscaping work?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We also install patios and pavers, native planting, sod and turf, retaining walls and irrigation, so lawn care can connect to larger outdoor projects.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Seasonal lawn maintenance by Alder & Stone Landscaping: mowing, edging, cleanups and irrigation care across Portland, Beaverton and Lake Oswego."
+      }
+    ],
+    "metaTitle": "Seasonal Lawn Maintenance | Alder & Stone Landscaping",
+    "keywordDensity": 6.54,
+    "primaryKeyword": "seasonal lawn maintenance",
+    "metaDescription": "Seasonal lawn maintenance by Alder & Stone Landscaping: mowing, edging, cleanups and irrigation care across Portland, Beaverton and Lake Oswego.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:52:59.492Z"
+}

@@ -1,0 +1,334 @@
+{
+  "id": "7ceb2fc0-b943-4f04-8908-94ed46fbd6f0",
+  "title": "Irrigation Setup",
+  "slug": "irrigation-setup",
+  "primaryKeyword": "irrigation setup",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready for an Irrigation Setup That Fits Your Yard?",
+      "buttonLink": "/contact?service=Irrigation%20Setup",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your property and we will map the zones, recommend the right heads, and send a free landscape quote."
+    },
+    "faqs": [
+      {
+        "answer": "Cost depends on yard size, zone count, and whether you choose drip, spray, or rotor heads. We walk the property and give you a written quote before any work starts.",
+        "question": "How much does irrigation setup cost?"
+      },
+      {
+        "answer": "Yes. We can extend zones, convert spray heads to drip, replace tired valves, or upgrade to a smart controller without tearing up the whole yard.",
+        "question": "Can you add irrigation to an existing system?"
+      },
+      {
+        "answer": "Native and drought-tolerant plants still need water while they establish. Drip delivers it slowly at the root zone, so you use less and lose less to evaporation.",
+        "question": "Do I need irrigation if I have drought-tolerant planting?"
+      },
+      {
+        "answer": "Spring and early fall are ideal because the ground works easily and plants are actively growing. Summer installs work too, with a temporary watering plan while the system settles.",
+        "question": "When should irrigation be installed in Portland?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Irrigation%20Setup",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Irrigation Setup",
+      "subheadline": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {
+      "ctaButton": "Request a Free Landscape Quote",
+      "heroEyebrow": "Irrigation Setup",
+      "serviceAreaLine": "Portland, OR, Beaverton, OR, Lake Oswego, OR, Tigard, OR, and Vancouver, WA"
+    },
+    "excerpt": "Watering that works with your soil, your plants, and your schedule. We design and install irrigation systems that keep lawns and beds healthy without waste.",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment",
+          "stepNumber": 1,
+          "description": "We measure the yard, test water pressure, and note sun, soil, and plant water needs."
+        },
+        {
+          "title": "Zone and System Design",
+          "stepNumber": 2,
+          "description": "You get a layout showing head types, drip lines, valve placement, and controller location."
+        },
+        {
+          "title": "Installation",
+          "stepNumber": 3,
+          "description": "Trenching, piping, valves, backflow, and heads go in with minimal disruption to the yard."
+        },
+        {
+          "title": "Testing and Handoff",
+          "stepNumber": 4,
+          "description": "We run every zone, adjust coverage, program the controller, and show you how to use it."
+        }
+      ],
+      "headline": "How Our Irrigation Setup Process Works"
+    },
+    "features": [
+      {
+        "title": "Zone-Matched Coverage",
+        "description": "Heads and drip lines chosen for each plant type, sun exposure, and soil condition."
+      },
+      {
+        "title": "Smart Controller Setup",
+        "description": "Weather-aware scheduling that trims run times in cool months and adds water in heat."
+      },
+      {
+        "title": "Drip for Native Beds",
+        "description": "Low-flow lines that keep drought-tolerant planting healthy without overspray or waste."
+      },
+      {
+        "title": "Clean Installation",
+        "description": "Trenching, valves, and backflow work handled neatly with the yard put back together."
+      },
+      {
+        "title": "Coverage Testing",
+        "description": "Every zone is run and adjusted on site so heads hit turf, not fences or pavement."
+      },
+      {
+        "title": "Ongoing Maintenance",
+        "description": "Seasonal checks, winterization, and adjustments keep the system running year after year."
+      }
+    ],
+    "overview": [
+      "Irrigation setup is the design and installation of a watering system built around your actual yard. We handle zone planning, piping, valves, heads, drip lines, and controller programming for residential and commercial properties.",
+      "It is for homeowners and property managers who want even coverage, lower water use, and a system that still makes sense after the first season. You get a yard that stays green without dragging hoses around."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Zone-by-zone layout drawn from your actual yard measurements",
+          "Sprinkler, rotor, and drip lines matched to plant type",
+          "Smart controller programming for seasonal weather shifts",
+          "Backflow and valve checks before the first run",
+          "Pressure and coverage tested, then adjusted on site"
+        ],
+        "eyebrow": "What We Install",
+        "heading": "Explore Irrigation Setup",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Irrigation setup covers everything from the first zone map to the final controller setting. We match heads, drip lines, and pressure to your lawn, beds, and slope so water lands where roots need it."
+        ]
+      },
+      {
+        "id": "included",
+        "bullets": [
+          "Site walk and water pressure assessment",
+          "Zone plan for turf, beds, and planters",
+          "Trenching, piping, valves, and backflow connection",
+          "Drip conversion for native and drought-tolerant beds",
+          "Controller setup with seasonal run times",
+          "Coverage test and head adjustment"
+        ],
+        "eyebrow": "Scope of Work",
+        "heading": "What an Irrigation Setup Includes",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Every project follows the same sequence so nothing gets skipped. We plan the zones, install the hardware, tune the coverage, and walk you through the controller before we leave."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Drip-heavy designs for native and drought-tolerant planting",
+          "Low-precipitation heads that reduce runoff and waste",
+          "Zones split by sun, soil, and plant water needs",
+          "Winterization guidance before the first freeze",
+          "Tie-ins to sod, turf, and planting installs"
+        ],
+        "eyebrow": "Design Approach",
+        "heading": "Built for Pacific Northwest Yards",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Portland-area soils and wet winters change how irrigation should be built. We favor drip and low-precipitation heads, then pair the system with seasonal lawn maintenance so the whole yard stays on one schedule."
+        ]
+      },
+      {
+        "id": "service-area",
+        "table": {
+          "rows": [
+            [
+              "Drip irrigation",
+              "Planting beds, native shrubs, planters",
+              "Low, steady delivery at the root zone"
+            ],
+            [
+              "Spray heads",
+              "Small turf areas and groundcover",
+              "Fast coverage over short distances"
+            ],
+            [
+              "Rotor heads",
+              "Larger lawns and open turf",
+              "Longer throw with slower precipitation"
+            ],
+            [
+              "Smart controller",
+              "Whole-property scheduling",
+              "Weather-based run time adjustments"
+            ]
+          ],
+          "headers": [
+            "System Type",
+            "Best For",
+            "How It Waters"
+          ]
+        },
+        "bullets": [
+          "Portland, OR irrigation setup and retrofits",
+          "Beaverton, OR drip and sprinkler installation",
+          "Lake Oswego, OR zone design and controller programming",
+          "Tigard, OR valve, backflow, and coverage work",
+          "Vancouver, WA system installs and seasonal adjustments"
+        ],
+        "eyebrow": "Where We Work",
+        "heading": "Serving Portland, Beaverton, and Nearby Cities",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "We install irrigation systems across the Portland metro and into Vancouver, Washington. Local pages cover each city in more detail, and our team handles the whole project from plan to first watering."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore Irrigation Setup"
+      },
+      {
+        "sectionId": "included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "What an Irrigation Setup Includes"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Pacific Northwest Yards"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Irrigation Setup in Portland",
+        "href": "/local-services/irrigation-setup-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Beaverton",
+        "href": "/local-services/irrigation-setup-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Lake Oswego",
+        "href": "/local-services/irrigation-setup-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Tigard",
+        "href": "/local-services/irrigation-setup-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Irrigation Setup in Vancouver",
+        "href": "/local-services/irrigation-setup-vancouver",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Irrigation Setup",
+    "firstH2": "Explore Irrigation Setup",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/services/irrigation-setup",
+        "name": "Irrigation Setup",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Irrigation setup for lawns, planting beds, and turf across Portland, Beaverton, Lake Oswego, Tigard, and Vancouver. Request a free landscape quote.",
+        "serviceType": "irrigation setup"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does irrigation setup cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Cost depends on yard size, zone count, and whether you choose drip, spray, or rotor heads. We walk the property and give you a written quote before any work starts.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you add irrigation to an existing system?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We can extend zones, convert spray heads to drip, replace tired valves, or upgrade to a smart controller without tearing up the whole yard.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need irrigation if I have drought-tolerant planting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Native and drought-tolerant plants still need water while they establish. Drip delivers it slowly at the root zone, so you use less and lose less to evaporation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "When should irrigation be installed in Portland?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Spring and early fall are ideal because the ground works easily and plants are actively growing. Summer installs work too, with a temporary watering plan while the system settles.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Irrigation setup for lawns, planting beds, and turf across Portland, Beaverton, Lake Oswego, Tigard, and Vancouver. Request a free landscape quote."
+      }
+    ],
+    "metaTitle": "Irrigation Setup by Alder & Stone Landscaping",
+    "keywordDensity": 2.69,
+    "primaryKeyword": "irrigation setup",
+    "metaDescription": "Irrigation setup for lawns, planting beds, and turf across Portland, Beaverton, Lake Oswego, Tigard, and Vancouver. Request a free landscape quote.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:53:01.253Z"
+}

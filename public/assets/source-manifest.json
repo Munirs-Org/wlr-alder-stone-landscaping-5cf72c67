@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 1,
+  "assets": [
+    {
+      "slot": "01-brand-photo",
+      "targetFile": "/assets/images/01-brand-photo.webp",
+      "sourceFile": "website-images/01-brand-photo.webp",
+      "sha256": "2348f1bc4ab439b4041b6106123f3b8b5656b4e1053f7d4156a983cfe47f6aef"
+    }
+  ]
+}

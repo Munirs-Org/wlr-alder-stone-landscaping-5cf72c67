@@ -1,0 +1,326 @@
+{
+  "id": "c57c4243-925d-4916-8fc3-7235603221f1",
+  "title": "Seasonal Lawn Maintenance in Beaverton",
+  "slug": "seasonal-lawn-maintenance-beaverton",
+  "primaryKeyword": "seasonal lawn maintenance in beaverton",
+  "categoryId": "08d7c98f-7b99-4e50-9ab8-354020045c97",
+  "categoryName": "Seasonal Lawn Maintenance",
+  "categorySlug": "seasonal-lawn-maintenance",
+  "tags": [
+    "beaverton",
+    "seasonal-lawn-maintenance"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Ready for a Healthier Lawn This Season?",
+      "buttonLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Beaverton",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your Beaverton property and we will build a seasonal maintenance plan around it. Request a free landscape quote and we will follow up to schedule a walkthrough."
+    },
+    "faqs": [
+      {
+        "answer": "In peak growth, weekly mowing keeps grass healthy. In cooler or drier stretches, every ten to fourteen days is usually enough. We set the rhythm from what your turf is doing.",
+        "question": "How often should a Beaverton lawn be mowed?"
+      },
+      {
+        "answer": "Yes. Alder & Stone Landscaping handles residential yards and commercial grounds, with schedules built around how each property is used.",
+        "question": "Do you maintain both residential and commercial properties?"
+      },
+      {
+        "answer": "Yes. Irrigation start-up, tune-ups and shut-off can be part of your plan, and we can add native planting, sod or hardscape work when you are ready.",
+        "question": "Can seasonal maintenance include irrigation and planting work?"
+      },
+      {
+        "answer": "Winter visits focus on irrigation shut-off, pruning, bed and debris cleanups and planning for spring rather than mowing dormant grass.",
+        "question": "What happens to my lawn plan in winter?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Seasonal%20Lawn%20Maintenance%20in%20Beaverton",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Seasonal Lawn Maintenance in Beaverton",
+      "subheadline": "Lawn care that moves with the season instead of fighting it. Alder & Stone Landscaping keeps Beaverton yards tidy, thick and ready for whatever the weather does next."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Lawn care that moves with the season instead of fighting it. Alder & Stone Landscaping keeps Beaverton yards tidy, thick and ready for whatever the weather does",
+    "process": {
+      "steps": [
+        {
+          "title": "Walkthrough and Assessment",
+          "stepNumber": 1,
+          "description": "We look at turf type, soil, shade, drainage and irrigation, then note what the lawn needs first."
+        },
+        {
+          "title": "Seasonal Plan",
+          "stepNumber": 2,
+          "description": "You get a visit schedule and task list weighted to spring, summer, fall or winter."
+        },
+        {
+          "title": "Scheduled Visits",
+          "stepNumber": 3,
+          "description": "Crews mow, edge, clean, feed and check irrigation on the agreed rhythm."
+        },
+        {
+          "title": "Season Reviews",
+          "stepNumber": 4,
+          "description": "We adjust the plan as growth, weather and wear change through the year."
+        }
+      ],
+      "headline": "How Seasonal Lawn Maintenance Works"
+    },
+    "features": [
+      {
+        "title": "Season-Timed Mowing",
+        "description": "Cutting height and frequency shift with growth, heat and rainfall instead of a fixed calendar."
+      },
+      {
+        "title": "Spring and Fall Cleanups",
+        "description": "Debris, leaves and winter damage cleared so turf and beds start clean."
+      },
+      {
+        "title": "Aeration and Overseeding",
+        "description": "Core aeration and seed open compacted soil and fill thin patches before dormancy."
+      },
+      {
+        "title": "Irrigation Tune-Ups",
+        "description": "Start-up, head adjustments and shut-off keep watering efficient and lines protected."
+      },
+      {
+        "title": "Sod and Turf Repair",
+        "description": "Worn paths and bare patches replaced with fresh sod matched to your existing lawn."
+      },
+      {
+        "title": "Commercial Grounds Care",
+        "description": "Scheduled maintenance for business properties that need to look sharp year round."
+      }
+    ],
+    "overview": [
+      "Alder & Stone Landscaping provides seasonal lawn maintenance in Beaverton for homeowners, property managers and commercial sites. Each visit is timed to what the grass actually needs that month, from spring cleanups to fall aeration and winter prep.",
+      "You get a yard that stays tidy and healthy through every season without managing the schedule yourself. Add planting, irrigation or hardscaping later, or start with the seasonal lawn maintenance service page."
+    ],
+    "sections": [
+      {
+        "id": "beaverton-lawn-care",
+        "bullets": [
+          "Mowing, edging and trimming on a season-appropriate rhythm",
+          "Spring and fall cleanups that clear debris before growth stalls",
+          "Fertilization and overseeding timed to local growing conditions",
+          "Irrigation checks so watering matches rainfall, not habit",
+          "Serving Beaverton properties; see our Beaverton service area",
+          "Questions? Contact our team to plan your visits"
+        ],
+        "eyebrow": "Local Lawn Care",
+        "heading": "Explore Seasonal Lawn Maintenance In Beaverton",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Beaverton lawns swing from wet springs to dry, hot summers, so a fixed mowing schedule rarely works. We adjust cutting height, watering and cleanup timing month by month so your turf thickens instead of thinning out."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Mowing, string trimming and clean edging lines",
+          "Leaf and debris removal after storms or heavy drop",
+          "Core aeration and overseeding to thicken thin turf",
+          "Bed weeding, pruning and mulch refresh where needed",
+          "Irrigation start-up, tune-ups and winter shut-off",
+          "Sod and turf repair for worn or bare patches"
+        ],
+        "eyebrow": "What's Included",
+        "heading": "What Seasonal Lawn Maintenance Covers",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Every plan is built from the same core tasks, then weighted toward the season. Spring leans on cleanup and feeding, summer on mowing and water, fall on aeration and leaf removal, winter on prep."
+        ]
+      },
+      {
+        "id": "seasonal-calendar",
+        "table": {
+          "rows": [
+            [
+              "Spring",
+              "Wake up and feed",
+              "Cleanup, first mow, fertilization, irrigation start-up"
+            ],
+            [
+              "Summer",
+              "Protect and maintain",
+              "Regular mowing, deep watering, edging, weed control"
+            ],
+            [
+              "Fall",
+              "Repair and thicken",
+              "Aeration, overseeding, leaf removal, final feed"
+            ],
+            [
+              "Winter",
+              "Prep and protect",
+              "Irrigation shut-off, pruning, bed cleanups, equipment care"
+            ]
+          ],
+          "headers": [
+            "Season",
+            "Main Focus",
+            "Typical Tasks"
+          ]
+        },
+        "bullets": [
+          "Grass type and shade shift the exact timing",
+          "Weather in a given year moves tasks by weeks",
+          "Commercial sites follow the same rhythm at scale"
+        ],
+        "eyebrow": "Season by Season",
+        "heading": "How Lawn Care Shifts Through the Year",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Timing matters more than effort in lawn care. This is the general rhythm we follow across Beaverton properties, adjusted for your grass type, shade, soil and how the season is actually running."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "One crew for lawn care, planting, irrigation and hardscape",
+          "Residential and commercial properties handled on set schedules",
+          "Native and drought-tolerant planting advice alongside turf care",
+          "Clear visit notes so you know what was done",
+          "See our full landscaping services for patios, walls and planting",
+          "Nearby service in Lake Oswego"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Landscaping Crews Who Know Beaverton Yards",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "We build patios, walls, planting and irrigation across the area, so we see how lawns interact with the rest of a yard. That view shapes how we maintain turf instead of treating it in isolation."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "sectionImages": [
+      {
+        "sectionId": "whats-included",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Seasonal Lawn Maintenance Services"
+      },
+      {
+        "sectionId": "seasonal-calendar",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Lawn Care Through Every Season"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Built for Healthy, Low-Stress Lawns"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "All Seasonal Lawn Maintenance Details",
+        "href": "/services/seasonal-lawn-maintenance",
+        "kind": "service"
+      },
+      {
+        "label": "All Services in Beaverton, OR",
+        "href": "/service-areas/beaverton-or",
+        "kind": "service_area"
+      }
+    ],
+    "parentService": {
+      "title": "Seasonal Lawn Maintenance",
+      "href": "/services/seasonal-lawn-maintenance"
+    },
+    "parentArea": {
+      "title": "Beaverton, OR",
+      "href": "/service-areas/beaverton-or"
+    }
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Seasonal Lawn Maintenance in Beaverton",
+    "firstH2": "Explore Seasonal Lawn Maintenance In Beaverton",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/local-services/seasonal-lawn-maintenance-beaverton",
+        "name": "Seasonal Lawn Maintenance in Beaverton",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Seasonal lawn maintenance in Beaverton from Alder & Stone Landscaping: cleanups, turf care, irrigation checks and ongoing lawn upkeep. Book a visit.",
+        "serviceType": "seasonal lawn maintenance in beaverton"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should a Beaverton lawn be mowed?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In peak growth, weekly mowing keeps grass healthy. In cooler or drier stretches, every ten to fourteen days is usually enough. We set the rhythm from what your turf is doing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you maintain both residential and commercial properties?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Alder & Stone Landscaping handles residential yards and commercial grounds, with schedules built around how each property is used.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can seasonal maintenance include irrigation and planting work?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Irrigation start-up, tune-ups and shut-off can be part of your plan, and we can add native planting, sod or hardscape work when you are ready.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What happens to my lawn plan in winter?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Winter visits focus on irrigation shut-off, pruning, bed and debris cleanups and planning for spring rather than mowing dormant grass.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Seasonal lawn maintenance in Beaverton from Alder & Stone Landscaping: cleanups, turf care, irrigation checks and ongoing lawn upkeep. Book a visit."
+      }
+    ],
+    "metaTitle": "Seasonal Lawn Maintenance in Beaverton | Alder & Stone",
+    "keywordDensity": 1.69,
+    "primaryKeyword": "seasonal lawn maintenance in beaverton",
+    "metaDescription": "Seasonal lawn maintenance in Beaverton from Alder & Stone Landscaping: cleanups, turf care, irrigation checks and ongoing lawn upkeep. Book a visit.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:56:25.793Z"
+}

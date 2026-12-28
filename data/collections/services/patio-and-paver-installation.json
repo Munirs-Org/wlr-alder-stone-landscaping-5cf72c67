@@ -1,0 +1,328 @@
+{
+  "id": "ecb3c0ff-9fcd-4e4d-aab2-14ba45b3c491",
+  "title": "Patio And Paver Installation",
+  "slug": "patio-and-paver-installation",
+  "primaryKeyword": "patio and paver installation",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready To Plan Your Patio?",
+      "buttonLink": "/contact?service=Patio%20And%20Paver%20Installation",
+      "buttonText": "Request a Free Landscape Quote",
+      "description": "Tell us about your yard and we will put together a clear scope for your patio and paver installation."
+    },
+    "faqs": [
+      {
+        "answer": "Most residential patios take several days to a couple of weeks depending on size, base prep, and material. We give you a realistic timeline in your quote before work begins.",
+        "question": "How long does a patio installation take?"
+      },
+      {
+        "answer": "Yes. Excavation, grading, and base compaction are part of every patio and paver installation, and we plan slope so water drains away from your home and lawn.",
+        "question": "Do you handle drainage and grading?"
+      },
+      {
+        "answer": "Yes. We regularly pair hardscape with native drought-tolerant planting, sod and turf, irrigation setup, and retaining walls so the whole yard works together.",
+        "question": "Can you add planting or sod around the patio?"
+      },
+      {
+        "answer": "We take on both residential and commercial hardscape projects, including courtyards, entry walks, and paver areas for businesses across the Portland metro and Vancouver, WA.",
+        "question": "Do you work on commercial properties?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Patio%20And%20Paver%20Installation",
+      "ctaText": "Request a Free Landscape Quote",
+      "headline": "Patio And Paver Installation",
+      "subheadline": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, Lake Oswego, Tigard, and Vancouver, WA."
+    },
+    "phone": "(503) 555-0167",
+    "slots": {},
+    "excerpt": "Custom patios and paver walkways built for how you actually live outside. Alder & Stone Landscaping designs and installs hardscapes across Portland, Beaverton, ",
+    "process": {
+      "steps": [
+        {
+          "title": "On-Site Consultation",
+          "stepNumber": 1,
+          "description": "We review your yard, drainage, and goals, then talk through layout options and material choices."
+        },
+        {
+          "title": "Design And Quote",
+          "stepNumber": 2,
+          "description": "You receive a clear scope covering layout, materials, prep work, and timeline before anything starts."
+        },
+        {
+          "title": "Site Prep And Installation",
+          "stepNumber": 3,
+          "description": "Excavation, base compaction, drainage, and paver setting happen in sequence with daily cleanup."
+        },
+        {
+          "title": "Final Walkthrough",
+          "stepNumber": 4,
+          "description": "We review joints, edges, and cleanup together and answer care questions before we leave."
+        }
+      ],
+      "headline": "How Your Patio Project Comes Together"
+    },
+    "features": [
+      {
+        "title": "Built On Proper Base",
+        "description": "Excavation, grading, and compaction come first so pavers stay level season after season."
+      },
+      {
+        "title": "Design-Led Layouts",
+        "description": "Patio shapes, borders, and patterns planned around your home, yard, and how you entertain."
+      },
+      {
+        "title": "Drainage Handled Early",
+        "description": "Slope and runoff planned before installation so water moves away from your foundation."
+      },
+      {
+        "title": "Material Guidance",
+        "description": "Concrete, clay, or natural stone options explained clearly before you commit to a finish."
+      },
+      {
+        "title": "Full Yard Integration",
+        "description": "Pair your patio with native planting, sod, irrigation, or retaining walls from one team."
+      },
+      {
+        "title": "Residential And Commercial",
+        "description": "Hardscape work for homes, rental properties, and commercial sites across the metro."
+      }
+    ],
+    "overview": [
+      "A patio and paver installation turns unused yard into a durable outdoor room for dining, lounging, and entertaining. Alder & Stone Landscaping designs and builds custom patios, walkways, and paver surfaces for homes and businesses across the Portland metro area.",
+      "Every project starts with layout and drainage planning, then moves through excavation, compacted base prep, and precise paver setting. Explore our [full range of landscaping services](/services) or [contact our team](/contact) to start your project."
+    ],
+    "sections": [
+      {
+        "id": "what-we-build",
+        "bullets": [
+          "Custom patio layouts sized to your yard and furniture",
+          "Paver walkways, garden paths, steps, and seat walls",
+          "Excavation, grading, and compacted base preparation",
+          "Drainage and slope planned before the first paver",
+          "Clean edges, tight joints, and tidy job sites"
+        ],
+        "eyebrow": "What We Build",
+        "heading": "Patio And Paver Installation Built To Last",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "From a quiet courtyard to a full backyard patio, we handle layout, base prep, grading, and finishing. Every patio and paver installation is built on a properly compacted base so surfaces stay level through wet Pacific Northwest winters."
+        ]
+      },
+      {
+        "id": "materials",
+        "table": {
+          "rows": [
+            [
+              "Concrete pavers",
+              "Patios, walkways, pool decks",
+              "Uniform, crisp, wide color range"
+            ],
+            [
+              "Clay brick pavers",
+              "Traditional patios and garden paths",
+              "Warm tone, classic texture"
+            ],
+            [
+              "Natural stone",
+              "Steps, borders, focal areas",
+              "Organic, one-of-a-kind surface"
+            ],
+            [
+              "Permeable pavers",
+              "Driveways and drainage-sensitive yards",
+              "Functional, eco-conscious finish"
+            ]
+          ],
+          "headers": [
+            "Paver Style",
+            "Best For",
+            "Look And Feel"
+          ]
+        },
+        "bullets": [
+          "Concrete pavers for crisp, uniform patios",
+          "Clay brick for warm, traditional character",
+          "Natural stone for steps and focal borders",
+          "Permeable options for drainage-sensitive yards"
+        ],
+        "eyebrow": "Materials & Finishes",
+        "heading": "Paver Options That Match Your Home",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Material choice shapes how a patio looks and how it holds up. We walk you through concrete, clay, and natural stone options, then match pattern, color, and border to your home's exterior and your budget."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Design guidance before any material is ordered",
+          "Base prep and compaction done to spec",
+          "Pair with [native planting and design](/services/native-planting-design) or sod",
+          "Residential and commercial projects both welcome",
+          "Clear communication from quote through final walkthrough"
+        ],
+        "eyebrow": "Why Alder & Stone",
+        "heading": "Why Homeowners Choose Alder & Stone",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "We treat hardscaping as a design decision, not just a pour-and-place job. You get a clear plan, honest material guidance, and a crew that respects your property from first dig to final sweep."
+        ]
+      },
+      {
+        "id": "service-area",
+        "bullets": [
+          "Portland, OR: [patio and paver installation Portland](/local-services/patio-and-paver-installation-portland)",
+          "Beaverton, OR: [patio and paver installation Beaverton](/local-services/patio-and-paver-installation-beaverton)",
+          "Lake Oswego, OR: [patio and paver installation Lake Oswego](/local-services/patio-and-paver-installation-lake-oswego)",
+          "Tigard, OR: [patio and paver installation Tigard](/local-services/patio-and-paver-installation-tigard)",
+          "Vancouver, WA: [patio and paver installation Vancouver](/local-services/patio-and-paver-installation-vancouver)"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Serving Portland Metro And Vancouver",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "We install patios and pavers across the Portland metro area and into Southwest Washington. Find your city's local page for neighborhood notes and project details."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Portland, OR",
+      "Beaverton, OR",
+      "Lake Oswego, OR",
+      "Tigard, OR",
+      "Vancouver, WA"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "what-we-build",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Patio And Paver Installation Built To Last"
+      },
+      {
+        "sectionId": "materials",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Paver Options That Match Your Home"
+      },
+      {
+        "sectionId": "why-us",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Why Homeowners Choose Alder & Stone"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3,
+    "relatedLinks": [
+      {
+        "label": "Patio And Paver Installation in Portland",
+        "href": "/local-services/patio-and-paver-installation-portland",
+        "kind": "local_service"
+      },
+      {
+        "label": "Patio And Paver Installation in Beaverton",
+        "href": "/local-services/patio-and-paver-installation-beaverton",
+        "kind": "local_service"
+      },
+      {
+        "label": "Patio And Paver Installation in Lake Oswego",
+        "href": "/local-services/patio-and-paver-installation-lake-oswego",
+        "kind": "local_service"
+      },
+      {
+        "label": "Patio And Paver Installation in Tigard",
+        "href": "/local-services/patio-and-paver-installation-tigard",
+        "kind": "local_service"
+      },
+      {
+        "label": "Patio And Paver Installation in Vancouver",
+        "href": "/local-services/patio-and-paver-installation-vancouver",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Patio And Paver Installation",
+    "firstH2": "Explore Patio And Paver Installation",
+    "schemas": [
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app/services/patio-and-paver-installation",
+        "name": "Patio And Paver Installation",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Alder & Stone Landscaping",
+          "@type": "LocalBusiness",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+          },
+          "telephone": "(503) 555-0167"
+        },
+        "description": "Discover patio and paver installation with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+        "serviceType": "patio and paver installation"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a patio installation take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most residential patios take several days to a couple of weeks depending on size, base prep, and material. We give you a realistic timeline in your quote before work begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle drainage and grading?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Excavation, grading, and base compaction are part of every patio and paver installation, and we plan slope so water drains away from your home and lawn.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you add planting or sod around the patio?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We regularly pair hardscape with native drought-tolerant planting, sod and turf, irrigation setup, and retaining walls so the whole yard works together.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you work on commercial properties?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We take on both residential and commercial hardscape projects, including courtyards, entry walks, and paver areas for businesses across the Portland metro and Vancouver, WA.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-alder-stone-landscaping-5cf72c67.vercel.app",
+        "name": "Alder & Stone Landscaping",
+        "@type": "LocalBusiness",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1522 SE Hawthorne Boulevard, Suite 2B, Portland, OR 97214"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(503) 555-0167",
+        "description": "Discover patio and paver installation with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now."
+      }
+    ],
+    "metaTitle": "Patio And Paver Installation by Alder & Stone",
+    "keywordDensity": 5.54,
+    "primaryKeyword": "patio and paver installation",
+    "metaDescription": "Discover patio and paver installation with Alder & Stone Landscaping. Featuring verified standards and dedicated client care in Portland. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T01:52:41.310Z"
+}
